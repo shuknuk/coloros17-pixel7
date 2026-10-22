@@ -2,13 +2,11 @@
 
 Port work for Pixel 7 (`panther`) on the Google `DP11.260918.006` hardware base.
 
-Dev9 boots ColorOS, opens Settings and loads the SIM with enforcing SELinux and
-authenticated ADB. Correcting a media-profile path fixed the Zygote boot failure;
-framework patches address the observed physical-slot and Qualcomm callback
-crashes. Audio, SIM activation, display layout and other hardware issues remain.
-Dev10 has been flashed and reaches setup. The next update combines audio routing,
-haptic fallbacks, corrected corner-resource variants and a broader Qualcomm
-backend guard. These still require on-device verification.
+Dev12 boots ColorOS with enforcing SELinux and authenticated ADB. The user
+confirms sound works and the oversized black corner masks are gone. Physical
+SIM, eSIM, status-bar layout, haptics and screen-off behaviour still need work.
+Dev13 corrects camera-hole coordinates, restores stock eUICC declarations and
+removes the OEM ADB-install approval hook; on-device verification is pending.
 Verified Nothing OS revision 27 rollback images remain available.
 
 The Pixel kernel, bootloader, radio, vendor and driver partitions are retained.

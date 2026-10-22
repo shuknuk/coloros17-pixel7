@@ -45,6 +45,16 @@ def stage(args):
 
     for package in packages.values():
         put(Path(package['apk']), Path(package['destination']) / Path(package['apk']).name)
+    for feature in ('android.hardware.telephony.euicc', 'android.hardware.telephony.euicc.mep'):
+        relative = Path('product/etc/permissions') / (feature + '.xml')
+        source = args.stock / relative
+        nodes = list(ET.parse(source).getroot())
+        expected = (['android.hardware.telephony.euicc', feature] if feature.endswith('.mep')
+                    else [feature])
+        if ([node.get('name') for node in nodes] != expected
+                or any(node.tag != 'feature' for node in nodes)):
+            raise ValueError('Unexpected stock hardware declaration: ' + feature)
+        put(source, relative)
     system_ext = args.stock / 'system_ext'
     for name in ['google-ril', 'oemrilhook']:
         definition = system_ext / 'etc/permissions' / (name + '.xml')

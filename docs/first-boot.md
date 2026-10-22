@@ -211,4 +211,20 @@ Rebuilding product also required reclaiming superseded generated images.
 Dev7/dev8 system images and the old shared dev1–9 product image were removed after
 checksum verification; their manifests and deletion records remain. These older
 ColorOS packages are incomplete. Donor sources and the complete Nothing rollback
-remain available. Dev10 and later complete packages are retained.
+remain available. Dev10 product was also removed after verification. Complete dev11/dev12 packages
+and their shared images remain available.
+
+
+### Dev12 results and dev13 product update
+
+The user confirms audible sound and corrected black corner masks on dev12.
+O-Haptics regressed to generic buzzing and its settings page disappeared; the
+feature removal is an incomplete fallback. Physical SIM and eSIM remain unusable
+according to the user, despite a LOADED state in diagnostics.
+
+Dev13 corrects both Oplus camera-hole property definitions to the Pixel cutout
+bounds, removes the optional OEM ADB-install approval feature, and imports the
+two unmodified Pixel eUICC hardware declarations omitted by the initial support
+stage. The initial staging script now includes these declarations as well.
+This update changes product only and preserves userdata. Build and filesystem
+checks pass; runtime results must be recorded after flashing.
