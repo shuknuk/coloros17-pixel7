@@ -245,3 +245,19 @@ preserves 3,373 other classes, 49,175 numeric hidden-API flags and all other JAR
 entries. It does not restore the O-Haptics page or claim support for donor
 hardware effects. Both changes pass dexdump and full smali round-trip checks;
 on-device verification is pending.
+
+### Dev13 verification and dev15 eSIM crash correction
+
+Dev13 reports the corrected camera-hole property. System UI now has symmetric
+50 px horizontal padding instead of a 433 px right inset. eUICC and MEP features
+are visible, both eSIM controllers register, and the Google LPA reads profiles
+successfully. Normal ADB installation of a local no-code test APK succeeds; the
+test package was removed afterward. Interactive installer flow remains to test.
+
+Profile enumeration exposed a phone-process crash: the OEM `getEsimCarrierName`
+returns null, which `SubscriptionInfoInternal.Builder.setDisplayName` rejects.
+Dev15 skips that assignment when the resolver returns null, retaining the
+existing display name. It preserves 3,864 other classes, 46,160 numeric hidden-API
+flags and other JAR entries. It includes the two dev14 system corrections;
+dev14 was built and validated but not flashed separately. Carrier profiles,
+radio firmware and user data are not changed by these patches.
