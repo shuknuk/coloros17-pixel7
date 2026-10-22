@@ -6,7 +6,9 @@ Dev9 boots ColorOS, opens Settings and loads the SIM with enforcing SELinux and
 authenticated ADB. Correcting a media-profile path fixed the Zygote boot failure;
 framework patches address the observed physical-slot and Qualcomm callback
 crashes. Audio, SIM activation, display layout and other hardware issues remain.
-The phone is back on Nothing OS while the next test images are prepared.
+Dev10 has been flashed and reaches setup. The next update combines audio routing,
+haptic fallbacks, corrected corner-resource variants and a broader Qualcomm
+backend guard. These still require on-device verification.
 Verified Nothing OS revision 27 rollback images remain available.
 
 The Pixel kernel, bootloader, radio, vendor and driver partitions are retained.

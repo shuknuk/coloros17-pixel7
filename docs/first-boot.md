@@ -173,3 +173,42 @@ and string literals; regression tests cover these cases. The original unsigned
 JAR metadata is retained. Stale precompiled images and verity sidecars for the
 two changed jars are removed so ART can regenerate them. Dev9 contains these jar
 changes; all other images match dev8. No additional wipe is needed.
+
+### Dev10–12 hardware corrections
+
+After the owner restored Nothing OS, dev10 was installed with a clean data reset.
+It reached ColorOS setup with enforcing SELinux, physical density 420, no forced
+density override and a 1080 × 2400 display. The system-server PID remained stable
+through setup and initial Settings use. SIM state reached `LOADED`; radio controls,
+calls and data are not yet verified.
+
+The standard Android 17 installer replaces the OEM installer APK. Its activity
+resolves and opens the normal Android warning dialog. A completed interactive
+installation remains unverified. ADB installation separately stalls in the
+OEM `allowInterceptAdbInstallInInstallStage` hook; this is still open.
+
+Dev10 audio logs identify a broken `/my_product/etc/audio_policy_configuration.xml`:
+its XIncludes cannot resolve and it supplies no primary speaker module. Dev11
+removes this donor override so the existing vendor policy can be selected. It also
+removes eight unsupported Qualcomm/RichTap/Oplus vibrator feature declarations.
+Dev11 is an intermediate package, not a separate on-device test.
+
+The initial Pixel corner overlay enabled successfully but did not replace the
+330 px graphics: `cmd overlay lookup --verbose` selected the donor's xxhdpi
+variant over the replacement nodpi resource. Updated vectors use anydpi-v21.
+Resource configuration selection follows the [Android overlay rules](https://source.android.com/docs/core/runtime/rros).
+
+Dev12 combines those changes with a panther guard in `BoostFramework.initFunctions`.
+It skips the absent Qualcomm backend while retaining existing fallback values.
+The framework rebuild changes only `classes4.dex`; other archive entries match.
+Round-trip checks verify 7,909 other classes unchanged, and 99,872 numeric hidden-API
+flags are preserved. Android dexdump accepts the result. Fifteen stale framework
+precompiled/profile/verity artifacts are removed. The unsupported Qualcomm
+workload-classifier preload is excluded from system_ext. These are pending
+runtime checks; dev12 updates the three userspace images without wiping userdata.
+
+Rebuilding product also required reclaiming superseded generated images.
+Dev7/dev8 system images and the old shared dev1–9 product image were removed after
+checksum verification; their manifests and deletion records remain. These older
+ColorOS packages are incomplete. Donor sources and the complete Nothing rollback
+remain available. Dev10 and later complete packages are retained.
