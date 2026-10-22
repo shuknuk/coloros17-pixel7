@@ -261,3 +261,41 @@ existing display name. It preserves 3,864 other classes, 46,160 numeric hidden-A
 flags and other JAR entries. It includes the two dev14 system corrections;
 dev14 was built and validated but not flashed separately. Carrier profiles,
 radio firmware and user data are not changed by these patches.
+
+### Dev15 results and dev17 follow-up
+
+Dev15 system_server and phone PIDs remained unchanged for eight minutes; the
+previous eSIM-name and modem-statistics failures did not recur in that interval.
+This is bounded observation, not a claim of long-term stability. Android haptic
+requests produce native CLICK and HEAVY_CLICK effects. OEM feedback IDs still
+need mapping. The user reports speaker audio sounds clean after force-stopping
+the repeatedly crashing Oplus Camera process; this is evidence of a contributor,
+not proof that every audio issue is resolved.
+
+Pixel Health reports GOOD and a normal battery voltage. Kernel charging alternates
+between charging and paused under boot load, then reports charging with positive
+battery current. The OEM sticky broadcast incorrectly carries notifycode=-1 from
+an unavailable Oplus charger service. Dev17 normalizes negative service errors
+only on panther; nonnegative fault flags, standard Health data and native charging
+controls remain unchanged.
+
+Dev17 maps named Oplus haptic IDs 300–309 to supported Pixel click/tick/texture/
+heavy-click effects and a three-click primitive composition. Native Android IDs
+retain the Android provider. It does not restore the O-Haptics settings page.
+The charger and haptic DEX files are independently round-trip checked, then merged
+with all other JAR entries preserved. Their private reports record the merge.
+
+The Oplus cutout provider sizes its image using the corner radius, placing a
+47 px donor mask above the real camera hole. Five transparent cutout variants
+remove that extra mask; Android's real cutout path and protections remain.
+Static overlays cannot be upgraded through normal APK installation, so this
+change requires the system_ext update.
+
+Oplus Camera repeatedly fails to load CameraAdapterUtils. That class exists in
+the donor SDK JAR, but its optional shared library points into an unmounted
+product-overlay layout and is absent from the runtime library registry. Dev17
+stages both unchanged SDK JARs at reachable system framework paths and registers
+the three original library names with valid permission XML. Camera functionality
+requires further runtime tests. Dev16 was packaged but not flashed separately;
+its unused system image supersedes dev14, whose unique system image was removed
+after checksum verification. Complete dev15 and Nothing rollback images remain.

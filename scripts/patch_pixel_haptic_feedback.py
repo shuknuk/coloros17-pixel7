@@ -73,12 +73,65 @@ def main():
 
     if-eqz v0, :cond_0
 
-    const/4 v0, 0x0
+    sparse-switch p1, :pixel_haptic_ids
 
+    const/4 v0, 0x0
+    return-object v0
+
+    :pixel_click
+    const/4 v0, 0x0
+    goto :pixel_effect
+
+    :pixel_tick
+    const/4 v0, 0x2
+    goto :pixel_effect
+
+    :pixel_texture
+    const/16 v0, 0x15
+    goto :pixel_effect
+
+    :pixel_heavy
+    const/4 v0, 0x5
+
+    :pixel_effect
+    invoke-static {v0}, Landroid/os/VibrationEffect;->get(I)Landroid/os/VibrationEffect;
+    move-result-object v0
+    return-object v0
+
+    :pixel_triple
+    invoke-static {}, Landroid/os/VibrationEffect;->startComposition()Landroid/os/VibrationEffect$Composition;
+    move-result-object v0
+    const/4 v1, 0x1
+    const v2, 0x3f333333    # 0.7f
+    const/4 v3, 0x0
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/VibrationEffect$Composition;->addPrimitive(IFI)Landroid/os/VibrationEffect$Composition;
+    const/16 v3, 0x2d
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/VibrationEffect$Composition;->addPrimitive(IFI)Landroid/os/VibrationEffect$Composition;
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/VibrationEffect$Composition;->addPrimitive(IFI)Landroid/os/VibrationEffect$Composition;
+    invoke-virtual {v0}, Landroid/os/VibrationEffect$Composition;->compose()Landroid/os/VibrationEffect;
+    move-result-object v0
     return-object v0
 
     :cond_0
 ''', 1)
+    # IDs are named in the donor OplusHapticFeedbackConstants class. Native
+    # Android IDs keep the existing Android provider; OEM IDs use Pixel effects.
+    payload = """
+    :pixel_haptic_ids
+    .sparse-switch
+        0x12c -> :pixel_heavy
+        0x12d -> :pixel_tick
+        0x12e -> :pixel_texture
+        0x12f -> :pixel_click
+        0x130 -> :pixel_triple
+        0x131 -> :pixel_texture
+        0x132 -> :pixel_tick
+        0x133 -> :pixel_texture
+        0x134 -> :pixel_texture
+        0x135 -> :pixel_heavy
+    .end sparse-switch
+"""
+    body = body.removesuffix('.end method') + payload + '.end method'
     target.write_text(original[:match.start()] + body + original[match.end():])
     expected = class_hashes(assembly / 'smali')
 
@@ -125,7 +178,7 @@ def main():
               'changed_class': str(CLASS), 'other_rebuilt_classes_unchanged': len(before) - 1,
               'only_rebuilt_dex': 'classes2.dex', 'other_archive_entries_identical': True,
               'numeric_hiddenapi_flags_unchanged': len(original_flags),
-              'guard': 'Build.HARDWARE == panther', 'haptic_effect_source': 'existing Android HapticFeedbackVibrationProvider',
+              'guard': 'Build.HARDWARE == panther', 'haptic_effect_source': 'Android provider plus Pixel effects for OEM IDs 300–309',
               'oem_hardware_capabilities_enabled': False, 'pixel_vibrator_hal_modified': False,
               'android_dexdump_verified': True, 'runtime_verified': False}
     (args.work / 'patch-report.json').write_text(json.dumps(report, indent=2) + '\n')
