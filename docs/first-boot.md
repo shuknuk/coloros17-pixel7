@@ -2,7 +2,11 @@
 
 The development package is `.local/candidate-dev1/`. Its `manifest.json` records
 the five images and their SHA-256 hashes; `validation/` contains the build and
-AVB check results. No device flash has been performed yet.
+AVB check results. The first flash completed on 2026-10-22 at 12:51 MSK,
+including userdata and metadata erasure. The user confirmed the ColorOS boot
+animation, followed by a bootloop. Boot completion failed. A follow-up system
+image keeps init in control of USB for authenticated early ADB diagnostics. The command log is
+`.local/device/first-coloros-flash.log`.
 
 This is a private test image for the connected Pixel 7 on `DP11.260918.006`.
 It retains authenticated ADB using the development computer's public key. It
@@ -44,3 +48,33 @@ workspace.
 
 If USB fails during a transfer, keep the phone in fastbootd and finish or restore
 the images before rebooting. The flash log records completed commands.
+
+## First attempt result
+
+The initial five-image flash and factory reset completed successfully. The phone
+showed the ColorOS animation, then restarted before setup. Normal Android ADB
+never enumerated. Forcing init USB control in a second system image did not
+restore it. The underlying startup failure remains unidentified.
+
+A temporary stock-based recovery with the local ADB public key provided an
+authenticated shell with SELinux enforcing. Attempts to retrieve pstore through
+that shell and scoped recovery copy actions did not produce a readable crash
+record. Diagnostic recovery builds remain private under `.local/work/`.
+
+Restore the original vendor boot image from the bootloader before entering
+fastbootd from these diagnostic recoveries: their recovery UI service is disabled,
+so it cannot dispatch the normal fastbootd startup path. No logical partition was
+written during the interrupted first rollback command. The subsequent restore
+log is `.local/device/restore-nothing-manual.log`.
+
+The next diagnostic image needs ADB before `post-fs-data`, independent of APEX
+activation and framework USB control. The existing init trigger starts too late
+to diagnose a failed data mount or incomplete APEX activation. Neither is a
+confirmed cause of this bootloop. Capture early init/vold/apexd logs before
+changing framework behavior or policy.
+
+The Nothing OS revision 27 restore completed on 2026-10-22 at approximately
+13:15 MSK. All three logical images, the original Pixel vendor boot image and
+Nothing OS vbmeta were restored, followed by a clean data reset and slot A reboot.
+The user confirmed the phone reaches setup and stays running. ADB also works;
+zygote is running and SELinux is enforcing.

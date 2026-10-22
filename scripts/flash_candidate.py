@@ -37,14 +37,17 @@ def main(args):
 
     def run(tool, *command, timeout=120):
         invocation = [str(tool), '-s', args.serial, *command]
-        with log.open('a') as stream:
+        with log.open('a+') as stream:
             stream.write(time.strftime('%Y-%m-%dT%H:%M:%S%z') + ' ' + ' '.join(invocation) + '\n')
             stream.flush()
-            result = subprocess.run(invocation, text=True, capture_output=True, timeout=timeout, env=environment)
-            stream.write(result.stdout + result.stderr)
+            output_start = stream.tell()
+            result = subprocess.run(invocation, stdout=stream, stderr=subprocess.STDOUT,
+                                    timeout=timeout, env=environment)
+            stream.seek(output_start)
+            output = stream.read()
         if result.returncode:
             raise RuntimeError('Device command failed; see ' + str(log))
-        return result.stdout + result.stderr
+        return output
 
     def getvar(name):
         text = run(args.fastboot, 'getvar', name)
