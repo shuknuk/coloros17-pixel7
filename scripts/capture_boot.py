@@ -46,7 +46,8 @@ def capture(args):
                         time.sleep(1)
                         continue
                     event('connected')
-                    process = subprocess.Popen([*command, 'logcat', '-b', 'all', '-v', 'threadtime'],
+                    process = subprocess.Popen([*command, 'logcat', '-b', 'all', '-v', 'threadtime',
+                                                *(args.filter or [])],
                                                stdout=stream, stderr=subprocess.STDOUT)
                     next_sample = 0
                 if time.monotonic() >= next_sample:
@@ -54,7 +55,8 @@ def capture(args):
                              'getprop sys.boot_completed; getprop init.svc.apexd; '
                              'getprop apexd.status; getprop init.svc.vold; '
                              'getprop init.svc.zygote; getprop init.svc.pixel_debug_adbd; '
-                             'getprop sys.usb.config; getprop sys.usb.configfs; getenforce')
+                             'getprop sys.usb.config; getprop sys.usb.configfs; getenforce; '
+                             'pidof system_server; pidof com.android.phone')
                     try:
                         result = subprocess.run([*command, 'shell', query], capture_output=True,
                                                 text=True, timeout=5)
@@ -92,4 +94,5 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--seconds', type=int, default=600)
     parser.add_argument('--max-mib', type=int, default=256)
+    parser.add_argument('--filter', action='append', help='Repeatable logcat filter specification')
     capture(parser.parse_args())
