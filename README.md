@@ -15,6 +15,9 @@ flashed onto the Pixel.
 
 Downloads, images, keys and device logs stay under `.local/` and out of Git.
 
+A new private diagnostic package, `candidate-dev3`, adds ADB before data mounting.
+It passes the build and dependency checks but has not been boot-tested.
+
 The development image trusts one local ADB public key and is not a public release.
 See [first-boot instructions](docs/first-boot.md) for package locations and data
 handling.
