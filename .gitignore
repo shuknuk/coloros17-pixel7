@@ -1,0 +1,10 @@
+.local/
+dist/
+__pycache__/
+*.pyc
+*.img
+*.img.zst
+*.zip
+*.7z*
+*.jks
+*.keystore

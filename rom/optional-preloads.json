@@ -1,0 +1,21 @@
+[
+  "my_stock/app/ADS",
+  "my_stock/app/Instant",
+  "my_stock/del-app/AIPaper",
+  "my_stock/del-app/BrowserVideo",
+  "my_stock/del-app/FamilyGuard",
+  "my_stock/del-app/FinShellWallet",
+  "my_stock/del-app/Gamecenter",
+  "my_stock/del-app/Health",
+  "my_stock/del-app/KeKeUserCenterMember",
+  "my_stock/del-app/OPBreathMode",
+  "my_stock/del-app/OPCommunity",
+  "my_stock/del-app/OPPOStore",
+  "my_stock/del-app/OplusDocumentsReader",
+  "my_stock/del-app/OplusEmail",
+  "my_stock/del-app/OplusQuickGame",
+  "my_stock/del-app/OppoTranslation",
+  "my_stock/del-app/SoftsimRedteaRoaming",
+  "my_stock/del-app/TickService",
+  "my_stock/priv-app/OplusGames"
+]

@@ -1,0 +1,46 @@
+# First boot
+
+The development package is `.local/candidate-dev1/`. Its `manifest.json` records
+the five images and their SHA-256 hashes; `validation/` contains the build and
+AVB check results. No device flash has been performed yet.
+
+This is a private test image for the connected Pixel 7 on `DP11.260918.006`.
+It retains authenticated ADB using the development computer's public key. It
+must not be published as a general release.
+
+The first installation factory-resets the phone. Back up apps, account recovery
+information, photos and other internal storage before running it. Neither the
+rollback images nor the ROM package back up personal data.
+
+## Validation
+
+From the project directory:
+
+```sh
+python3 scripts/flash_candidate.py \
+  --package .local/candidate-dev1 \
+  --serial PIXEL_SERIAL \
+  --adb /home/leo/Android/Sdk/platform-tools/adb \
+  --fastboot .local/tools/flash-tools/fastboot \
+  --log .local/device/first-coloros-flash.log
+```
+
+This checks the image hashes and runs no device commands. Adding both
+`--execute --wipe-data` starts the clean installation. The script checks Pixel 7
+identity, slot A, unlocked state and the expected bootloader before resizing or
+writing any partition. Smaller logical partitions are resized before larger
+ones. Transfers use the previously reliable fastboot 34 with `-S 16M`.
+
+Only `system_a`, `system_ext_a`, `product_a`, `vendor_boot_a`, `vbmeta_a` and
+userdata/metadata are written. Keep the bootloader unlocked.
+
+## Rollback
+
+`.local/rollback-nothing-v27/` contains the verified revision 27 Nothing OS
+images and the original Pixel vendor boot image. Use the same installer with
+that directory as `--package`. A cross-ROM rollback also uses `--wipe-data`.
+The original compressed release and revision 24 fallback remain in the previous
+workspace.
+
+If USB fails during a transfer, keep the phone in fastbootd and finish or restore
+the images before rebooting. The flash log records completed commands.
