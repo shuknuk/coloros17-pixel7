@@ -1,9 +1,9 @@
 # First boot and recovery
 
-ColorOS 17 does not boot successfully on this Pixel 7 yet. Dev1 reached the
+ColorOS 17 reaches its UI on this Pixel 7, but runtime stability is still being repaired. Dev1 reached the
 ColorOS animation and restarted before setup. Dev3 and dev4 returned to the
 bootloader. Dev5 briefly exposed diagnostic ADB, but shell commands failed before
-they could collect Android logs. The startup failure remains unidentified.
+they could collect Android logs. Dev6 captured a Zygote abort caused by a missing media profile XML; see below.
 
 ## Private packages
 
@@ -11,13 +11,13 @@ Packages and device logs live under `.local/`, outside Git. Each package records
 image sizes and SHA-256 hashes in `manifest.json` and `SHA256SUMS`.
 
 - `candidate-dev1`: original failed candidate, retained as the immutable base.
-- `candidate-dev4` and `candidate-dev5`: failed private recovery-ADB diagnostics.
-- `candidate-dev6`: normal authenticated ADB at the corrected library path;
-  offline checks only, not boot-tested.
+- `candidate-dev7`: first UI boot; selects the existing Pixel media profile XML.
+- `candidate-dev8`: corrects display resources and retains authenticated diagnostic ADB.
+- `candidate-dev9`: repairs physical-slot allocation and a Qualcomm performance callback.
 - `rollback-nothing-v27`: previously boot-tested Nothing OS and intact Pixel
   vendor boot image.
 
-Superseded dev2 and dev3 system images were deleted to reclaim disk space. Their
+Superseded dev2 through dev6 system images were deleted to reclaim disk space. Their
 manifests and validation reports remain; those packages cannot be flashed.
 
 Development packages must not be published. Normal ADB trusts a local host public
@@ -109,3 +109,67 @@ python3 scripts/capture_boot.py \
   --serial PIXEL_SERIAL \
   --output .local/device/coloros-next-boot
 ```
+
+
+## Dev6 media-profile failure
+
+The authorized dev6 clean flash completed at 17:33 MSK on 2026-10-22. Normal ADB
+provided a working shell and captured both Android and kernel logs with SELinux
+enforcing. Zygote aborted in `MediaProfiles::createInstanceFromXmlFile` while
+preloading `CamcorderProfile`, reporting `CHECK((fp = fopen(xml, "r"))) failed`.
+After repeated Zygote failures, init requested a reboot before Android completed
+startup.
+
+The captured property is
+`media.settings.xml=/vendor/etc/media_profiles_vendor.xml`. That donor file is
+absent from the retained Pixel vendor image, which instead supplies
+`/vendor/etc/media_profiles_V1_0.xml`. `patch_media_profiles.py` validates the
+Pixel XML and replaces that single property. It preserves the vendor image and
+records the source XML hash and property backup. Dev7 carries this correction
+and passed full filesystem decoding and AVB verification. Its system-only flash
+preserves the freshly reset test data and all other images.
+
+Logs: `.local/device/coloros-dev6-boot/` and
+`.local/device/coloros-dev6-snapshots/`. Older Nothing OS entries precede the
+ColorOS connection in that capture; the ColorOS boot IDs and properties are saved
+separately in the snapshots.
+
+
+## First UI boot and runtime fixes
+
+The user confirmed the dev7 UI boot. Its native compositor also logged
+`Boot is finished`. A single media-profile property change resolved the Zygote
+abort. The phone-service process then crashed when physical SIM slot 1 indexed
+an array of length 1. USB disconnected during the transition out of early
+bring-up mode, and the user returned the phone to the bootloader.
+
+Dev8 updates system and system_ext without resetting data. Its resource-only
+`PixelHardwareBindings.apk` uses the Pixel vendor overlay's corner radii
+(47/48 px), cutout paths, 1080×2400 reference size and two physical SIM slots.
+The donor display overlay used a 133 px radius and 1440×3216 reference size.
+Runtime `cmd overlay lookup` confirms 47 px and two slots. The target framework
+APK is not resigned. A private `--keep-debug-usb` option retains normal,
+authenticated diagnostic ADB after startup; this mode limits USB to ADB while
+hardware integration is unfinished.
+
+Dev8 reports `sys.boot_completed=1`, with SELinux enforcing. The resource
+correction alone does not repair telephony: the donor `UiccController`
+constructor reads the physical-slot count, then overwrites it with the active
+modem count. `patch_telephony_slots.py` removes that overwrite while leaving the
+logical modem arrays unchanged.
+
+Another captured restart came from an unhandled missing Qualcomm native
+performance callback in system_server. `patch_qperformance.py` routes
+`perfGetFeedbackExtn` on panther through its existing unavailable-service
+fallback. It retains the native path for other devices and the existing virtual
+device fallback. The Qualcomm workload classifier was separately disabled with
+`pm disable-user` in this test installation because its unsupported native calls
+were crashing. That user-state change is not baked into the ROM.
+
+The rebuilt telephony and performance jars passed round-trip comparison of all
+3,865 and 11 classes, respectively. Comparison canonicalizes assembler label
+names and default static-field encodings while preserving branch destinations
+and string literals; regression tests cover these cases. The original unsigned
+JAR metadata is retained. Stale precompiled images and verity sidecars for the
+two changed jars are removed so ART can regenerate them. Dev9 contains these jar
+changes; all other images match dev8. No additional wipe is needed.

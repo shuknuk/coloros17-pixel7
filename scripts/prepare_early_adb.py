@@ -78,6 +78,23 @@ on property:sys.boot_completed=1 && property:sys.pixel.bootstrap_adb=1
 '''
 
 
+def debug_usb_rc(keep_after_boot=False):
+    if not keep_after_boot:
+        return RC
+    body = RC[:RC.index('# Return USB to the stock gadget HAL')]
+    body += """# Keep the authenticated diagnostic transport available after startup.
+on property:sys.boot_completed=1 && property:sys.pixel.bootstrap_adb=1
+    setprop persist.sys.usb.config adb
+    setprop sys.usb.configfs 1
+    setprop sys.usb.config adb
+"""
+    for config in ['mtp', 'ptp', 'midi', 'rndis', 'ncm', 'accessory', 'charger',
+                   'mtp,adb', 'ptp,adb', 'midi,adb', 'rndis,adb', 'ncm,adb', 'accessory,adb']:
+        body += ('\non property:sys.usb.config=' + config +
+                 ' && property:sys.pixel.bootstrap_adb=1\n    setprop sys.usb.config adb\n')
+    return body
+
+
 def with_runpath(body, runpath, args, filename):
     path = args.output / ('runpath-' + filename)
     before = ELFFile(io.BytesIO(body))
@@ -104,6 +121,7 @@ def with_runpath(body, runpath, args, filename):
 
 
 def prepare(args):
+    rc_body = debug_usb_rc(args.keep_debug_usb)
     if args.output.exists():
         raise FileExistsError(args.output)
     if hashlib.sha256(args.vendor_boot.read_bytes()).hexdigest() != STOCK_SHA256:
@@ -212,7 +230,7 @@ def prepare(args):
     new_relative = 'system/etc/init/pixel-debug-usb.inc'
     rc.rename(rc.with_suffix('.inc'))
     rc = rc.with_suffix('.inc')
-    rc.write_text(RC)
+    rc.write_text(rc_body)
     owners[new_relative] = owners.pop(old_relative)
     labels[new_relative] = labels.pop(old_relative)
     primary = args.tree / 'system/system/etc/init/hw/init.rc'
@@ -235,9 +253,10 @@ def prepare(args):
               'kernel_modified': False, 'device_modified': False, 'runtime_verified': False,
               'usb_setup_before_data_mount': True, 'explicit_init_import': True,
               'startup_trigger': 'early-fs', 'non_root': True,
+              'usb_handoff_after_boot': not args.keep_debug_usb,
               'network_listen_address': '127.0.0.1:5555',
               'library_directory': '/system/lib64/hw/pixel_debug_adb',
-              'init_rc_sha256': hashlib.sha256(RC.encode()).hexdigest(),
+              'init_rc_sha256': hashlib.sha256(rc_body.encode()).hexdigest(),
               'original_adbd_sha256': hashlib.sha256(adbd).hexdigest(),
               'elf_changes': {'segment': 'PT_INTERP', 'old': '/system/bin/linker64',
                               'new': '/system/bin/pdadbld', 'executable_sections_unchanged': True,
@@ -254,4 +273,6 @@ if __name__ == '__main__':
         parser.add_argument('--' + name, type=Path, required=True)
     parser.add_argument('--use-recovery-adbd', action='store_true',
                         help='Private diagnostics only: stock recovery ADB skips host authorization')
+    parser.add_argument('--keep-debug-usb', action='store_true',
+                        help='Private bring-up: retain diagnostic ADB after Android starts')
     prepare(parser.parse_args())

@@ -1,0 +1,15 @@
+<resources>
+    <integer name="config_num_physical_slots">2</integer>
+    <integer name="config_stableDeviceDisplayWidth">1080</integer>
+    <integer name="config_stableDeviceDisplayHeight">2400</integer>
+    <dimen name="rounded_corner_radius">47px</dimen>
+    <dimen name="rounded_corner_radius_top">47px</dimen>
+    <dimen name="rounded_corner_radius_bottom">48px</dimen>
+    <dimen name="rounded_corner_radius_adjustment">5px</dimen>
+    <dimen name="rounded_corner_radius_top_adjustment">5px</dimen>
+    <dimen name="rounded_corner_radius_bottom_adjustment">4px</dimen>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 506,68 a 34,34 0 1 0 68,0 34,34 0 1 0 -68,0 Z @left</string>
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">M 480,0 h 145 v 136 h -145 Z @left</string>
+    <bool name="config_maskMainBuiltInDisplayCutout">false</bool>
+    <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+</resources>

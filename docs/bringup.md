@@ -16,9 +16,10 @@ The complete OTA download matches its catalog MD5. Its SHA-256 is
 All eleven selected userspace partitions have passed operation and final-image
 SHA-256 checks and are fully extracted.
 
-The phone remains on the working Nothing OS port. A private first-boot package is
-built under `.local/candidate-dev1/`; no image has been flashed and no phone data
-has been changed during this assessment.
+ColorOS boots through System UI and opens Settings. Dev9 fixes the observed
+physical-SIM-slot crash and one Qualcomm performance callback crash, but basic
+hardware and UI failures remain. The phone has been restored to Nothing OS.
+See the [current issue list](issues.md) and [first-boot notes](first-boot.md).
 
 ## Storage
 
@@ -85,10 +86,9 @@ Evidence is under `.local/research/`: `layout-audit.json`,
 
 ## Remaining work
 
-1. Back up personal data and obtain explicit approval for the clean installation.
-2. Flash the development package and capture first-boot logs.
-3. Resolve boot/runtime failures and test Pixel hardware on the device.
-4. Remove device-specific development access before preparing a public release.
+1. Capture the startup failure using the normal ADB diagnostic build.
+2. Resolve boot/runtime failures and test Pixel hardware on the device.
+3. Remove device-specific development access before preparing a public release.
 
 Keep Pixel bootloader, kernel, radio and vendor firmware. Donor hardware images
 are reference inputs only. The first installation uses a clean userdata partition

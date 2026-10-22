@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="dev.coloros.panther.hardware">
+    <uses-sdk android:minSdkVersion="37" android:targetSdkVersion="37" />
+    <application android:hasCode="false" android:label="Pixel 7 hardware configuration" />
+    <overlay android:targetPackage="android" android:isStatic="true" android:priority="999" />
+</manifest>
