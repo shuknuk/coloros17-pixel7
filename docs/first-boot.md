@@ -228,3 +228,20 @@ two unmodified Pixel eUICC hardware declarations omitted by the initial support
 stage. The initial staging script now includes these declarations as well.
 This update changes product only and preserves userdata. Build and filesystem
 checks pass; runtime results must be recorded after flashing.
+
+### Dev14 system corrections
+
+Dev12 logs contain a system-server fatal exception in the battery-statistics
+handler. `MobileRadioPowerStatsCollector.collectModemActivityInfo` iterates up to
+`SparseArray.size()` but reads `get(index)`; modem state keys need not be dense.
+The correction uses `valueAt(index)` and retains battery accounting. The checked
+DEX rebuild preserves 6,393 other classes, 71,413 numeric hidden-API flags and
+all other JAR entries.
+
+The Oplus haptic override returns generic waveform patterns when OEM capabilities
+are absent. On panther it now returns null, allowing the existing Android haptic
+provider to supply the requested click/tick/long-press effect. This rebuild
+preserves 3,373 other classes, 49,175 numeric hidden-API flags and all other JAR
+entries. It does not restore the O-Haptics page or claim support for donor
+hardware effects. Both changes pass dexdump and full smali round-trip checks;
+on-device verification is pending.
