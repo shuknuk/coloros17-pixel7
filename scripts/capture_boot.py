@@ -66,8 +66,11 @@ def capture(args):
                     next_sample = time.monotonic() + 15
                 try:
                     process.wait(timeout=min(2, max(0.01, deadline - time.monotonic())))
-                    event('disconnected', returncode=process.returncode)
+                    event('logcat_exited', returncode=process.returncode)
                     process = None
+                    # A reachable daemon may reject every shell command. Avoid
+                    # flooding it with subprocesses while the transport stays up.
+                    time.sleep(min(1, max(0, deadline - time.monotonic())))
                 except subprocess.TimeoutExpired:
                     pass
     finally:

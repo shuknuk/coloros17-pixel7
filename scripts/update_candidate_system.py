@@ -41,10 +41,14 @@ def prepare(args):
             or digest(args.system) != build['sha256']):
         raise ValueError('System filesystem differs from full-decode verification report')
     report = json.loads(args.diagnostics.read_text())
-    if (not report['adb_authentication_required'] or report['recovery_adbd_used']
-            or not report['elf_changes'].get('embedded_runpaths')
+    if report['recovery_adbd_used']:
+        if not args.allow_recovery_adb:
+            raise ValueError('Recovery ADB requires explicit --allow-recovery-adb for a private test')
+    elif not report['adb_authentication_required']:
+        raise ValueError('Normal ADB must retain authentication')
+    if (not report['elf_changes'].get('embedded_runpaths')
             or report['elf_changes'].get('environment_library_path_required', True)):
-        raise ValueError('Normal authenticated ADB required')
+        raise ValueError('Embedded library paths required')
     info = subprocess.check_output([sys.executable, str(args.avbtool), 'info_image', '--image',
                                     str(args.base / manifest['images']['vbmeta']['file'])], text=True)
     if not re.search(r'(?m)^Flags:\s+3\s*$', info):
@@ -83,6 +87,8 @@ def prepare(args):
     if manifest['remaining_bytes'] < 128 * 1024**2:
         raise ValueError('Insufficient logical partition headroom')
     manifest['early_adb'] = report
+    manifest['authenticated_adb']['adb_authentication_required'] = report['adb_authentication_required']
+    manifest['authenticated_adb']['normal_adb_authentication_after_boot'] = True
     manifest['first_boot_tested'] = False
     manifest['device_modified'] = False
     (validation / 'system-build.json').write_text(json.dumps(build, indent=2) + '\n')
@@ -98,4 +104,6 @@ if __name__ == '__main__':
     for name in ['base', 'system', 'diagnostics', 'avbtool', 'output']:
         parser.add_argument('--' + name, type=Path, required=True)
     parser.add_argument('--version', required=True)
+    parser.add_argument('--allow-recovery-adb', action='store_true',
+                        help='Explicitly allow unauthenticated recovery ADB in a private test image')
     prepare(parser.parse_args())

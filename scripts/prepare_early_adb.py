@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Install a private, authenticated pre-data ADB service from normal Pixel ADB and stock recovery libraries.
+"""Install a private pre-data ADB service from pinned Pixel files.
 
-Requires pyelftools. Changes a disposable image tree, never a connected device.
+Normal ADB is authenticated. --use-recovery-adbd is an explicit private diagnostic
+mode without host authorization. Requires pyelftools and patchelf. Never flashes.
 """
 import argparse
 import hashlib
@@ -19,8 +20,8 @@ from patch_vendor_boot import entries
 ADB_CAPEX_SHA256 = '658951f9008302e279ae06b69f578d2f7d56c40973662c50af975d44a4b83996'
 STOCK_SHA256 = 'a06f232c70289a8c33597198197d99b23b2983097decec1ef7665fa1f13e8663'
 
-RC = '''# Private first-boot diagnostics. Host key authentication stays enabled.
-service pixel_debug_adbd /system/bin/pixel_debug_adbd --device_banner=coloros-bringup
+RC = '''# Private first-boot diagnostics; authentication depends on the selected binary.
+service pixel_debug_adbd /system/bin/pixel_debug_adbd --device_banner=device
     class core
     disabled
     user root
@@ -28,7 +29,7 @@ service pixel_debug_adbd /system/bin/pixel_debug_adbd --device_banner=coloros-br
     seclabel u:r:adbd:s0
     socket adbd seqpacket 660 system system
 
-on post-fs
+on early-fs
     # Stock Pixel creates these in early-boot, after the data/APEX stages.
     mkdir /config/usb_gadget/g1
     mkdir /config/usb_gadget/g1/strings/0x409
@@ -45,6 +46,7 @@ on post-fs
     mkdir /dev/usb-ffs/adb 0770 shell shell
     mount functionfs adb /dev/usb-ffs/adb rmode=0770,fmode=0660,uid=2000,gid=2000,no_disconnect=1
     setprop sys.usb.controller 11210000.dwc3
+    setprop service.adb.listen_addrs tcp:127.0.0.1:5555
     setprop sys.pixel.bootstrap_adb 1
     setprop sys.usb.configfs 1
     setprop sys.usb.config adb
@@ -71,6 +73,7 @@ on property:sys.boot_completed=1 && property:sys.pixel.bootstrap_adb=1
     stop pixel_debug_adbd
     setprop sys.usb.ffs.ready 0
     setprop sys.usb.configfs 2
+    setprop service.adb.listen_addrs ""
     start adbd
 '''
 
@@ -138,10 +141,11 @@ def prepare(args):
     for directory in ['bin', 'lib64']:
         subprocess.run(['debugfs', '-R', f'rdump /{directory} {extracted}', str(payload)],
                        check=True, capture_output=True)
-    source['system/bin/adbd'] = (extracted / 'bin/adbd').read_bytes()
-    for path in (extracted / 'lib64').iterdir():
-        if path.is_file() and not path.is_symlink():
-            source['system/lib64/' + path.name] = path.read_bytes()
+    if not args.use_recovery_adbd:
+        source['system/bin/adbd'] = (extracted / 'bin/adbd').read_bytes()
+        for path in (extracted / 'lib64').iterdir():
+            if path.is_file() and not path.is_symlink():
+                source['system/lib64/' + path.name] = path.read_bytes()
     pending, selected = ['system/bin/adbd'], {}
     while pending:
         name = pending.pop()
@@ -166,7 +170,7 @@ def prepare(args):
     patched = adbd[:start] + interpreter.ljust(length, b'\0') + adbd[start + length:]
     assert patched[:start] == adbd[:start] and patched[start + length:] == adbd[start + length:]
     assert ELFFile(io.BytesIO(patched)).get_section_by_name('.dynamic').data() == elf.get_section_by_name('.dynamic').data()
-    patched = with_runpath(patched, '$ORIGIN/../lib64/pixel_debug_adb', args, 'adbd')
+    patched = with_runpath(patched, '$ORIGIN/../lib64/hw/pixel_debug_adb', args, 'adbd')
     selected = {name: with_runpath(body, '$ORIGIN', args, Path(name).name)
                 for name, body in selected.items()}
     records = []
@@ -188,7 +192,7 @@ def prepare(args):
 
     # Preflight all destinations before modifying the tree.
     targets = ['system/bin/pixel_debug_adbd', 'system/bin/pdadbld',
-               *['system/lib64/pixel_debug_adb/' + Path(n).name for n in selected]]
+               *['system/lib64/hw/pixel_debug_adb/' + Path(n).name for n in selected]]
     for name in targets:
         p = args.tree / 'system' / name
         if p.exists() or p.is_symlink():
@@ -196,13 +200,24 @@ def prepare(args):
     install('system/bin/pixel_debug_adbd', patched, 0o755, 'adbd_exec')
     install('system/bin/pdadbld', source['system/bin/linker64'], 0o755, 'system_linker_exec')
     for name, body in sorted(selected.items()):
-        install('system/lib64/pixel_debug_adb/' + Path(name).name, body, 0o644, 'system_file')
-    directory = 'system/lib64/pixel_debug_adb'
+        install('system/lib64/hw/pixel_debug_adb/' + Path(name).name, body, 0o644, 'system_file')
+    owners.setdefault('system/lib64/hw', '0 0 0755')
+    labels.setdefault('system/lib64/hw', 'u:object_r:system_file:s0')
+    directory = 'system/lib64/hw/pixel_debug_adb'
     owners[directory] = '0 0 0755'
     labels[directory] = 'u:object_r:system_file:s0'
     rc = args.tree / 'system/system/etc/init/pixel-debug-usb.rc'
     (args.output / 'previous-pixel-debug-usb.rc').write_bytes(rc.read_bytes())
+    old_relative = 'system/etc/init/pixel-debug-usb.rc'
+    new_relative = 'system/etc/init/pixel-debug-usb.inc'
+    rc.rename(rc.with_suffix('.inc'))
+    rc = rc.with_suffix('.inc')
     rc.write_text(RC)
+    owners[new_relative] = owners.pop(old_relative)
+    labels[new_relative] = labels.pop(old_relative)
+    primary = args.tree / 'system/system/etc/init/hw/init.rc'
+    (args.output / 'previous-init.rc').write_bytes(primary.read_bytes())
+    primary.write_text('import /system/etc/init/pixel-debug-usb.inc\n' + primary.read_text())
     (args.tree / 'config/system_fs_config').write_text(''.join(
         'system' + ('/' + k if k else '') + ' ' + v + '\n' for k, v in sorted(owners.items())))
     (args.tree / 'config/system_file_contexts').write_text(''.join(
@@ -214,11 +229,14 @@ def prepare(args):
     (args.output / 'previous-plat_property_contexts').write_bytes(properties.read_bytes())
     properties.write_text(properties.read_text().rstrip() + '\n' + property_rule + '\n')
     report = {'stock_vendor_boot_sha256': STOCK_SHA256,
-              'normal_adbd_capex_sha256': ADB_CAPEX_SHA256, 'recovery_adbd_used': False, 'files': records,
+              'normal_adbd_capex_sha256': ADB_CAPEX_SHA256, 'recovery_adbd_used': args.use_recovery_adbd, 'files': records,
               'private_development_image': True, 'public_distribution_allowed': False,
-              'adb_authentication_required': True, 'selinux_allow_rules_modified': False, 'file_and_property_labels_added': True,
+              'adb_authentication_required': not args.use_recovery_adbd, 'selinux_allow_rules_modified': False, 'file_and_property_labels_added': True,
               'kernel_modified': False, 'device_modified': False, 'runtime_verified': False,
-              'usb_setup_before_data_mount': True,
+              'usb_setup_before_data_mount': True, 'explicit_init_import': True,
+              'startup_trigger': 'early-fs', 'non_root': True,
+              'network_listen_address': '127.0.0.1:5555',
+              'library_directory': '/system/lib64/hw/pixel_debug_adb',
               'init_rc_sha256': hashlib.sha256(RC.encode()).hexdigest(),
               'original_adbd_sha256': hashlib.sha256(adbd).hexdigest(),
               'elf_changes': {'segment': 'PT_INTERP', 'old': '/system/bin/linker64',
@@ -227,11 +245,13 @@ def prepare(args):
                               'embedded_runpaths': True, 'environment_library_path_required': False}}
     (args.output / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
     (args.tree / 'early-adb.json').write_text(json.dumps(report, indent=2) + '\n')
-    print('Installed authenticated pre-data ADB:', len(records), 'files; no device commands run.')
+    print('Installed private pre-data ADB:', len(records), 'files; no device commands run.')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ['tree', 'vendor-boot', 'adbd-apex', 'patchelf', 'unpack', 'lz4', 'output']:
         parser.add_argument('--' + name, type=Path, required=True)
+    parser.add_argument('--use-recovery-adbd', action='store_true',
+                        help='Private diagnostics only: stock recovery ADB skips host authorization')
     prepare(parser.parse_args())

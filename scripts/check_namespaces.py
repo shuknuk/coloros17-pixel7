@@ -31,6 +31,14 @@ def parse_config(text):
     return sections
 
 
+def namespace_accessible(candidate, search, permitted, isolated=True):
+    if not isolated:
+        return True
+    candidate = posixpath.normpath(candidate)
+    return (any(posixpath.dirname(candidate) == posixpath.normpath(p) for p in search if p)
+            or any(candidate.startswith(p.rstrip('/') + '/') for p in permitted if p))
+
+
 def main(args):
     with gzip.open(args.inventory, 'rt') as stream:
         inventory = json.load(stream)
@@ -71,8 +79,7 @@ def main(args):
             if not directory: continue
             candidate = canonical(directory.rstrip('/') + '/' + name)
             if candidate not in objects: continue
-            accessible = not isolated or any(candidate.startswith(p.rstrip('/') + '/')
-                        for p in (*search, *permitted) if p)
+            accessible = namespace_accessible(candidate, search, permitted, isolated)
             if accessible: return objects[candidate], namespace
         if linked:
             for target in config.get(prefix + 'links', '').split(','):

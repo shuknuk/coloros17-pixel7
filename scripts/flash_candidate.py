@@ -24,6 +24,9 @@ def main(args):
             digest = hashlib.file_digest(source, 'sha256').hexdigest()
         if path.stat().st_size != image['bytes'] or digest != image['sha256']:
             raise ValueError('Image checksum mismatch: ' + name)
+    if args.restore_recovery_first and manifest['images']['vendor_boot']['sha256'] != (
+            'a06f232c70289a8c33597198197d99b23b2983097decec1ef7665fa1f13e8663'):
+        raise ValueError('Recovery-first restore requires the intact Pixel vendor boot image')
     print('All candidate image checksums match.', flush=True)
     if not args.execute:
         print('Validation only. No device command was run.')
@@ -60,14 +63,18 @@ def main(args):
         if getvar(name) != value:
             raise ValueError('Unexpected fastboot ' + name)
 
-    device = run(args.adb, 'shell', 'getprop', 'ro.product.vendor.device').strip()
-    if device != 'panther':
-        raise ValueError('ADB device is not Pixel 7')
-    run(args.adb, 'reboot', 'bootloader')
+    if args.start_mode == 'adb':
+        device = run(args.adb, 'shell', 'getprop', 'ro.product.vendor.device').strip()
+        if device != 'panther':
+            raise ValueError('ADB device is not Pixel 7')
+        run(args.adb, 'reboot', 'bootloader')
     expect('product', 'panther')
     expect('unlocked', 'yes')
     expect('current-slot', 'a')
     expect('version-bootloader', 'cloudripper-17.0-16334835')
+    if args.restore_recovery_first:
+        run(args.fastboot, 'flash', 'vendor_boot_a',
+            str(root / manifest['images']['vendor_boot']['file']))
     run(args.fastboot, 'reboot', 'fastboot')
     expect('is-userspace', 'yes')
     expect('product', 'panther')
@@ -105,6 +112,10 @@ if __name__ == '__main__':
     parser.add_argument('--adb', type=Path, required=True)
     parser.add_argument('--fastboot', type=Path, required=True)
     parser.add_argument('--log', type=Path, required=True)
+    parser.add_argument('--start-mode', choices=['adb', 'bootloader'], default='adb',
+                        help='Use bootloader to recover a phone without working Android ADB')
+    parser.add_argument('--restore-recovery-first', action='store_true',
+                        help='Restore intact Pixel recovery before fastbootd when rolling back')
     parser.add_argument('--execute', action='store_true')
     parser.add_argument('--wipe-data', action='store_true')
     main(parser.parse_args())
