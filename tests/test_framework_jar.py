@@ -23,3 +23,10 @@ class SmaliComparisonTests(unittest.TestCase):
         source = '.field private static object:Lfoo; = null\n.field private static count:J = 0x0L'
         omitted = '.field private static object:Lfoo;\n.field private static count:J'
         self.assertEqual(canonical_smali(source), canonical_smali(omitted))
+
+    def test_byte_defaults_preserve_nonzero_values(self):
+        omitted = '.field private static value:B'
+        self.assertEqual(canonical_smali(omitted),
+                         canonical_smali(omitted + ' = 0x0t'))
+        self.assertNotEqual(canonical_smali(omitted),
+                            canonical_smali(omitted + ' = 0x1t'))

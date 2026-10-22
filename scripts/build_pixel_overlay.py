@@ -24,8 +24,9 @@ def build(args):
     bindings = []
     for values in (source / 'res/values').glob('*.xml'):
         bindings.extend((item.tag, item.attrib['name']) for item in ET.parse(values).getroot())
-    for drawable in (source / 'res/drawable-nodpi').glob('*.xml'):
-        bindings.append(('drawable', drawable.stem))
+    bindings.extend(('drawable', drawable.stem)
+                    for drawable in (source / 'res').glob('drawable*/*.xml'))
+    bindings = sorted(set(bindings))
     if not bindings:
         raise ValueError('Empty resource overlay')
     for kind, name in bindings:
@@ -40,7 +41,8 @@ def build(args):
     compiled = args.output / 'compiled.zip'
     run(args.tools / 'aapt2', 'compile', '--dir', source / 'res', '-o', compiled)
     unsigned, aligned = args.output / 'unsigned.apk', args.output / 'aligned.apk'
-    run(args.tools / 'aapt2', 'link', '-I', args.framework, '--manifest',
+    run(args.tools / 'aapt2', 'link', '--no-resource-deduping', '--no-resource-removal',
+        '-I', args.framework, '--manifest',
         source / 'AndroidManifest.xml', '-o', unsigned, compiled)
     run(args.tools / 'zipalign', '-f', '4', unsigned, aligned)
     apk = args.output / args.apk_name
