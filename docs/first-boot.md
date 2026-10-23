@@ -299,3 +299,44 @@ the three original library names with valid permission XML. Camera functionality
 requires further runtime tests. Dev16 was packaged but not flashed separately;
 its unused system image supersedes dev14, whose unique system image was removed
 after checksum verification. Complete dev15 and Nothing rollback images remain.
+
+### Dev17 follow-up and dev18
+
+The user confirms screen-lock PIN creation and Google sign-in now work. No
+credential reset, FRP change or account-state bypass was performed. Android
+reports a PIN credential, the user is unlocked, and FRP is inactive. The Settings
+message about an already-changed screen lock is a generic credential-save error.
+
+Dev17 system-server and phone PIDs stayed unchanged for more than ten hours.
+Two SMS-handler wake locks nevertheless remained held since boot. The OEM
+`SmsBroadcastUndelivered.initialize` handoff can skip the standard startup path.
+Dev18 selects the existing AOSP path on panther, including raw-table scanning
+and the start-accepting-SMS messages. It does not suppress wake locks globally,
+modify radio firmware or directly edit message storage. Release of the startup
+wake locks and SMS behaviour still need on-device verification.
+
+Bluetooth selects AAC hardware offload and repeatedly disconnects during media
+playback. Shell cannot set the protected Bluetooth property, and the donor
+Settings hides the offload preference. Dev18 sets software A2DP through a scoped
+init action after persistent properties load. Pairings and Bluetooth firmware
+remain unchanged; audible playback is pending verification.
+
+A controlled power test measures roughly 580 ms between sleep and display OFF.
+With AOD temporarily disabled this falls to about 180 ms; the original settings
+are restored afterward. Dev18 keeps AOD enabled and sets Android's supported
+`debug.force_blanking` transition flag before System UI starts. This tests the
+conservative blank-before-doze path; it is not yet a verified power-button fix.
+
+System UI's navigation helper emits a nonrepeating [0,65] ms default-amplitude
+waveform when its OEM motor interface is absent. Dev18 translates only this
+System UI TOUCH pattern to a native CLICK on panther. A separate Android process
+passes six conversion tests, preserving other callers, notification usage,
+other durations, repeat patterns and predefined effects. The DEX round trip and
+numeric hidden-API checks also pass. Keyboard feedback is a separate unresolved
+path; the selected IME is the donor Baidu keyboard.
+
+To make build space, checksum-verified dev11/dev12 product images and the unused
+dev16 system image were removed. Their manifests and deletion records remain;
+those packages are now incomplete. Complete dev15/dev17 and Nothing rollback
+packages were retained. Diagnostic input capture monitors only the physical
+power-key device, not touchscreen coordinates or PIN input.

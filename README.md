@@ -2,11 +2,13 @@
 
 Port work for Pixel 7 (`panther`) on the Google `DP11.260918.006` hardware base.
 
-Dev12 boots ColorOS with enforcing SELinux and authenticated ADB. The user
-confirms sound works and the oversized black corner masks are gone. Physical
-SIM, eSIM, status-bar layout, haptics and screen-off behaviour still need work.
-Dev13 corrects camera-hole coordinates, restores stock eUICC declarations and
-removes the OEM ADB-install approval hook; on-device verification is pending.
+Dev17 boots with enforcing SELinux and authenticated ADB. Its framework and
+phone service stayed up for more than ten hours. The user confirms screen-lock
+PIN setup and Google sign-in work. Charging is active; the invalid OEM warning
+code is corrected. Speaker audio sounded clean after stopping the camera crash
+loop. Bluetooth media, idle sleep, keyboard/gesture haptics and activity-pill
+positioning still need work. Dev18 addresses the first three paths; runtime
+verification is pending. O-Haptics controls and the OEM camera remain incomplete.
 Verified Nothing OS revision 27 rollback images remain available.
 
 The Pixel kernel, bootloader, radio, vendor and driver partitions are retained.
