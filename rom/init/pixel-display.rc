@@ -1,3 +1,0 @@
-# Use the conservative blank-before-doze transition with the retained Pixel HAL.
-on load_persist_props_action && property:ro.hardware=panther
-    setprop debug.force_blanking true

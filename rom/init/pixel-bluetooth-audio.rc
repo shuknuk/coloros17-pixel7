@@ -1,3 +1,0 @@
-# Select the software codec path before the Pixel Bluetooth stack starts.
-on load_persist_props_action && property:ro.hardware=panther
-    setprop persist.bluetooth.a2dp_offload.disabled true

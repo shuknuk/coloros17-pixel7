@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Translate the donor navigation gesture waveform to a native Pixel click."""
+"""Translate known donor gesture and keyboard fallback pulses to Pixel effects."""
 import argparse
 import hashlib
 import json
@@ -69,15 +69,21 @@ def main():
     iget-object v1, p2, Lcom/android/server/vibrator/VibrationSession$CallerInfo;->opPkg:Ljava/lang/String;
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v0
+    const/4 v5, 0x0
+    if-nez v0, :pixel_haptic_caller
+    const-string v0, "com.baidu.input_oppo"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v0
     if-eqz v0, :pixel_original_effect
+    const/4 v5, 0x1
 
+    :pixel_haptic_caller
     iget-object v0, p2, Lcom/android/server/vibrator/VibrationSession$CallerInfo;->attrs:Landroid/os/VibrationAttributes;
     if-eqz v0, :pixel_original_effect
     invoke-virtual {v0}, Landroid/os/VibrationAttributes;->getUsage()I
     move-result v0
     const/16 v1, 0x12
     if-ne v0, v1, :pixel_original_effect
-
     instance-of v0, p1, Landroid/os/CombinedVibration$Mono;
     if-eqz v0, :pixel_original_effect
     move-object v0, p1
@@ -95,45 +101,58 @@ def main():
     move-result-object v0
     invoke-interface {v0}, Ljava/util/List;->size()I
     move-result v1
+    const/4 v2, 0x1
+    if-eq v1, v2, :pixel_single_pulse
     const/4 v2, 0x2
     if-ne v1, v2, :pixel_original_effect
+    if-nez v5, :pixel_original_effect
 
     const/4 v1, 0x0
     invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-    move-result-object v2
-    instance-of v3, v2, Landroid/os/vibrator/StepSegment;
-    if-eqz v3, :pixel_original_effect
-    check-cast v2, Landroid/os/vibrator/StepSegment;
-    invoke-virtual {v2}, Landroid/os/vibrator/StepSegment;->getDuration()J
+    move-result-object v3
+    instance-of v4, v3, Landroid/os/vibrator/StepSegment;
+    if-eqz v4, :pixel_original_effect
+    check-cast v3, Landroid/os/vibrator/StepSegment;
+    invoke-virtual {v3}, Landroid/os/vibrator/StepSegment;->getDuration()J
     move-result-wide v8
     const-wide/16 v10, 0x0
-    cmp-long v3, v8, v10
-    if-nez v3, :pixel_original_effect
-    invoke-virtual {v2}, Landroid/os/vibrator/StepSegment;->getAmplitude()F
+    cmp-long v4, v8, v10
+    if-nez v4, :pixel_original_effect
+    invoke-virtual {v3}, Landroid/os/vibrator/StepSegment;->getAmplitude()F
     move-result v3
     const/4 v4, 0x0
-    cmpl-float v3, v3, v4
-    if-nez v3, :pixel_original_effect
-
-    const/4 v1, 0x1
-    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-    move-result-object v2
-    instance-of v3, v2, Landroid/os/vibrator/StepSegment;
-    if-eqz v3, :pixel_original_effect
-    check-cast v2, Landroid/os/vibrator/StepSegment;
-    invoke-virtual {v2}, Landroid/os/vibrator/StepSegment;->getDuration()J
-    move-result-wide v8
+    cmpl-float v4, v3, v4
+    if-nez v4, :pixel_original_effect
+    const/4 v6, 0x1
+    const/4 v7, 0x0
     const-wide/16 v10, 0x41
-    cmp-long v3, v8, v10
-    if-nez v3, :pixel_original_effect
-    invoke-virtual {v2}, Landroid/os/vibrator/StepSegment;->getAmplitude()F
+    goto :pixel_final_pulse
+
+    :pixel_single_pulse
+    const/4 v6, 0x0
+    const/4 v7, 0x0
+    const-wide/16 v10, 0x15e
+    if-eqz v5, :pixel_conditional_final_pulse
+    const/4 v7, 0x2
+    const-wide/16 v10, 0x23
+
+    :pixel_conditional_final_pulse
+    :pixel_final_pulse
+    invoke-interface {v0, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    move-result-object v3
+    instance-of v4, v3, Landroid/os/vibrator/StepSegment;
+    if-eqz v4, :pixel_original_effect
+    check-cast v3, Landroid/os/vibrator/StepSegment;
+    invoke-virtual {v3}, Landroid/os/vibrator/StepSegment;->getDuration()J
+    move-result-wide v8
+    cmp-long v4, v8, v10
+    if-nez v4, :pixel_original_effect
+    invoke-virtual {v3}, Landroid/os/vibrator/StepSegment;->getAmplitude()F
     move-result v3
     const/high16 v4, -0x40800000    # -1.0f
-    cmpl-float v3, v3, v4
-    if-nez v3, :pixel_original_effect
-
-    const/4 v0, 0x0
-    invoke-static {v0}, Landroid/os/VibrationEffect;->get(I)Landroid/os/VibrationEffect;
+    cmpl-float v4, v3, v4
+    if-nez v4, :pixel_original_effect
+    invoke-static {v7}, Landroid/os/VibrationEffect;->get(I)Landroid/os/VibrationEffect;
     move-result-object v0
     invoke-static {v0}, Landroid/os/CombinedVibration;->createParallel(Landroid/os/VibrationEffect;)Landroid/os/CombinedVibration;
     move-result-object v0
@@ -188,8 +207,8 @@ def main():
               'changed_class': str(CLASS), 'other_rebuilt_classes_unchanged': len(before) - 1,
               'only_rebuilt_dex': 'classes2.dex', 'other_archive_entries_identical': True,
               'numeric_hiddenapi_flags_unchanged': len(original_flags),
-              'fix': 'System UI TOUCH nonrepeating [0ms, 65ms default-amplitude] becomes CLICK on panther',
-              'other_waveforms_preserved': True, 'keyboard_path_modified': False,
+              'fix': 'Pixel TOUCH: System UI [0,65] or 350ms becomes CLICK; Baidu 35ms becomes TICK',
+              'other_waveforms_preserved': True, 'keyboard_path_modified': 'Only donor Baidu default-amplitude 35ms TOUCH pulses',
               'android_dexdump_verified': True, 'runtime_verified': False}
     (args.work / 'patch-report.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))

@@ -96,8 +96,9 @@ def prepare(args):
     manifest['version'] = args.version
     manifest['userspace_bytes'] = sum(manifest['images'][n]['bytes'] for n in ['system', 'system_ext', 'product'])
     manifest['remaining_bytes'] = manifest['userspace_budget'] - manifest['userspace_bytes']
-    if manifest['remaining_bytes'] < 128 * 1024**2:
+    if manifest['remaining_bytes'] < args.minimum_free_mib * 1024**2:
         raise ValueError('Insufficient logical partition headroom')
+    manifest['minimum_free_mib'] = args.minimum_free_mib
     manifest['early_adb'] = report
     manifest['authenticated_adb']['adb_authentication_required'] = report['adb_authentication_required']
     manifest['authenticated_adb']['normal_adb_authentication_after_boot'] = True
@@ -118,6 +119,8 @@ if __name__ == '__main__':
     parser.add_argument('--system', type=Path, help='Replace a verified system filesystem')
     parser.add_argument('--system-ext', type=Path, help='Also replace a verified system_ext filesystem')
     parser.add_argument('--product', type=Path, help='Replace a verified product filesystem')
+    parser.add_argument('--minimum-free-mib', type=int, choices=(64, 128), default=128,
+                        help='Private-test partition reserve; normally 128 MiB')
     parser.add_argument('--allow-recovery-adb', action='store_true',
                         help='Explicitly allow unauthenticated recovery ADB in a private test image')
     prepare(parser.parse_args())

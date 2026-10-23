@@ -1,47 +1,70 @@
 #!/usr/bin/env python3
-"""Stage Pixel Bluetooth and display compatibility initialization."""
+"""Select software A2DP before audio starts and remove ineffective display tuning."""
 import argparse
 import hashlib
 import json
 from pathlib import Path
 import shutil
 
+INIT_SHA = '42deb0786295e5dbc36ddf036a1898cf9ed3850ada318595bd2319e663b65331'
+LEGACY_RC = '''# Select the software codec path before the Pixel Bluetooth stack starts.
+on load_persist_props_action && property:ro.hardware=panther
+    setprop persist.bluetooth.a2dp_offload.disabled true
+'''
+
 
 def stage(args):
-    names = {'bluetooth': 'pixel-bluetooth-audio.rc', 'display': 'pixel-display.rc'}
-    selected = names if args.component == 'all' else {args.component: names[args.component]}
-    files = [(Path(__file__).resolve().parents[1] / 'rom/init' / name,
-              'system/system/etc/init/' + name) for name in selected.values()]
+    bluetooth = args.component in ('all', 'bluetooth')
+    display = args.component in ('all', 'display')
     init = args.tree / 'system/system/etc/init/hw/init.rc'
-    if '    trigger load_persist_props_action\n' not in init.read_text():
-        raise ValueError('Expected post-persistent-property init event')
-    for source, relative in files:
-        if not source.is_file():
-            raise FileNotFoundError(source)
-        if (args.tree / relative).exists():
-            raise FileExistsError(relative)
+    original = init.read_bytes()
+    anchor = '    load_persist_props\n'
+    if original.decode().count(anchor) != 1:
+        raise ValueError('Expected one persistent-property loading command')
+    if bluetooth and hashlib.sha256(original).hexdigest() != INIT_SHA:
+        raise ValueError('Unexpected donor init script')
+    display_relative = 'system/system/etc/init/pixel-display.rc'
+    display_path = args.tree / display_relative
+    if display:
+        expected_display = ('# Use the conservative blank-before-doze transition with the retained Pixel HAL.\n'
+                            'on load_persist_props_action && property:ro.hardware=panther\n'
+                            '    setprop debug.force_blanking true\n')
+        if display_path.exists() and display_path.read_text() != expected_display:
+            raise ValueError('Unexpected display init file')
+    legacy_relative = 'system/system/etc/init/pixel-bluetooth-audio.rc'
+    legacy = args.tree / legacy_relative
+    if bluetooth and legacy.exists() and legacy.read_text() != LEGACY_RC:
+        raise ValueError('Unexpected legacy Bluetooth init file')
     args.output.mkdir(parents=True, exist_ok=False)
+    if display and display_path.exists():
+        shutil.copyfile(display_path, args.output / display_path.name)
+        display_path.unlink()
+    if bluetooth:
+        (args.output / 'before-init.rc').write_bytes(original)
+        updated = original.decode().replace(anchor, anchor +
+            '    # Pixel software A2DP must be selected before AudioPolicy loads its XML.\n'
+            '    setprop persist.bluetooth.a2dp_offload.disabled true\n', 1)
+        init.write_text(updated)
+        if legacy.exists():
+            shutil.copyfile(legacy, args.output / legacy.name)
+            legacy.unlink()
     for kind in ('fs_config', 'file_contexts'):
         path = args.tree / ('config/system_' + kind)
         before = path.read_text()
         (args.output / path.name).write_text(before)
-        lines = [relative + ' 0 0 0644' if kind == 'fs_config'
-                 else '/' + relative.replace('.', r'\.') + ' u:object_r:system_file:s0'
-                 for _, relative in files]
-        path.write_text(before.rstrip() + '\n' + '\n'.join(lines) + '\n')
-    records = []
-    for source, relative in files:
-        shutil.copyfile(source, args.tree / relative)
-        records.append({'destination': relative,
-                        'sha256': hashlib.sha256(source.read_bytes()).hexdigest()})
+        kept = [line for line in before.splitlines()
+                if not ((bluetooth and line.split()[0].lstrip('/').replace(r'\.', '.') == legacy_relative)
+                        or (display and line.split()[0].lstrip('/').replace(r'\.', '.') == display_relative))]
+        path.write_text('\n'.join(kept) + '\n')
     (args.output / 'report.json').write_text(json.dumps({
-        'files': records, 'components': list(selected),
-        'trigger': 'load_persist_props_action on panther',
-        'native_hal_or_firmware_modified': False,
-        'bluetooth_firmware_modified': False, 'pairing_database_modified': False,
+        'bluetooth': bluetooth, 'removed_display_experiment': display,
+        'init_before_sha256': hashlib.sha256(original).hexdigest(),
+        'init_after_sha256': hashlib.sha256(init.read_bytes()).hexdigest(),
+        'bluetooth_selection': 'inline immediately after load_persist_props' if bluetooth else None,
+        'native_hal_or_firmware_modified': False, 'pairing_database_modified': False,
         'runtime_verified': False,
     }, indent=2) + '\n')
-    print('Staged Pixel init components: ' + ', '.join(selected))
+    print('Staged Pixel runtime component: ' + args.component)
 
 
 if __name__ == '__main__':

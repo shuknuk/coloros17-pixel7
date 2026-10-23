@@ -340,3 +340,63 @@ dev16 system image were removed. Their manifests and deletion records remain;
 those packages are now incomplete. Complete dev15/dev17 and Nothing rollback
 packages were retained. Diagnostic input capture monitors only the physical
 power-key device, not touchscreen coordinates or PIN input.
+
+## Dev19 power transition
+
+Disabling the OEM VFX effect leaves the same roughly 580 ms delay. The doze
+service first requests UNKNOWN, then OFF about 500 ms later. Android's
+force-blanking flag does not change this path and is removed from dev19.
+
+A scoped DreamManagerService change maps the first UNKNOWN request to OFF
+only on panther, for SystemUI's DozeService, after current-token and canDoze
+validation. Subsequent explicit AOD states, brightness, wake cancellation,
+credentials and unrelated dreams retain their existing handling. The rebuilt
+classes2.dex passes Android dexdump, a full smali round trip, unchanged numeric
+hidden-API checks (70,152 entries), and comparison of 6,553 other classes.
+Dev19 live traces now show sleep-to-OFF of 199 ms and 87 ms; wake-to-ON is
+28 ms and 24 ms. Both cycles enter DOZE_SUSPEND afterward. Physical-key
+confirmation and longer screen-off testing remain open.
+
+Dev18 Bluetooth playback is confirmed by the user after restarting. AudioPolicy
+selects the Pixel software-A2DP configuration. Dev19 sets the property directly
+after load_persist_props, before AudioPolicy can select its configuration.
+The keyboard/Recents extension passes eleven isolated Android VM cases; these
+do not establish the physical feel of the feedback.
+
+Oppo MyDevices cards crashes in com.nearme.instant.xcard.CardBuilder.build.
+The separate Quick App platform (com.nearme.instant.platform) had been omitted
+by the optional-preload list. Its original signed APK installs without changing
+certificate checks and is restored to the next build's input. The user confirms widgets now work after this dependency restoration.
+
+## Dev20 physical power-key path
+
+Physical input differs from injected KEYCODE_SLEEP/WAKEUP. A four-press capture
+on s2mpg12-power-keys shows about five seconds between kernel KEY_POWER DOWN
+and policy handling; one delayed short press is even treated as a long press.
+libbinder reports the absent vendor.oplus.hardware.stability.oplus_project
+service did not start. lib_inputflingerEx.saupwkProcessKey calls that service
+on power-key down before dispatch.
+
+The native implementation checks persist.sys.saupwk_test before making that
+lookup. Dev20 enables this existing diagnostic early-return path during init
+and skips the two Java Theia power-key telemetry writers only on panther.
+Input dispatch, power semantics, emergency shortcuts and credential checks
+are not replaced. Device validation remains pending.
+
+The product update also restores Quick App platform (widgets confirmed working
+after installing its original signed APK) and removes alert-slider/three-stage
+key declarations and both donor slider-location properties.
+
+Dev20's restored Quick App runtime increases product size. The private test
+package uses an explicit 64 MiB logical reserve (the packaging default remains
+128 MiB); the measured final reserve is recorded in its manifest. Existing
+working apps were retained. This is not a public release package. Obsolete
+checksummed dev1–dev16 image links were cleaned to build it; dev15/dev17/dev18/
+dev19 and the Nothing rollback remain available. The Java telemetry guard
+passes 200 calls in 0 ms in an isolated Android process.
+
+Dev20 boots successfully. persist.sys.saupwk_test is true; AudioPolicy selects
+the Pixel software-A2DP XML on this first boot. Both slider feature queries
+return false, the three-stage feature is absent from pm list features, and the
+slider-location property is empty. The Quick App runtime is retained with its
+existing data. Physical power-button confirmation is still pending.
