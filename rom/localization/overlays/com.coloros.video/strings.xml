@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="browser_tools_server_env_debug_title">"Debug the server environment"</string>
+  <string name="browser_tools_server_env_one_key_switch_dialog">"Make sure you switch all domain names by one key?"</string>
+  <string name="coui_large_window_name">"Largescreen"</string>
+  <string name="coui_middle_window_name">"Middlescreen"</string>
+  <string name="coui_normal_window_name">"Small Screen"</string>
+  <string name="coui_small_window_name">"Miniscreen"</string>
+  <string name="film_core_multiple_normal">"Normal"</string>
+  <string name="permission_statement_read_music">"Media Player requires access to audio files to provide local audio play and management"</string>
+  <string name="permission_storage_denied_readmusic">"Allow Media Player to read audio files, then try again."</string>
+  <string name="permission_title_open_read_music">"Enable access to audio files"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="multimedia_daemon_kill_app_description">"The third backstage is playing an abnormally protected sound."</string>
+  <string name="multimedia_daemon_kill_audiosystem_description">"Audio System Abnormal Guardian Points"</string>
+  <string name="multimedia_daemon_mute_stream_description">"The caller's an abnormally protected sound."</string>
+  <string name="multimedia_daemon_release_audiotrack_description">"Sound resources are running out of silent daemons."</string>
+</resources>

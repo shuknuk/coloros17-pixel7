@@ -1,0 +1,76 @@
+{
+  "queryCarouselSeconds": 20,
+  "queryItems": [
+    {
+      "query": "Let's get you cleaned up."
+    },
+    {
+      "query": "Help me find a screenshot from the album."
+    },
+    {
+      "query": "I want to hear a healing song."
+    },
+    {
+      "query": "What would you do?"
+    },
+    {
+      "query": "Do we have chickens or eggs?"
+    },
+    {
+      "query": "What kind of diet is balanced?"
+    },
+    {
+      "query": "How to effectively learn a programming language"
+    },
+    {
+      "query": "Give me a brief overview of 100 years of loneliness."
+    },
+    {
+      "query": "What do you write about your personal advantage?"
+    },
+    {
+      "query": "Impact of artificial intelligence on employment"
+    },
+    {
+      "query": "SWOT analysis of the financial sector"
+    },
+    {
+      "query": "Write an opening words for the wine fair."
+    },
+    {
+      "query": "PPT outline for the new media operations programme "
+    },
+    {
+      "query": "I'm writing a book about friends traveling on weekends."
+    },
+    {
+      "query": "Write me a job search letter."
+    }
+  ],
+  "titles": [
+    {
+      "status": "init",
+      "subTitle": "Your AI companion",
+      "title": "The new Breeno"
+    },
+    {
+      "status": "toLogin",
+      "subTitle": "Smarter and more helpful",
+      "title": "The new Breeno"
+    },
+    {
+      "status": "queuing",
+      "subTitle": "Please wait",
+      "title": "In the queue"
+    },
+    {
+      "status": "welcome",
+      "title": "Welcome to the new Breeno"
+    },
+    {
+      "status": "toQueue",
+      "subTitle": "Your AI companion",
+      "title": "The new Breeno"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "defaultCollect": [
+    {
+      "query": "Clean up the storage space.",
+      "icon": "https://static-bot.nearme.com.cn/assets/image/202103/1614678720989-1571303154216-设置.png",
+      "defaultIconType": "ICON_SETTING",
+      "id": 74
+    },
+    {
+      "query": "\"I'm gonna charge you.\"",
+      "icon": "https://static-bot.nearme.com.cn/assets/image/202103/1614678737117-1569746608719-微信.png",
+      "defaultIconType": "ICON_WECHAT",
+      "id": 38
+    },
+    {
+      "query": "\"How's the weather today?\"",
+      "icon": "https://static-bot.nearme.com.cn/assets/image/202103/1614678737136-1571303125680-天气.png",
+      "defaultIconType": "ICON_WEATHER",
+      "id": 22
+    },
+    {
+      "query": "\"I want to see Douyin.\"",
+      "icon": "https://static-bot.nearme.com.cn/assets/image/202103/1614678731222-1598535123754-1591087930276-娱乐新闻60.png",
+      "defaultIconType": "ICON_NEWS",
+      "id": 44
+    },
+    {
+      "query": "\"Clean up WeChat trash.\"",
+      "icon": "https://static-bot.nearme.com.cn/assets/image/202103/1614678737117-1569746608719-微信.png",
+      "defaultIconType": "ICON_WECHAT",
+      "id": 71
+    },
+    {
+      "query": "\"Tell a joke.\"",
+      "icon": "https://static-bot.nearme.com.cn/assets/image/202103/1614678731409-1590464652910-笑话.png",
+      "defaultIconType": "ICON_JOKE",
+      "id": 43
+    }
+  ]
+}

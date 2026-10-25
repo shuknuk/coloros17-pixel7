@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">"Voice Awakening Service"</string>
+  <string name="voice_wakeup_service_content">"You are using the voice wake-up service"</string>
+  <string name="voice_wakeup_service_title">"Voice Awakening Service"</string>
+</resources>

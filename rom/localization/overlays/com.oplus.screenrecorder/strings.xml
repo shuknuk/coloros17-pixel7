@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="breeno_close_allow_fluid_cloud_alerts_settings">"All right, let's turn off the current cloud."</string>
+  <string name="breeno_close_front_camera_while_recording_screen">"Okay, set up a camera for you before you close it."</string>
+  <string name="breeno_close_record_privacy_protection_switch">"Okay, we've got privacy protection for you to turn off the video."</string>
+  <string name="breeno_close_record_screen_click_action">"All right. Recording the click for you to close the screen."</string>
+  <string name="breeno_close_recording_microphone_sound">"All right, so we've closed the microphone for you."</string>
+  <string name="breeno_close_recording_system_sound">"All right, turn off the recording system sound switch for you."</string>
+  <string name="breeno_close_screen_off_pause">"All right, stop recording for you to turn off the stench screen."</string>
+  <string name="breeno_item_text">"Record system sound"</string>
+  <string name="breeno_not_recorder_text">"It's not on the video right now."</string>
+  <string name="breeno_open_allow_fluid_cloud_alerts_settings">"All right, let's open the allowed fluid cloud alert."</string>
+  <string name="breeno_open_front_camera_while_recording_screen">"Okay, we've got your front camera on."</string>
+  <string name="breeno_open_front_camera_while_recording_screen_fail">"Okay, set up a page for your front camera when you open it."</string>
+  <string name="breeno_open_record_privacy_protection_switch">"All right, so we'll open the video for privacy protection."</string>
+  <string name="breeno_open_record_screen_click_action">"All right, we've opened the log screen clicks for you."</string>
+  <string name="breeno_open_recording_microphone_sound">"Okay, we've got the microphone for you."</string>
+  <string name="breeno_open_recording_system_sound">"All right, open the recording system sound switch for you."</string>
+  <string name="breeno_open_screen_off_pause">"All right, we've got a break for you."</string>
+  <string name="breeno_query_allow_fluid_cloud_alerts_settings">"Find settings for you to view the allowed fluid cloud alarms"</string>
+  <string name="breeno_recorder_pause_text">"Okay, the tape's suspended."</string>
+  <string name="breeno_recorder_resume_text">"All right, let's go."</string>
+  <string name="breeno_recorder_stop_text">"Okay, the tape's over."</string>
+  <string name="breeno_set_decrease_frame_rate">"Okay, let's lower the frame rate for you."</string>
+  <string name="breeno_set_increase_frame_rate">"All right, let's get you up on the screen."</string>
+  <string name="breeno_set_screen_recorder_definition">"All right, set screen recording-resolution settings for you to jump"</string>
+  <string name="breeno_skill_not_support_text">"I'm sorry, I don't support this voice skills at this time."</string>
+  <string name="breeno_sys_sound_close_text">"Disabled recording system sound switch"</string>
+  <string name="breeno_sys_sound_not_support_text">"Sorry, the current type does not support a recording sound switch."</string>
+  <string name="breeno_sys_sound_open_text">"The recording system sound switch has been opened"</string>
+  <string name="breeno_view_control_method_setting">"Finds you video control settings"</string>
+  <string name="breeno_view_definition_setting">"Found Clearness Settings for Screen Recording"</string>
+  <string name="breeno_view_frame_rate_setting">"Find Frame Rate Settings for Screen Recording"</string>
+  <string name="breeno_view_front_camera_setting">"Find pre-cam settings for you"</string>
+  <string name="breeno_view_record_privacy_protection_setting">"Found Video Privacy Settings for You"</string>
+  <string name="breeno_view_screen_click_action_setting">"Found Record Screen Click Action Settings for You"</string>
+  <string name="breeno_view_video_code_setting">"Found Video Encoding Settings for Screen Record"</string>
+  <string name="talkback_time_with_hour_detail">"Video-screened bullet window, duration %1$d Hours %2$d min %3$d sec button"</string>
+  <string name="talkback_time_with_min_detail">"Video-screened bullet window, duration %1$d min %2$d sec button"</string>
+  <string name="talkback_time_with_sec_detail">"\"Blow-screened bullet windows, duration %1$d Seconds button"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

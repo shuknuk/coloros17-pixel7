@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_chip_tab_position_in_group">"I don't think so. %1$d All right, all right. %2$d One."</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="widgetengine_editor_goods_img_item_text_btn">"Add Valley"</string>
+  <string name="widgetengine_editor_goods_img_key">"Select Valley()%1$d/%2$d）"</string>
+  <string name="widgetengine_editor_goods_img_key_editing">"Manage Valley Orders"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

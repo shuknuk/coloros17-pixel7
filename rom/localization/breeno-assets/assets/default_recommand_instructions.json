@@ -1,0 +1,128 @@
+{
+  "scenes": [
+    {
+      "package_name": [],
+      "scene_id": 1,
+      "scene_name": "Universal",
+      "tips": [
+        "Make me an alarm clock.",
+        "How's the weather today?",
+        "Make the screen brighter",
+        "Turn up the volume",
+        "What's so good around here?",
+        "What's the news today?",
+        "Exchange rate of the United States dollar",
+        "Why is there a rainbow after the rain?"
+      ],
+      "type": 1
+    },
+    {
+      "package_name": [],
+      "scene_id": 2,
+      "scene_name": "Headphones",
+      "tips": [
+        "Play Music",
+        "It's a good song these days.",
+        "Easy music.",
+        "That's a good folk song.",
+        "Zhou Jerry's song",
+        "Turn on the music station.",
+        "Play social news",
+        "Turn up the volume"
+      ],
+      "type": 2
+    },
+    {
+      "package_name": [
+        "com.android.calendar",
+        "com.coloros.calendar"
+      ],
+      "scene_id": 3,
+      "scene_name": "Calendar",
+      "tips": [
+        "What's my schedule?",
+        "Remind me to play a card at 6:00 p.m.",
+        "Remind me to buy food.",
+        "New Schedule",
+        "Monday morning reminds me of the meeting.",
+        "Remind me to call in five minutes."
+      ],
+      "type": 1
+    },
+    {
+      "package_name": [
+        "com.coloros.alarmclock"
+      ],
+      "scene_id": 4,
+      "scene_name": "Clock",
+      "tips": [
+        "Set an alarm at 8:00 tomorrow morning.",
+        "Countdown to three minutes.",
+        "Call me Monday to Friday at 7:00.",
+        "Close the 7 o'clock alarm.",
+        "Remove all alarm clocks"
+      ],
+      "type": 1
+    },
+    {
+      "package_name": [
+        "com.android.settings"
+      ],
+      "scene_id": 5,
+      "scene_name": "Settings",
+      "tips": [
+        "Open a personal hotspot.",
+        "Turn on undisturbed mode",
+        "Clear storage space",
+        "Bigger.",
+        "Lighten up a bit.",
+        "Change system language to English",
+        "Open wifi",
+        "Open Bluetooth."
+      ],
+      "type": 1
+    },
+    {
+      "package_name": [
+        "com.heytap.market",
+        "com.oppo.market"
+      ],
+      "scene_id": 6,
+      "scene_name": "Appliance store",
+      "tips": [
+        "Download WeChat",
+        "Download Alipay",
+        "Download Workgroup"
+      ],
+      "type": 1
+    },
+    {
+      "package_name": [
+        "com.heytap.health"
+      ],
+      "scene_id": 7,
+      "scene_name": "Healthapp",
+      "tips": [
+        "The heat of cucumber.",
+        "The efficacy of mountain medicine",
+        "Can diabetics eat grapes?"
+      ],
+      "type": 1
+    },
+    {
+      "package_name": [
+        "com.coloros.browser",
+        "com.heytap.browser",
+        "com.android.browser"
+      ],
+      "scene_id": 8,
+      "scene_name": "Browser",
+      "tips": [
+        "NBA",
+        "The lottery results.",
+        "Can I have some tea for the night?"
+      ],
+      "type": 1
+    }
+  ]
+}

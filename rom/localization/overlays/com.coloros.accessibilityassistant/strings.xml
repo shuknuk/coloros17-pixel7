@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="domestic_user_agreement_common_1_1_title_v1">"1.1 AI voice digests enable the translation of voice into text, translation into other languages based on voice and production of summaries based on text content, including the following functions:"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

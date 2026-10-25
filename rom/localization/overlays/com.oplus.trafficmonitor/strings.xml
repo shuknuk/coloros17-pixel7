@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_chip_tab_position_in_group">"I don't think so. %1$d All right, all right. %2$d One."</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="data_saver_assist_screen_text">"All right. Set it up here."</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="tts_current_user_not_support">"Setup of this feature is not supported in current mode"</string>
+  <string name="tts_no_sim">"No SIM cards currently available"</string>
+  <string name="tts_not_support_feature">"Sorry, this is not supported for the time being."</string>
+  <string name="tts_open_network_control">"Okay, I'm about to open the app network management page for you."</string>
+  <string name="tts_open_traffic_datausage_summary">"Okay, I'm going to open the traffic management page for you."</string>
+  <string name="tts_open_traffic_limit_1">"Okay, I'm gonna open the traffic limit page for you."</string>
+  <string name="tts_open_traffic_limit_2">"Okay, we're going to open the default traffic limit page for you."</string>
+  <string name="tts_open_traffic_rank">"Okay, I'm going to open the application flow line for you."</string>
+  <string name="tts_open_traffic_rank_2">"All right, you're about to get the default online card application lined up."</string>
+  <string name="tts_open_traffic_recharge">"Okay, we're gonna open the loading center for you."</string>
+  <string name="tts_open_wlan_data_usage_page">"Open WLAN flow management settings page for you"</string>
+  <string name="tts_set_network_disable_data">"All right, for you.%s is set to disable the network."</string>
+  <string name="tts_set_network_error">"The application does not support the modification of networking under the child model"</string>
+  <string name="tts_set_network_error_not_support_type">"I'm sorry, the equipment doesn't support the network."</string>
+  <string name="tts_set_network_error_not_support_type_for_app">"Sorry, this application doesn't support the network approach."</string>
+  <string name="tts_set_network_fail_google_app">"%s The network access rights change according to the network environment in which you are located."</string>
+  <string name="tts_set_network_fail_not_found_app">"Change not installed application is not supported"</string>
+  <string name="tts_set_network_mobile_data">"All right, for you.%s. The network is set to move data only."</string>
+  <string name="tts_set_network_wifi">"All right, for you.%s. The network is set to WLAN only."</string>
+  <string name="tts_set_network_wifi_mobile_data">"All right, for you.%s. The network is set to WLAN and move data."</string>
+  <string name="tts_set_traffic_limit_error">"Okay, we're about to open the monthly traffic limit for you. Please change the limit."</string>
+  <string name="tts_set_traffic_limit_no_params">"All right, please tell me the number of traffic you want to limit and the unit."</string>
+  <string name="tts_set_traffic_limit_success">"Okay, we've adjusted the traffic limit for you.%s。"</string>
+  <string name="tts_set_traffic_saver_off">"All right, we've saved you for closing the traffic."</string>
+  <string name="tts_set_traffic_saver_on">"All right, I'll save you for opening the flow."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

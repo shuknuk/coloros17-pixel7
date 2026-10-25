@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="clone_text_using_help">"Use help"</string>
+  <string name="close_it_here">"All right, let's close it here."</string>
+  <string name="create_it_here">"All right, let's create it here."</string>
+  <string name="try_it_again">"Sorry, page open failed. Try again."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

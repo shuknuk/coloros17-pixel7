@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="add_new_black_gesture_title">"Add Blackscreen gesture"</string>
+  <string name="aon_gesture_13_know">"Got it"</string>
+  <string name="aon_gesture_13_press_play_pause_video_tip">"Press forward with your hand and you can suspend or play the video"</string>
+  <string name="aon_gesture_13_slide_down_page_tip">"Wave your hand down, slide the page."</string>
+  <string name="aon_gesture_13_slide_up_answer_call_tip">"Put your hands up and pick up the call."</string>
+  <string name="aon_gesture_13_slide_up_page_tip">"Wave your hand up, slide it up."</string>
+  <string name="aon_gesture_13_stay_mute_call_tip">"One and a half seconds, silent."</string>
+  <string name="aon_gesture_13_support_app_not_install_status">"Not installed"</string>
+  <string name="aon_gesture_13_understand_more">"Learn more"</string>
+  <string name="apperceive_adjust_speaker_tips">"Toggle listener settings when you find a call"</string>
+  <string name="apperceive_auto_answer_tips">"Auto-heart settings when you find a caller"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="breen_close_arouse_wakeup">"Raised the bright screen when you close the lock"</string>
+  <string name="breen_close_black_screen_gesture">"All right. Turn off the black screen for you."</string>
+  <string name="breen_close_double_click">"Turns the double-click screens and stench screens off for you"</string>
+  <string name="breen_close_double_click_screen_off">"All right, double-click for you."</string>
+  <string name="breen_close_double_click_screen_on">"Okay, double-button for you."</string>
+  <string name="breen_close_double_click_screen_on_and_off">"All right, double-click and siphon for you."</string>
+  <string name="breen_close_double_click_screen_on_and_off_error">"All right, double-button for you.If you want to set a double-click sift screen, say to me, \"Open the double-click sift screen\" or \"Close the double-click stift.\""</string>
+  <string name="breen_open_arouse_wakeup">"Raise the bright screen when the lock screen has been opened for you, and more body senses can be enabled in settings"</string>
+  <string name="breen_open_arouse_wakeup_permission">"Please specify permissions to lift the bright screen while opening the lock in your senses."</string>
+  <string name="breen_open_black_screen_gesture">"All right. Black screen gestures for you."</string>
+  <string name="breen_open_double_click">"Double-click screens and syllables have been opened for you, and more black screen gestures can be opened in settings"</string>
+  <string name="breen_open_double_click_permission">"Make sure you have access to the black screen and open the double-button screens and stench screens."</string>
+  <string name="breen_open_double_click_screen_off">"All right, double-click for you."</string>
+  <string name="breen_open_double_click_screen_on">"All right, double-click the screen for you."</string>
+  <string name="breen_open_double_click_screen_on_and_off">"All right, open the double-buttons and siphons for you."</string>
+  <string name="breen_open_double_click_screen_on_and_off_error">"Okay, double-click for you.If you want to set a double-click sift screen, say to me, \"Open the double-click sift screen\" or \"Close the double-click stift.\""</string>
+  <string name="screen_off">"Always-on display"</string>
+  <string name="screen_on">"Brightscreen"</string>
+  <string name="screen_on_and_off">"Bright screens and siftscreens"</string>
+  <string name="smart_apperceive_slient_tips">"Flip your cell phone silent settings when you find a call"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

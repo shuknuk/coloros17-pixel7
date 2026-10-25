@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="toast_dc_already_disabled">"5G new call capability is closed."</string>
+  <string name="toast_dc_already_enabled">"5G new call capability is open."</string>
+  <string name="toast_dc_disabled">"5G new call capability closed."</string>
+  <string name="toast_dc_enabled">"5G new call capability turned on."</string>
+  <string name="toast_rus_disabled">"The RUS remote is closed and users are not allowed to operate"</string>
+  <string name="toast_valid_sim">"Please insert a valid SIM card"</string>
+</resources>

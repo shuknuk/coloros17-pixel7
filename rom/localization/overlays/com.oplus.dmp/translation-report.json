@@ -1,0 +1,14 @@
+{
+  "target_package": "com.oplus.dmp",
+  "resource_bindings": 410,
+  "local_model": "Argos zh-en 1.9",
+  "reused_or_translated_locally": true,
+  "format_tokens_preserved": true,
+  "residual_chinese": [],
+  "excluded_technical_resources": [
+    "gallery_tag_certificates_hans",
+    "gallery_tag_certificates_hant"
+  ],
+  "editorial_review_complete": false,
+  "runtime_verified": false
+}

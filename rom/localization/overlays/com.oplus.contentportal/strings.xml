@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="OPPO_mutual_transfer">"OPPO sharing"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="iphone_mutual_transfer">"Interpell with iphone"</string>
+  <string name="iphone_mutual_transfer_new">"Share with iphone"</string>
+  <string name="privacy_policy_domestic_3">"_Other Organiser %1$d Year %2$d Month %3$d Day"</string>
+  <string name="privacy_policy_domestic_4">"Effective date:%1$d Year %2$d Month %3$d Day"</string>
+  <string name="privacy_policy_export_2">"_Other Organiser %1$d Year %2$d Month %3$d Day"</string>
+  <string name="privacy_policy_export_3">"Effective date: %1$d Year %2$d Month %3$d Day"</string>
+  <string name="taote">"Rat."</string>
+</resources>

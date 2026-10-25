@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ReadCardCurrentTestSuccessRates" formatted="false">"Current test success rate: 0%"</string>
+  <string name="ReadCardCurrentTestTimes">"Total number of current tests: 0"</string>
+  <string name="ReadCardTestTime">"Please enter a single test time (ms) in the following box:"</string>
+  <string name="ReadCardTestTimes">"Please enter the total number of tests (30 per day for 3 years) in the box below:"</string>
+  <string name="TxCurrentTestSuccessRate" formatted="false">"Current current acquisition success rate: 0%"</string>
+  <string name="TxCurrentTestTimes">"Current total number of currents obtained: 0"</string>
+  <string name="TxCurrentThreshold">"Please enter the current threshold (mA) in the box below:"</string>
+  <string name="TxTestTime">"Please check single test time (ms) in the box below:"</string>
+  <string name="TxTestTimes">"Please test the total number (default 12 hours) in the box below:"</string>
+  <string name="nfc_readcard_test">"Nfc reading card pressure"</string>
+  <string name="nfc_readcard_test_summary">"Click to read the card pressure page"</string>
+  <string name="nfc_tx_continue_send">"Nfc Tx Launch Test"</string>
+  <string name="nfc_tx_continue_send_summary">"Click to access the Tx long hair test page"</string>
+</resources>

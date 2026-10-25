@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="export_dialog_title">"Select Export Format"</string>
+  <string name="export_to_excel">"Export to Excel"</string>
+  <string name="export_to_pdf">"Export to PDF"</string>
+  <string name="export_to_ppt">"Export as PPT"</string>
+  <string name="export_to_word">"Export to Word"</string>
+  <string name="osee_capture_not_available">"No valid picture recognized, please try again"</string>
+  <string name="osee_content_open_mic_permission">"Sweeping requires the use of microphone access to capture audio data"</string>
+  <string name="osee_export_word">"Export Word"</string>
+  <string name="osee_extract_result">"Extract Results"</string>
+  <string name="osee_extract_selected">"Selected"</string>
+  <string name="osee_extract_text">"Extract text"</string>
+  <string name="osee_foreign_language_translation">"Foreign language translation"</string>
+  <string name="osee_history">"History"</string>
+  <string name="osee_menu_circle_selection">"Circle Selection"</string>
+  <string name="osee_menu_doc_hq">"Super Clear Scan"</string>
+  <string name="osee_menu_doc_hq_simple">"It's so clear."</string>
+  <string name="osee_menu_draw_chart">"Diagram"</string>
+  <string name="osee_menu_draw_pic">"Drawings"</string>
+  <string name="osee_menu_extract_txt">"Ripping Text"</string>
+  <string name="osee_menu_other_title">"Other"</string>
+  <string name="osee_menu_recognize">"Identification of objects"</string>
+  <string name="osee_menu_summary">"Generate Summary"</string>
+  <string name="osee_menu_transform_doc">"Convert Document"</string>
+  <string name="osee_menu_translate">"Translation"</string>
+  <string name="osee_object_disclaimer">"The results of the identification are from third parties for information purposes only."</string>
+  <string name="osee_object_food_calorie">"Food heat"</string>
+  <string name="osee_object_product_price">"Equivalent"</string>
+  <string name="osee_object_remember_food">"Remember the meal."</string>
+  <string name="osee_recognize_record">"Identification records"</string>
+  <string name="osee_response_common_tips">"Easy to identify. Hold on to your words."</string>
+  <string name="osee_response_record_tips">"Let go of the hand. Move up and cancel."</string>
+  <string name="osee_scan_document">"Scan Documents"</string>
+  <string name="osee_setting">"Settings"</string>
+  <string name="osee_take_photo_translation">"Phototranslator"</string>
+  <string name="osee_title_open_mic_permission">"Please open the microphone access."</string>
+  <string name="osee_view_qa">"Questions and answers on the scene"</string>
+</resources>

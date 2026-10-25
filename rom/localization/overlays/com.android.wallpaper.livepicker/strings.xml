@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="create_new_window_success_tip">"New wallpaper created"</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

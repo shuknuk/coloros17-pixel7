@@ -381,7 +381,7 @@ The native implementation checks persist.sys.saupwk_test before making that
 lookup. Dev20 enables this existing diagnostic early-return path during init
 and skips the two Java Theia power-key telemetry writers only on panther.
 Input dispatch, power semantics, emergency shortcuts and credential checks
-are not replaced. Device validation remains pending.
+are not replaced. The user confirms the physical button responds correctly.
 
 The product update also restores Quick App platform (widgets confirmed working
 after installing its original signed APK) and removes alert-slider/three-stage
@@ -399,4 +399,244 @@ Dev20 boots successfully. persist.sys.saupwk_test is true; AudioPolicy selects
 the Pixel software-A2DP XML on this first boot. Both slider feature queries
 return false, the three-stage feature is absent from pm list features, and the
 slider-location property is empty. The Quick App runtime is retained with its
-existing data. Physical power-button confirmation is still pending.
+existing data. The user subsequently confirms the physical power button works.
+
+## Dev21 SIM/eSIM investigation
+
+The user confirms dev20 fixes physical power-button response. Pixel telephony
+reports two supported modems and allows DSDS, but only one was active. Calling
+the standard ITelephony.switchMultiSimConfig(2) API writes the persistent dsds
+configuration. Oppo components with one-slot caches crash during the live
+switch; after a normal restart both SIMs load and both subscriptions are visible,
+confirmed by the user. No profiles were erased or downloaded.
+
+The first report described no service, but a subsequent user-initiated normal
+call succeeds on dev21. Mobile data is still broken. Signal data is LTE while registration responses describe WCDMA.
+Dev21 tests IOplusRIL.DEFAULT on panther, retaining existing standard Android HAL
+operations and request tracking in place of optional OEM virtual-radio hooks.
+It also supplies a fresh-install DSDS property default; persisted user choices
+still take precedence. The WCDMA registration/LTE signal mismatch persists, so
+the standard extension experiment does not establish the cause or a fix.
+
+The candidate RIL class passes Android VM verification of two constructors and
+449 methods in an isolated app_process; this does not establish modem function.
+DEX round-trip, hidden-API preservation and full EROFS decode checks also pass.
+
+
+The user selected the physical SIM for data testing. Standard ISub and
+ITelephony APIs selected its subscription and enabled user data; no carrier
+profiles were edited. Both the eSIM and physical Internet APN returned modem
+setup failure 0x85, no network interface, and no Connectivity default network.
+[T2 documents](https://spb.t2.ru/journal/article/how-to-set-up-internet)
+the physical SIM's existing `internet` APN, so there is no basis
+for replacing it merely because data fails. A later check reports the physical
+SIM absent; reinsertion/confirmation is needed before further physical tests.
+
+## Radio property labels prepared after dev21
+
+The retained Pixel rild process repeatedly fails to read
+`telephony.ril.silent_reset`, which resolves to default_prop on the donor.
+Stock Pixel property contexts label it telephony_ril_prop and label
+`telephony.TnNtn.image_switch` telephony_modem_prop. Both types and their scoped
+access rules already exist in the retained vendor policy interface.
+`scripts/stage_pixel_radio_properties.py` restores these two exact stock labels
+without changing policy access rules. This corrects a demonstrated omission;
+it is not evidence that the data failure is resolved. The matching Android
+SELinux compiler links the full policy with neverallow checks enabled, and the
+rebuilt system_ext image passes a full EROFS decode.
+
+Dev22 flashes system_ext only, without wiping data, and boots successfully.
+The on-device context file hash matches the staged file, getprop -Z resolves
+silent_reset to telephony_ril_prop, SELinux remains enforcing, and the captured
+startup window has no recurrence of the rild access error or Java fatal
+exception. A deliberate shell getprop read is still denied by the stock scoped
+policy; the modem permission was restored without exposing the property to shell.
+The physical SIM still reports ABSENT and the eSIM LOADED. The current default
+network is Wi-Fi; mobile data and settled radio registration remain unresolved.
+A pending user question asks whether the physical card is still inserted.
+
+
+## Dev23 app compatibility and follow-up investigation
+
+The existing eSIM remains loaded but not registered after dev22. The user asked
+to focus on eSIM; standard APIs select its existing subscription for data,
+enable user data and request automatic network selection. The modem already
+reports automatic selection. A normal airplane-mode cycle does not restore
+registration. No profiles, carrier credentials or APNs were changed.
+
+The temporary non-NR preference test is rejected by the Oppo framework before
+it reaches the HAL, and the original mask is restored. This is separate from
+the boot-time modem INTERNAL_ERR responses to allowed-network-type requests.
+A request to map the eSIM to logical modem zero returns REQUEST_NOT_SUPPORTED;
+the original mapping remains intact. Google and donor RadioConfig transaction
+numbers and SlotPortMapping parcel field order match. No interface replacement
+is justified by those checks.
+
+Account Center opens com.heytap.msp.sdk.brand.BrandEnvActivity and displays
+that it only runs on certain devices. Its unchanged MSP SDK hashes Build.BRAND
+and accepts OnePlus, OPPO and realme, but rejects the current Google brand.
+Dev23 adds a post-fork application-bind compatibility path in oplus-framework:
+only system or updated-system packages com.oplus.account, com.heytap.browser
+and com.heytap.speechassist retain the donor OnePlus brand inside their process.
+The hardware guard remains panther. Global properties, manufacturer, model,
+fingerprint, APK signatures and package permissions are unchanged.
+
+Android 17 makes static final fields read-only through Field.set. The framework
+uses the VM's resolved field base/offset and reference-store API for this one
+process-local field; there are no hardcoded memory offsets or changes to Java
+access checks. Nine isolated tests run the exact injection and original MSP
+brand predicate, including exclusions for Google services and telephony. DEX
+round-trip preserves the other 6,400 classes and 87,888 hidden-API flags. The
+system image passes full EROFS decoding. Dev23 is flashed without wiping data
+and boots with SELinux enforcing. Its installed JAR hash matches the verified
+artifact, global ro.product.brand remains google, and the captured startup
+window has no framework fatal marker or compatibility warning. Actual app
+validation awaits the user PIN unlock.
+
+Breeno's nickname step logs error 3000400, but the UI advances to the style page.
+This is not established as the same local brand error or as a fix for remote AI
+service eligibility. User account data stays private in local traces.
+
+Smooth AOD has a separate hardware dependency. SystemUI queries Oppo's
+IDisplayPanelFeature service, feature 217 (0xd9); bit 2 enables workshop/smooth
+transition, bit 4 panoramic, and bit 8 all-day panoramic. The service is absent
+on Pixel. The smooth path also sends panel state values 2/3 (10/11 for gallery
+clock) to enter/leave panel-controlled AOD, so advertising the capability with a
+no-op service would leave its display handshake incomplete. No feature flag or
+panel capability has been enabled by this investigation. A software display
+state adapter is still needed before exposing that option.
+
+
+After dev23, PhoneSwitcher selects eSIM logical modem 1. RadioConfig's
+SET_PREFERRED_DATA_MODEM 1 receives a successful response. The eSIM remains
+loaded, so missing UI selection and an unaccepted preferred-data-modem command
+are not the current registration failure. The physical card is still absent.
+
+
+## Dev24 English resources
+
+The update adds signed resource overlays for 138 packages and a Breeno asset
+pack containing 27 translated display JSON/help files. Four protected packages
+retain private SDK strings that their overlayable policies do not expose.
+Formatting checks and nine host tests pass. The isolated Android loader test
+confirms English asset lookup, original resource/dictionary preservation and
+safe failure handling. The framework DEX round trip preserves the other 6,400
+classes and all 87,888 hidden-API flags.
+
+Both rebuilt EROFS images pass full decoding and AVB finalization without
+filesystem changes. The private package retains 67,399,680 bytes of logical
+partition headroom. System and system_ext flashed successfully without wiping
+user data; product, vendor_boot and vbmeta are unchanged from dev23. Android reports boot complete with SELinux enforcing and all 138 English
+overlays enabled. The installed framework/asset-pack hashes match their build
+artifacts; global brand remains Google. A Breeno resource lookup resolves the
+English AI Impressions title. Actual app UI checks await PIN unlock.
+
+
+## Dev25 Breeno captions
+
+After unlock on dev24, Breeno Settings has no Chinese text in its UI snapshot.
+The home screen and drawer still use compiled input hints and canned server
+greetings. Their selected caption strings are covered by a local exact-match
+glossary. Conversation/history views are outside the adapter's allowlist.
+Four additional bundled text-card labels are translated without modifying
+action payloads. Eleven host checks and a temporary Android test app pass;
+the app test confirms editor content and unselected/unmapped text are retained.
+
+The adapter is a small app-local JAR loaded after the guarded Breeno asset
+provider. It is not a boot-classpath addition or a background service. The
+framework round trip preserves 6,400 other classes and 87,888 hidden-API flags.
+Both rebuilt filesystems pass full decoding; the private package retains
+67,280,896 bytes of partition headroom. Dev25 flashed without a wipe and reports boot complete with SELinux enforcing.
+Installed framework, asset-pack and caption-JAR hashes match their verified
+artifacts. The captured startup has no system-process fatal marker. Breeno UI
+validation awaits the PIN unlock. A bounded shell diagnostic registers both
+Google wake-up tilt and pickup sensors successfully; physical event capture
+is still needed before changing wake behavior.
+
+
+## Dev26–27 camera and haptics
+
+Pixel Camera 9.8.102 installs unchanged. Restoring the original Pixel 7's
+PIXEL_2019_EXPERIENCE and PIXEL_2022_EXPERIENCE declarations removes its local
+compatibility rejection. The user confirms both rear and front photos save and
+open. The donor Oppo Camera still fails in FeatureManager and remains stopped.
+
+The system vibrator adapter maps selected named OEM effects to real Pixel
+primitives and exposes software style/strength controls. Conversion and actual
+patched-entrypoint tests pass. Dev27 corrects an injection placement error that
+left the first dev26 conversion guard behind an earlier return. Runtime records
+now show completed native primitives for Settings, SystemUI and three requests
+from a normal test APK. Qualcomm/RichTap hardware is not advertised; HE pattern
+playback is not implemented.
+
+The fingerprint optical-type correction is active, but enrollment still returns
+to Settings. Live startup tracing shows AuthService's Oppo-specific property
+fallback adds a legacy sensor and selects HidlToAidlSensorAdapter. Pixel has no
+such service; startup cleanup hangs and queues challenge requests. The next
+system-only update selects the already running native AIDL service on panther.
+No authentication, credential, biometric strength or template checks change.
+
+
+## Dev28 native fingerprint routing
+
+A panther-only AuthService initializer selects the declared native AIDL HAL.
+The rebuilt services.jar changes one class, preserving 6,789 other classes and
+89,590 hidden-API flags in its DEX. Other JAR members are retained unchanged.
+The filesystem passes full decoding and AVB verification; partition headroom
+is 67,268,608 bytes. The system-only flash completes without a data wipe.
+
+On-device services.jar matches the verified SHA-256. Startup now runs the native
+FingerprintStartUserClient, enumerates enrollments and completes both cleanup
+requests successfully. The scheduler returns to idle with zero HAL deaths and
+optical sensor type 3. Android reaches boot complete with SELinux enforcing.
+A subsequent real Settings attempt generates a challenge and starts native
+enrollment, then cancels without recorded acquisition or completion. SystemUI
+uses its own Oppo sensor-type property lookup; the optical UI still needs
+validation and adaptation. Enrollment/authentication are not yet verified.
+Temporary fingerprint verbose logging was restored after capture.
+
+
+## Dev29 optical fingerprint overlay
+
+The user confirms that dev28 enrollment has no on-screen target. ColorOS routes
+UDFPS requests to an Oppo drawing handler gated by an absent sensor-type
+property. The APK also retains Android's standard overlay and native
+refresh-rate provider. A panther/SystemUI-only framework hook selects those
+existing branches after real optical properties and the provider initialize.
+The helper has bounded initialization retries and no persistent background task.
+
+The isolated test uses the installed SystemUI classes and verifies guards plus
+property/provider preservation. The framework DEX audit preserves 6,921 other
+classes and 84,631 hidden-API flags; other existing JAR members remain unchanged.
+Full filesystem decode and AVB checks pass. The system-only flash retains data
+and 67,203,072 bytes of logical partition headroom. Android reaches boot complete
+with SELinux enforcing, and the installed framework hash matches the build.
+SystemUI logs successful selection of its Android optical overlay and native
+display-mode provider. The user confirms scanning works; the service records
+one enrolled fingerprint and one successful authentication, with zero HAL
+deaths. There is still no visible placement marker. Dev30 prepares that marker
+using the existing icon and HAL coordinates, plus stronger upper-slider haptics.
+
+
+## Dev30 placement marker and haptic strength
+
+The Android touch overlay does not draw an enrollment icon itself. On its
+native shown event, the helper adds SystemUI's existing fingerprint drawable
+at the HAL sensor bounds. The icon does not handle touches or take focus; it
+is removed with the native overlay. Coordinate checks cover all four rotations
+and preserve the original bounds.
+
+Touch strength gains extra amplitude in the upper half of the slider. Primitive
+scales are capped at the native maximum of 1.0; the lower half, mute, non-touch
+strengths and standard Android effects retain their behavior. The conversion
+test covers these limits and the earlier effect/exclusion cases. Only the
+helper DEX changes in oplus-services.jar; existing service DEX files are identical.
+
+The combined system image passes full decoding and AVB verification and flashes
+without a wipe. Android reports boot complete with SELinux enforcing. Both JAR
+hashes match the verified artifacts; the enrolled fingerprint is retained and
+HAL deaths remain zero. SystemUI selects its Android optical overlay. Visual
+marker attachment is confirmed by the live helper log, and the service records
+two successful post-update authentications with zero HAL deaths. Actual gesture
+records finish at LOW_TICK scale 0.76. Visual position and perceived strength
+await user confirmation.

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="proc_excessive_popup_message">"%1$s(%2$s@%3$s Run memory occupancy ( )%4$d)MB"</string>
+  <string name="proc_excessive_popup_negative_btn">"Got it"</string>
+  <string name="proc_excessive_popup_positive_btn">"Get feedback on the problem."</string>
+  <string name="proc_excessive_popup_title">"Apply memory anomaly hint"</string>
+</resources>

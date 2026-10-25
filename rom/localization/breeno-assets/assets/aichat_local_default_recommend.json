@@ -1,0 +1,19 @@
+{
+  "headInfo": {
+    "title": "Hi, I'm Breeno",
+    "subTitle": "Try asking: What's the weather like today?",
+    "guidText": "Try asking"
+  },
+  "queryItems": [
+    {
+      "query": "What's the weather like?"
+    },
+    {
+      "query": "Make the screen brighter"
+    },
+    {
+      "query": "Turn up the volume"
+    }
+  ],
+  "styleType": 3
+}

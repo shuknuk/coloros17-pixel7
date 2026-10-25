@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="abbrev_chinese_date">"MMMd Day"</string>
+  <string name="aod_abbrev_day_month_day_no_year_alarm">"MMMd Day EEE"</string>
+  <string name="app_name_base">"AI, that's great."</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="clock_red_chinese_date_format">"MMMd Day"</string>
+  <string name="keyguard_forget_studyspace_password_resume_tip">"If you forgot your password, you can reset it by turning it off and on again on the settings page of learning space."</string>
+  <string name="keyguard_studyspace">"Learning space"</string>
+  <string name="keyguard_unlock_with_studyspace_password">"Enter the password for learning space"</string>
+  <string name="oplus_wired_suppervooc_charge">"Super Flash"</string>
+  <string name="oplus_wired_vooc_charge">"Flash"</string>
+  <string name="oplus_wireless_vooc_charge">"Wireless flash"</string>
+  <string name="osee_basic_install_cancel">"Cancel"</string>
+  <string name="osee_basic_install_conform">"Install"</string>
+  <string name="osee_basic_install_message">"Use this feature to update %1$s) , which can be used normally after the update, and this update does not consume any traffic"</string>
+  <string name="osee_basic_install_success">"“%1$s Updated"</string>
+  <string name="osee_basic_install_title">"Use this feature to update %1$s”"</string>
+  <string name="osee_basic_installing_tip">"Updating..."</string>
+  <string name="qs_carrier_separator">"Zirconium"</string>
+  <string name="tts_open_fingerprint_quick_start_failed">"This machine does not support fingerprint sped-off."</string>
+  <string name="tts_open_fingerprint_quick_start_succeed">"Okay, we've opened your fingerprint sped page for you."</string>
+</resources>

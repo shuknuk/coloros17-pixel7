@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="authorize_description">"Digital car key service is a bottom-up service used to perform the digital car key function.In order to provide basic functionality, this service needs to network for certificate registration and synchronisation of server data, read location information to find nearby equipment, use blue teeth and open NFC to connect vehicles and transmit data.This service only acquires or applies for the above-mentioned privileges when you use the function.If you choose to \" agree to and use \" , you will agree and access the above functions.For more information, see the Personal Information Protection Policy."</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="dialog_user_statement_negative_button">"Disagree"</string>
+  <string name="dialog_user_statement_positive_button">"Agreed and used"</string>
+  <string name="dialog_user_statement_welcome">"Welcome."</string>
+  <string name="exit_bt">"Exit"</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="nearby_devices_subtitle">"Equipment used to scan nearby equipment for match-making and connection"</string>
+  <string name="personal_information_protect_policy">"Privacy Policy"</string>
+  <string name="settings_dialog_location_message">"Digital Car Key Service requires a Location Information permission to perform a Bluetooth scan (please select \" always allowed \" on the Location Information Permission page)"</string>
+  <string name="settings_dialog_location_title">"Enable Location Information Permissions"</string>
+  <string name="settings_dialog_message">"Digital Car Key Service requires Bluetooth connection by using a `near device' permission"</string>
+  <string name="settings_dialog_negative_button">"Cancel"</string>
+  <string name="settings_dialog_positive_button">"Settings"</string>
+  <string name="settings_dialog_title">"Enable \"near device\" permissions"</string>
+  <string name="strength_service_sub_information">"Digital car key service is a bottom-up service for the digital car key function.This service requires access to the network, the use of blue teeth, and the use of NFC."</string>
+  <string name="title">"User information"</string>
+  <string name="tx_manual_cancel">"Manual Cancel"</string>
+  <string name="tx_manual_download">"User Manual Download"</string>
+  <string name="tx_mobile_out_memory">"Cell phone memory is inadequate"</string>
+  <string name="tx_network_error">"Network anomaly"</string>
+  <string name="tx_other_error">"Other anomalies"</string>
+  <string name="ua_settings_dialog_negative_button">"Cancel"</string>
+  <string name="ua_settings_dialog_positive_button">"Settings"</string>
+  <string name="ua_settings_dialog_title">"Please set the lock password first."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

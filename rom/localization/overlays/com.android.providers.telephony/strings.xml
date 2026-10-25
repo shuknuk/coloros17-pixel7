@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="cu_3gnet_name">"Wall 3G Internet connection."</string>
+  <string name="cu_3gwap_name">"Wall 3G on the Internet."</string>
+</resources>

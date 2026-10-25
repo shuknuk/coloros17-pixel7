@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="asr_batch_update_cellular_title">"Use flow update"</string>
+  <string name="asr_composite_info_content_desc">"Further information"</string>
+  <string name="asr_download_error_generic">"Download failed. Please try again later"</string>
+  <string name="asr_download_success_toast">"Offline Language Package Downloaded"</string>
+  <string name="asr_download_updated_toast">"Offline language package updated"</string>
+  <string name="asr_downloading_action_cancel_download">"Cancel download"</string>
+  <string name="asr_downloading_action_close">"Close"</string>
+  <string name="bad_internet">"The network is poor. Please try again."</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="llm_download_control_cancel_update">"Unupdate"</string>
+  <string name="llm_learn_more_dialog_message">"The offline large model operates locally on the device and provides you with an AI capability when you are off the grid and protects data privacy.The first download takes a long time and the relevant AI functionality can be used when the installation is complete without a network."</string>
+  <string name="llm_learn_more_dialog_title">"About the large offline model"</string>
+  <string name="llm_model_download_cellular_title">"Use traffic to download large models"</string>
+  <string name="llm_model_download_interrupted_summary">"%1$d Download of a large model aborted, please try again later"</string>
+  <string name="llm_model_update_dialog_title_cellular">"Use flow update"</string>
+  <string name="llm_model_update_dialog_title_default">"Update the side large model"</string>
+  <string name="llm_not_enabled_dialog_message_installed">"Use this feature first requires the offline large model to be enabled."</string>
+  <string name="llm_not_enabled_dialog_message_pending">"Use this feature first to download and enable a large offline model."</string>
+  <string name="llm_not_enabled_dialog_message_update">"Use this feature first to update and enable a large offline model."</string>
+  <string name="llm_not_enabled_dialog_title">"Is the offline large model enabled?"</string>
+  <string name="offline_desc_ai_remove">"Provide offline photo analysis and generation"</string>
+  <string name="offline_desc_ai_search">"Provide offline photo analysis capability for Albums to enhance photo search effects"</string>
+  <string name="offline_desc_fill_light">"Offline regulates light effects in photos"</string>
+  <string name="offline_desc_smart_fill">"Recommendations for offline card information analysis and completion forms for albums"</string>
+  <string name="offline_desc_voice_scribe">"Provision of off-line abstract capability for calls, meetings, videos (Chinese only)"</string>
+  <string name="offline_large_model_download_manage_title">"Manage a large side model"</string>
+  <string name="offline_large_model_uninstall_dialog_message_intro">"After unmounting, the following offline AI functions cannot be used:"</string>
+  <string name="offline_large_model_vl_download_abort">"AndesLVM  ⁇  Installation Interrupted"</string>
+  <string name="offline_large_model_vl_nano_download_abort">"AndesVL-Nano  ⁇  Installation Interrupted"</string>
+  <string name="offline_title_smart_fill">"The card proposal."</string>
+  <string name="toast_llm_model_download_success">"%1$s Installed"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

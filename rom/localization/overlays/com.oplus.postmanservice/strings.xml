@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="add_fault">"Add buried content"</string>
+  <string name="app_notification_summary">"Check notification class switch settings to ensure that notification messages are available in a timely manner"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="fault_injection">"Simulation of failure injection."</string>
+  <string name="global_notification_summary">"Check notification class switch settings to ensure that notification messages are available in a timely manner"</string>
+  <string name="global_notification_title">"Global Notification Management Settings"</string>
+  <string name="inject_fault">"Injection failure."</string>
+  <string name="input_stamp_id">"Enter a buried ID"</string>
+  <string name="json_key">"Enter the key for the buried field"</string>
+  <string name="json_value">"Enter value of buried field"</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="prompt">"Method I: 1: Fill in the key value of the burial point, and click \" Add the burial point\" to fill the burial site Map;2. Enter burial point ID after completion of Map and write the burial site to stamp.db by clicking on \"injection failure\""</string>
+  <string name="prompt2">"Method II: 1. Write the burial point content (which corresponds to the value in the logmap column in stamp.db) into the text and be named stamp.txt and import the cell phone/sdcard/catalogue;2. Fill in the burial point ID for the burial point in the burial point input ID box and click \" Injection failure \" for stamp.db"</string>
+  <string name="result">"Results:"</string>
+  <string name="stamp_content">"Put something in there."</string>
+  <string name="test">"Test"</string>
+  <string name="tv_stamp_id">"Put some ID on it."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

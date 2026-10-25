@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="no_support_float_bar">"The current interface does not support the use of the sidebar, please exit and try again"</string>
+  <string name="open_float_bar_first">"Please check the user's information first, and then confirm it and you'll be using the smart sidebar."</string>
+  <string name="open_float_bar_setting">"Please enable the smart sidebar/open the smart sidebar switch to drag the buoy"</string>
+  <string name="open_float_bar_success">"Draws the Smart Sidebar for you"</string>
+  <string name="tx_manual_cancel">"Manual Cancel"</string>
+  <string name="tx_mobile_out_memory">"Cell phone memory is inadequate"</string>
+</resources>

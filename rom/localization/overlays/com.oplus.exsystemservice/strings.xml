@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="personal_privacy_title">"Privacy Policy"</string>
+  <string name="toast_save_finish">"Saved to File Management"</string>
+  <string name="type_issue_adsp_crash">"Adsp abnormal."</string>
+  <string name="type_issue_modernreboot">"Modem restart"</string>
+  <string name="type_issue_venus_crash">"Venus is abnormal."</string>
+  <string name="type_issue_wcn_crash">"wcn anomaly"</string>
+  <string name="view_detail">"View"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

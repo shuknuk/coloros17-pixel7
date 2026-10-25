@@ -1,0 +1,29 @@
+{
+  "queryItems": [
+    {
+      "query": "Make me an alarm clock."
+    },
+    {
+      "query": "How's the weather today?"
+    },
+    {
+      "query": "Make the screen brighter"
+    },
+    {
+      "query": "Turn up the volume"
+    },
+    {
+      "query": "What's so good around here?"
+    },
+    {
+      "query": "What's the news today?"
+    },
+    {
+      "query": "Exchange rate of the United States dollar"
+    },
+    {
+      "query": "Why is there a rainbow after the rain?"
+    }
+  ],
+  "title": ""
+}

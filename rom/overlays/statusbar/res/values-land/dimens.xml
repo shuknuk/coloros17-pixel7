@@ -1,0 +1,3 @@
+<resources>
+    <dimen name="status_bar_height">@*android:dimen/status_bar_height_landscape</dimen>
+</resources>

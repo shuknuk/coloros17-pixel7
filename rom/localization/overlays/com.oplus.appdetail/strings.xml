@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="appeal_supervision_risk">"Click on complaint"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_large_window_name">"Largescreen"</string>
+  <string name="coui_middle_window_name">"Middlescreen"</string>
+  <string name="coui_normal_window_name">"Small Screen"</string>
+  <string name="coui_small_window_name">"Miniscreen"</string>
+  <string name="risk_of_counterfeit_app_desc_span_click_appeal">"The complaint"</string>
+  <string name="risk_of_counterfeit_app_desc_span_splice">"If you're a developer, you can.%s, ensure that normal installation is applied."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

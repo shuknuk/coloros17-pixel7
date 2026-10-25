@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="font_size_default_new">"Default"</string>
+  <string name="font_size_extra_large">"It's huge."</string>
+  <string name="font_size_large_new">"Big."</string>
+  <string name="font_size_medium">"Medium"</string>
+  <string name="font_size_small">"Small"</string>
+  <string name="tts_not_support">"Sorry, this function is not supported for the time being."</string>
+  <string name="ux_app_name_visibility_close">"Okay, show you the application name switches."</string>
+  <string name="ux_app_name_visibility_open">"Okay, open the display application name switch for you."</string>
+  <string name="ux_app_name_visibility_query">"Finds you display application name settings"</string>
+  <string name="ux_art_close_not_allowed_mono">"The ART+ icon resource cannot be closed because it is currently a monochrome icon."</string>
+  <string name="ux_query_app_icon_size">"Found icon size settings for you."</string>
+  <string name="ux_query_app_name">"Finds you the display application name settings."</string>
+  <string name="ux_query_app_name_font_size">"You can find a name size setting entry for the desktop."</string>
+  <string name="ux_set_app_icon_size">"All right, resize the icon for you."</string>
+  <string name="ux_set_app_name_font_size">"All right, resize the name for you."</string>
+  <string name="ux_set_art_close">"All right, close the ART+ icon resource for you."</string>
+  <string name="ux_set_art_open">"All right, open ART+ icon resource for you."</string>
+  <string name="ux_set_dark_icon">"Okay, adjust the dark icon settings for you."</string>
+  <string name="ux_set_icon_radius">"All right, adjust the icon angle for you."</string>
+  <string name="ux_set_icon_style">"All right, adjust the icon style for you."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

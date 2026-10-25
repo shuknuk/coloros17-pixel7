@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="cancel">"Cancel"</string>
+  <string name="collect_personal_info_inventory">"Express list of collections of personal information"</string>
+  <string name="content_statement_and_terms_device">"“Find” requires access to the network, do you agree?"</string>
+  <string name="coui_large_window_name">"Largescreen"</string>
+  <string name="coui_middle_window_name">"Middlescreen"</string>
+  <string name="coui_normal_window_name">"Small Screen"</string>
+  <string name="coui_small_window_name">"Miniscreen"</string>
+  <string name="f_string_network_fail_error_message">"Network request failed"</string>
+  <string name="f_string_network_null_error_message">"Network response is empty"</string>
+  <string name="f_string_network_status_tips_no_connect">"No network connection"</string>
+  <string name="f_string_network_unknown_error_message">"Unknown anomaly"</string>
+  <string name="f_string_ui_error_connect">"Current network connection failed, please check the network or try again later"</string>
+  <string name="find_authorized_login_summary">"After binding WeChat/QQ, help to identify and retrieve account codes when equipment is lost"</string>
+  <string name="find_authorized_login_title">"Triangular Login Authorization"</string>
+  <string name="find_boot_agree">"Agree"</string>
+  <string name="find_boot_app_name">"Find"</string>
+  <string name="find_boot_cancel">"Cancel"</string>
+  <string name="find_boot_content_statement_and_terms_device">"“Find” requires access to the network, do you agree?"</string>
+  <string name="find_boot_cta_content">"\"Find\" is an application for long-range positioning, locking or erasing of privacy data in the device.In order to perform the above functions, we need to access the device identifier (IMEI), access the network, read location information, read application lists, use notifications, and use bluetooth.We undertake that your personal information will be used only for the purposes we have declared.See for details the search for personal information protection policies and user protocols."</string>
+  <string name="find_boot_cta_content_link">"\"Find\" is an application for long-range positioning, locking or erasing of privacy data in the device.In order to perform the above functions, we need to access the device identifier (IMEI), access the network, read location information, read application lists, use notifications, and use bluetooth.We undertake that your personal information will be used only for the purposes we have declared.Detail View %1$s and %2$s。"</string>
+  <string name="find_boot_more">"More"</string>
+  <string name="find_boot_personal_privacy_cta_content_hyperlinks">"Policy for the protection of personal information"</string>
+  <string name="find_boot_user_agreement">"Terms of Service"</string>
+  <string name="find_device_e_bike_name">"Bicycle"</string>
+  <string name="find_list_top_tip">"How to improve security before equipment is lost"</string>
+  <string name="find_safe_setting_summary">"Improved security before equipment is lost"</string>
+  <string name="find_thing_not_connect_tips">"Unable to connect, go to \"%s Operation"</string>
+  <string name="privacy_policy_ok">"Agree"</string>
+  <string name="select_country_ac_load_more_footer_doing_update">"Loading..."</string>
+  <string name="select_country_cancel">"Cancel"</string>
+  <string name="third_info_share_inventory">"List of third-party information-sharing"</string>
+  <string name="verify_sys_get">"Got it"</string>
+  <string name="verify_sys_verify_cancel">"Cancel"</string>
+  <string name="verify_sys_verify_id">"Authentication"</string>
+</resources>

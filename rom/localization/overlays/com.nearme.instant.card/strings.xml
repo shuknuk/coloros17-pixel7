@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="strengthen_fallback_title_1x2">"Please open the Smart Service Framework."</string>
+  <string name="tx_manual_cancel">"Manual Cancel"</string>
+  <string name="tx_manual_download">"User Manual Download"</string>
+  <string name="tx_mobile_out_memory">"Cell phone memory is inadequate"</string>
+  <string name="tx_network_error">"Network anomaly"</string>
+  <string name="tx_other_error">"Other anomalies"</string>
+</resources>

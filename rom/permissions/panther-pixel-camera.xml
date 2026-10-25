@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <!-- Original Pixel 7 capabilities used by Pixel Camera's compatibility gate. -->
+    <feature name="com.google.android.feature.PIXEL_2019_EXPERIENCE" />
+    <feature name="com.google.android.feature.PIXEL_2022_EXPERIENCE" />
+</permissions>

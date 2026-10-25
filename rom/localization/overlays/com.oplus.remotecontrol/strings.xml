@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="feedback_purpose_of_use">"Target analysis for equipment properties"</string>
+  <string name="feedback_usage_scenarios">"Help and feedback"</string>
+  <string name="personal_information_collection">"Information-gathering instructions"</string>
+  <string name="remote_control_bandwidth_title">"Bandwidth %d KB/s；"</string>
+  <string name="remote_control_collect_data">"None of the above collections or the content of the information include today's data"</string>
+  <string name="remote_control_collect_frequency">"%d Times"</string>
+  <string name="remote_control_collection_status">"Collection"</string>
+  <string name="remote_control_connect_type_title">"Connection:%s；"</string>
+  <string name="remote_control_delayed_title">"Delay:%s ms；"</string>
+  <string name="remote_control_desktop_menu_more">"More"</string>
+  <string name="remote_control_device_content">"When connecting and using remote devices"</string>
+  <string name="remote_control_device_model">"Device compatibility judgement (processed locally only)"</string>
+  <string name="remote_control_feedback_bug">"Feedback recommendations and bugs"</string>
+  <string name="remote_control_feedback_help">"Help and feedback"</string>
+  <string name="remote_control_fps_title">"Frame rate:%d fps；"</string>
+  <string name="remote_control_information_content">"Information Contents"</string>
+  <string name="remote_control_not_support">"%s Function, not supported at this time"</string>
+  <string name="remote_control_once_click_unlock_action_turn_off">"Close"</string>
+  <string name="remote_control_performance_close">"Remotely controlled performance monitoring is off."</string>
+  <string name="remote_control_performance_open">"Long-range control is on."</string>
+  <string name="remote_control_privacy_application_data">"Type of application data"</string>
+  <string name="remote_control_privacy_client_version">"Client version information"</string>
+  <string name="remote_control_privacy_contact_address">"QQ/cell/mail"</string>
+  <string name="remote_control_privacy_contact_information">"Contact information"</string>
+  <string name="remote_control_privacy_device_attribute">"Device Properties Information"</string>
+  <string name="remote_control_privacy_device_brand">"Equipment branding"</string>
+  <string name="remote_control_privacy_device_hardware_information">"Device hardware information"</string>
+  <string name="remote_control_privacy_device_model">"Type"</string>
+  <string name="remote_control_privacy_device_model_number">"Device Model"</string>
+  <string name="remote_control_privacy_device_name">"Device Name"</string>
+  <string name="remote_control_privacy_device_screen_resolution">"Device Screen Resolution"</string>
+  <string name="remote_control_privacy_device_software">"Device Software Information"</string>
+  <string name="remote_control_privacy_device_version">"OS Version"</string>
+  <string name="remote_control_privacy_error_log">"Error Log Report"</string>
+  <string name="remote_control_privacy_feedback_content">"Annex for feedback content (text, pictures)"</string>
+  <string name="remote_control_privacy_operat_system_name">"Operating system version name"</string>
+  <string name="remote_control_privacy_report_info">"Put some information in it."</string>
+  <string name="remote_control_privacy_share_content_policy_01">"Part of our products/services is provided by a third-party service provider, and in order to provide you with the functions/services of your choice, we need to share the necessary personal information with a third party after obtaining or ensuring that the third party obtains your authorized consent, as well as other cases that comply with the legal and regulatory requirements.You can use this list to find out how third parties will handle your personal information:"</string>
+  <string name="remote_control_privacy_share_content_policy_02">"Third-party SDK list"</string>
+  <string name="remote_control_privacy_share_content_policy_03">"Name of SDK:%1$s"</string>
+  <string name="remote_control_privacy_share_content_policy_04">"Name of third-party company:%s"</string>
+  <string name="remote_control_privacy_share_content_policy_05">"Personal information collected by third parties: IP addresses of mobile and computer addresses, mac addresses"</string>
+  <string name="remote_control_privacy_share_content_policy_06">"None"</string>
+  <string name="remote_control_privacy_share_content_policy_07">"Device rights to be called by a third party:&lt;font color=#8b8b8b&gt;Bluetooth Permissions,&lt;/font&gt;Allow access to network privileges,&lt;font color=#8b8b8b&gt;View network status privileges, view Wi-Fi network status privileges, change audio settings,&lt;/font&gt;Write/read external storage rights,&lt;font color=#8b8b8b&gt;Vibration rights, access to front desk services, access to paired Bluetooth devices&lt;/font&gt;"</string>
+  <string name="remote_control_privacy_share_content_policy_08">"Fulfilling function/scenario:&lt;font color=#8b8b8b&gt;1. Remote desktop viewing and control;2. Remote sound transmission;3. Remote file transfer and management&lt;/font&gt;"</string>
+  <string name="remote_control_privacy_share_content_policy_09">"Achieving objectives:&lt;font color=#8b8b8b&gt;Provision of services to connect remote equipment through the network;(a) Accomplish the cross-device audio input output;(a) Achieving file transfer and file management functionality;Provide the necessary operational tips and feedback;Ensuring that services are provided on a continuous basis when the application is in operation at the front desk;Supports the use of input devices when connecting to Bluetooth devices&lt;/font&gt;"</string>
+  <string name="remote_control_privacy_share_content_policy_10">"Treatment: SDK collection"</string>
+  <string name="remote_control_privacy_share_content_policy_11">"Third-party official network link:%1$s"</string>
+  <string name="remote_control_privacy_share_content_policy_12">"Third-party privacy policy link:%1$s"</string>
+  <string name="remote_control_privacy_share_content_policy_13">"Sunflower SDK"</string>
+  <string name="remote_control_privacy_share_content_policy_14">"Baedri Information Technology Inc., Shanghai"</string>
+  <string name="remote_control_privacy_share_content_policy_15">"Personal information we obtain from third parties:%1$s"</string>
+  <string name="remote_control_privacy_update_time_policy">"_Other Organiser %s"</string>
+  <string name="remote_control_purpose_of_use">"Purpose of use"</string>
+  <string name="remote_control_settings_title">"Remote control computer"</string>
+  <string name="remote_control_tcp">"TCP Forward"</string>
+  <string name="remote_control_udp">"UDP forwarding"</string>
+  <string name="remote_control_usage_scenarios">"Use scene"</string>
+  <string name="speech_remote_control_setting_page">"A remote control computer page has been opened for you."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

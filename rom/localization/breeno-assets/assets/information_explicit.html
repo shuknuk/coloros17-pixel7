@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Express list of collections of personal information</title>
+    <style>
+        *{
+          padding: 0;
+          margin: 0;
+          box-sizing: border-box;
+        }
+        html, body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: "OPPOSans 2.14";
+            user-select: none;
+            text-size-adjust: 100%;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-font-smoothing: antialiased;
+            height: 100%;
+            min-height: 100%;
+        }
+        p {
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+          padding:0 0.72rem 0.72rem 0.72rem;
+          word-break: break-word;
+        }
+        .table {
+            margin: 0.2rem 0;
+            border-top: 0.02rem solid #737373;
+        }
+        .table tr th {
+          color: rgba(0, 0, 0, 0.85);
+        }
+        .table tr td {
+          color: rgba(0, 0, 0, 0.55);
+        }
+        .table tr th, .table tr td {
+            border-right: 0.02rem solid #737373;
+            border-bottom: 0.02rem solid #737373;
+            font-size: 0.3rem;
+            line-height: 0.42rem;
+            text-align: left;
+            padding: 0.18rem 0.12rem;
+            vertical-align: initial;
+        }
+        .table tr th:first-child, .table tr td:first-child {
+          border-left: 0.02rem solid #737373;
+        }
+        .table a {
+          color: #2660F5;
+          text-decoration: none;
+        }
+        /*暗色模式样式*/
+        /* .dark .table {
+            border-top: 0.02rem solid rgba(255, 255, 255, 0.55) !important;
+        } */
+        .dark .table tr th {
+          color: rgba(255, 255, 255, 0.85) !important;
+        }
+        .dark .table tr td {
+          color: rgba(255, 255, 255, 0.55) !important;
+        }
+        /* .dark .table tr th, .dark .table tr td {
+            border-right: 0.02rem solid rgba(255, 255, 255, 0.55) !important;
+            border-bottom: 0.02rem solid rgba(255, 255, 255, 0.55) !important;
+        }
+        .dark .table tr th:first-child,  .dark .table tr td:first-child {
+          border-left: 0.02rem solid rgba(255, 255, 255, 0.55) !important;
+        } */
+    </style>
+    <script src="./assets/common/js/lib/breeno-bridge.js"></script>
+</head>
+
+<body><nav><a href="file:///android_asset/pixel_original/information_explicit.html">Original Chinese</a></nav>
+  <div class="container">
+    <table class="table" cellspacing="0">
+        <thead>
+            <tr>
+                <th style="width: 25%;">Business function/scenario</th>
+                <th style="width: 25%;">Purpose of collection</th>
+                <th style="width: 25%;">Collection Method</th>
+                <th style="width: 25%">Personal Information Fields</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Voice activation</td>
+                <td>To wake up the semantics.</td>
+                <td>User Active Input</td>
+                <td>Soundprints</td>
+            </tr>
+            <tr>
+                <td>Use of voice assistants</td>
+                <td>To achieve interaction between voice assistants and users</td>
+                <td>User Active Input</td>
+                <td>Voice Command</td>
+            </tr>
+            <tr>
+                <td>Apply on/off</td>
+                <td>More accurate implementation of functional isolation skills for different applications</td>
+                <td>APP Automatic Collection</td>
+                <td>Application installation status and version number</td>
+            </tr>
+            <tr>
+                <td>SMS.</td>
+                <td>To get the text from the voice.</td>
+                <td>APP Automatic Collection</td>
+                <td>Text Message Contents</td>
+            </tr>
+            <tr>
+                <td>Use voice assistants to call and query phone records</td>
+                <td>For a more accurate search of the call records.</td>
+                <td>APP Automatic Collection</td>
+                <td>I'm going to get the phone records.</td>
+            </tr>
+            <tr>
+                <td>Enables, for example, the opening of an APP playing music</td>
+                <td>To better open the associated APP</td>
+                <td>APP Automatic Collection</td>
+                <td>Installed application list, associated APP installation status</td>
+            </tr>
+            <tr>
+                <td>Read Notifications</td>
+                <td>In order to achieve the announcement of the broadcast,</td>
+                <td>APP Automatic Collection</td>
+                <td>Information about the content of the notification</td>
+            </tr>
+            <tr>
+                <td>Music playing</td>
+                <td>In order to make the music accurate,</td>
+                <td>APP Automatic Collection</td>
+                <td>Software Usage Records, Music List</td>
+            </tr>
+            <tr>
+              <td>Line up, make reservations.</td>
+              <td>To make phone reservations.</td>
+              <td>User Active Input</td>
+              <td>Telephone number</td>
+          </tr>
+          <tr>
+              <td>Smart Home Control</td>
+              <td>In order to achieve control of the intelligent family,</td>
+              <td>APP Automatic Collection</td>
+              <td>A smart home product bound under the user ' s Kaiser account.</td>
+          </tr>
+          <tr>
+              <td>Map navigation, takeout, food, film tickets, etc.</td>
+              <td>To provide location-based map navigation, takeout, food, film tickets, etc.</td>
+              <td>APP Automatic Collection</td>
+              <td>Geographic Information</td>
+          </tr>
+          <tr>
+              <td>Telephone charge/flow charge</td>
+              <td>To make it possible to fill it.</td>
+              <td>User Active Input</td>
+              <td>Cell phone number, charge value</td>
+          </tr>
+          <tr>
+            <td>Line up, make reservations.</td>
+            <td>To make phone reservations.</td>
+            <td>User Active Input</td>
+            <td>Telephone number</td>
+        </tr>
+        <tr>
+            <td>Smart Home Control</td>
+            <td>In order to achieve control of the intelligent family,</td>
+            <td>APP Automatic Collection</td>
+            <td>A smart home product bound under the user ' s Kaiser account.</td>
+        </tr>
+        <tr>
+            <td>Map navigation, takeout, food, film tickets, etc.</td>
+            <td>To provide location-based map navigation, takeout, food, film tickets, etc.</td>
+            <td>APP Automatic Collection</td>
+            <td>Geographic Information</td>
+        </tr>
+        <tr>
+            <td>Telephone charge/flow charge</td>
+            <td>To make it possible to fill it.</td>
+            <td>User Active Input</td>
+            <td>Cell phone number, charge value</td>
+        </tr>
+        <tr>
+            <td>Associated user data services</td>
+            <td>To capture user preferences for applications to help users make default choices</td>
+            <td>APP Automatic Collection</td>
+            <td>Device Identification Code</td>
+        </tr>
+        <tr>
+            <td>Customise Sound</td>
+            <td>To achieve the personalization of Breeno's voice.</td>
+            <td>User Active Input</td>
+            <td>Audio data for the training of sound</td>
+        </tr>
+        <tr>
+            <td>Video call.</td>
+            <td>To make video calls.</td>
+            <td>User Active Input<br>APP Automatic Collection</td>
+            <td>Current login number, mobile phone number of registered account, device ID, telephone number of contact</td>
+        </tr>
+        <tr>
+            <td>Cybersecurity, product optimization, risk control</td>
+            <td>Cybersecurity, product optimization, risk control</td>
+            <td>APP Automatic Collection</td>
+            <td>User equipment information (including equipment name, equipment model, IMEI number, mobile phone model, MAC address, serial number, IP address, operating system version), how user and user equipment interacts with Breeno (including changes to passwords after login of account numbers, changes to bound cell phone numbers, mailbox numbers, complaints records, etc.), time and duration of use of Breeno, search through service inputSearch for words, event information on software, such as restart, upgrade, error, crash, etc.)</td>
+        </tr>
+        <tr>
+            <td>Account login, registration</td>
+            <td>Complete the log-in or registration of the Kaiser account;Account Name Authentication</td>
+            <td>Users submit them at their own initiative<br>APP Automatic Collection</td>
+            <td>Cell phone number or e-mail address, password, registered text message;User name and ID number</td>
+        </tr>
+        <tr>
+            <td>Add "Breeno User Experience Improvement Plan"</td>
+            <td>Maintain safe and stable operation of the product or service provided and optimize the product or service experience</td>
+            <td>User Active Input</td>
+            <td>Voice content</td>
+        </tr>
+        <tr>
+            <td>Notification Delivery</td>
+            <td>Send information to users in a timely manner</td>
+            <td>APP Automatic Collection</td>
+            <td>User equipment information (including equipment name, equipment model, mobile phone identification code, mobile phone model, Mac address, serial number, IP address, operating system version, etc.)</td>
+        </tr>
+        <tr>
+            <td>Activities, prizes, user research services</td>
+            <td>Contacts with participating users and awards</td>
+            <td>User Active Input</td>
+            <td>Name, cell phone number, address, address, bank account and Alipay account information</td>
+        </tr>
+        <tr>
+          <td>After-sale services, client support</td>
+          <td>Product issues, maintenance of customer equipment and provision of other customer care and support services</td>
+          <td>User Active Input<br>APP Automatic Collection</td>
+          <td>Equipment information such as IMEI, user name, mobile phone number, e-mail address, address, log records, etc., as well as audio recordings of communication with the client's services</td>
+      </tr>
+      <tr>
+          <td>Participation in the Breeno training programme</td>
+          <td>For accurate service delivery</td>
+          <td>User Active Input</td>
+          <td>User-defined voice commands and responses, including text and audio</td>
+      </tr>
+      <tr>
+          <td>Command recommendation</td>
+          <td>Provide instructional recommendations according to the user ' s equipment status</td>
+          <td>APP Automatic Collection</td>
+          <td>Battery power, cell-phone brightness</td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+<script>
+  let compareVersionCode = (leftVersion, rightVersion) => {
+      let left = leftVersion.split('.');
+      let right = rightVersion.split('.');
+      for (let i = 0; i < left.length; i++) {
+          if (parseInt(left[i]) < parseInt(right[i])) {
+              return -1;
+          } else if (parseInt(left[i]) > parseInt(right[i])) {
+              return 1;
+          }
+      }
+      if (left.length !== right.length) return left.length < right.length ? -1 : 1;
+      return 0;
+  }
+
+  function getRem () {
+      /* rem计算 */
+      var viewPort = Math.min(Math.max(document.documentElement.clientWidth, document.body.scrollWidth), 360);
+      var originRootFontSize = (viewPort / 10.8);
+      document.documentElement.style.fontSize = originRootFontSize + 'px';
+      if (window.breenoBridge && window.breenoBridge.getAppVersion) {
+          // 550之后模板开启了沉浸式，所以需要隐藏后退按钮
+          const isImmersiveMode = compareVersionCode(window.breenoBridge.getAppVersion(), '5.5.0') >= 0;
+          if(isImmersiveMode){
+              document.querySelector('.nav-bar').classList.add('pt100')
+              document.querySelector('.container').classList.add('content_pd100')
+          }
+      }
+  }
+  function addStyle (rules) {
+      var styleElement = document.createElement('style');
+      var frag = document.createDocumentFragment();
+      frag.appendChild(document.createTextNode(rules));
+      styleElement.appendChild(frag);
+      document.getElementsByTagName('head')[0].appendChild(styleElement);
+  }
+
+  window.addEventListener('resize', getRem);
+  window.addEventListener('DOMContentLoaded', ()=>{
+      getRem()
+      if (window.HeytapTheme) {
+          if(window.HeytapTheme.isNight()){
+              var bgColor = '#000000'
+              document.body.classList.add('dark');
+              addStyle('.control-wrapper {background-color:'+ bgColor +';}')
+          }
+
+      }
+  });
+  window.addEventListener('load', getRem);
+  getRem()
+</script>
+</html>

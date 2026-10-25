@@ -1,0 +1,314 @@
+[
+  {
+    "informationKey": "collect_user_basic_voice_print",
+    "informationType": "User Basic Information",
+    "informationName": "Script Information",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Voice Awakening",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_user_basic_phone_number",
+    "informationType": "User Basic Information",
+    "informationName": "Cell phone number",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Queue seating skills, caller/flow-loading skills, completion of Kaiser account login or registration, account identification, to facilitate our contact with you and to give you an incentive, notification of delivery of SMS or e-mail notice, feedback advice or BUG, video calls and query contact status",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution, account log-in, registration, participation in events, dispatch of notifications, help and feedback, video call function"
+  },
+  {
+    "informationKey": "collect_user_basic_account_info",
+    "informationType": "User Basic Information",
+    "informationName": "Kaiser account ID, image, user name, web identification information (SSOID)",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Smart home control, distribution of points through user accounts, user self-improvement of account content, video call, querying contact status, large-language model application function to generate responses based on user voice or text commands, Breno photo studio limited validation, ensuring that every request for live-view dialogue is from the real user of OPPO mobile phone",
+    "informationCollectScene": "Voice awakening, voice command recognition and execution, account crediting, account enhancement, video call, BreenoAI, Breeno Photography, lined up in the Breeno call, reality question and answer"
+  },
+  {
+    "informationKey": "collect_user_basic_id_number",
+    "informationType": "User Basic Information",
+    "informationName": "ID number",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Users perfect their account contents",
+    "informationCollectScene": "Improved account information"
+  },
+  {
+    "informationKey": "collect_user_basic_age",
+    "informationType": "User Basic Information",
+    "informationName": "Age",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Users are self-improvements of account content, individualized instructions recommended",
+    "informationCollectScene": "Improved account information, individualized recommendations, personalized tourism planning"
+  },
+  {
+    "informationKey": "collect_device_app_state",
+    "informationType": "Device Information",
+    "informationName": "Application installation status and version number",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Open applications, download applications, and execute specific actions in voice commands",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_device_message",
+    "informationType": "Device Information",
+    "informationName": "Text Message Contents",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Unread SMS function",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_device_in_call_record",
+    "informationType": "Device Information",
+    "informationName": "I'm going to get the phone records.",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Phone calls, call logs.",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution, Breeno call."
+  },
+  {
+    "informationKey": "collect_device_notification_content",
+    "informationType": "Device Information",
+    "informationName": "Information about the content of the notification",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Read Notifications",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_device_smart_home_products",
+    "informationType": "Device Information",
+    "informationName": "A smart home product tied to the Kaiser account.",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Smart Home Control",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_device_clock_info",
+    "informationType": "Device Information",
+    "informationName": "Alarm message",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Alarm Alarm Service",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_device_current_content",
+    "informationType": "Device Information",
+    "informationName": "Content of the picture on the current phone interface",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Read screen function",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_device_duid",
+    "informationType": "Device Information",
+    "informationName": "Developer identifier (DUID)",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Get application preferences for selection and sorting, open video calls, query contact status, recommend appropriate information, applications or services according to your usage habits, network security, product optimization, risk control",
+    "informationCollectScene": "Voice awakening, voice command recognition and execution, video call function, Breeno recommendations, security management, product optimization, Breeno calls, circle selection, photo questions and answers, screen answers"
+  },
+  {
+    "informationKey": "collect_device_oaid",
+    "informationType": "Device Information",
+    "informationName": "Anonymous Device Identifier (OAID)",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Get application preferences for selection and sorting, recommend appropriate information to you in accordance with your usage habits, and ensure that every request for scene dialogue comes from the real users of OPPO mobile phones",
+    "informationCollectScene": "Personalized recommendations, reality questions and answers"
+  },
+  {
+    "informationKey": "collect_device_status_info",
+    "informationType": "Device Information",
+    "informationName": "Information on the state of equipment (power of equipment, brightness of equipment)",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "To recommend to you appropriate information, applications or services, personalized instructions based on your usage habits",
+    "informationCollectScene": "Breeno recommendations, personalized recommendations"
+  },
+  {
+    "informationKey": "collect_device_usage_record",
+    "informationType": "Device Information",
+    "informationName": "Records of equipment usage",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "To recommend appropriate information, applications or services according to your usage habits",
+    "informationCollectScene": "Breeno's proposal"
+  },
+  {
+    "informationKey": "collect_device_network_and_bluetooth_status",
+    "informationType": "Device Information",
+    "informationName": "Network and Bluetooth Connect status",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "To recommend appropriate information, applications or services according to your usage habits",
+    "informationCollectScene": "Breeno recommends, Breeno calls."
+  },
+  {
+    "informationKey": "collect_device_network_info",
+    "informationType": "Device Information",
+    "informationName": "Network Information",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Notification of delivery of service texts, e-mail notifications",
+    "informationCollectScene": "Call for delivery. Breno."
+  },
+  {
+    "informationKey": "collect_device_os",
+    "informationType": "Device Information",
+    "informationName": "Operating systems",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Notifications send service text messages, mail alerts, network security, product optimization, risk control",
+    "informationCollectScene": "Notification delivery, security management, product optimization, Breeno call."
+  },
+  {
+    "informationKey": "collect_device_notification_status",
+    "informationType": "Device Information",
+    "informationName": "Notification Bar Status",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Notification of delivery of service texts, e-mail notifications",
+    "informationCollectScene": "Call for delivery. Breno."
+  },
+  {
+    "informationKey": "collect_device_name",
+    "informationType": "Device Information",
+    "informationName": "Device Name",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Cybersecurity, product optimization, risk control",
+    "informationCollectScene": "Safety management, product optimization, Breeno call."
+  },
+  {
+    "informationKey": "collect_device_model",
+    "informationType": "Device Information",
+    "informationName": "Device Model",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Cybersecurity, product optimization, risk control",
+    "informationCollectScene": "Safety management, product optimization, Breeno call, circle selection, photo question and answer, screen question and answer"
+  },
+  {
+    "informationKey": "collect_device_ip",
+    "informationType": "Device Information",
+    "informationName": "IP Address",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Cybersecurity, product optimization, risk control",
+    "informationCollectScene": "Safety management, product optimization, Breeno call."
+  },
+  {
+    "informationKey": "collect_usage_voice_command",
+    "informationType": "Use process information",
+    "informationName": "Voice Command",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Every request for a voice assistant to interact with you, match positions and movements with voice commands, Breeno remembers, ensures scene dialogue and AI real-time screen dialogue comes from real users of OPPO phones",
+    "informationCollectScene": "Voice awakening, voice command recognition and execution, Breeno space, live-view questions and answers, AI real-time screen dialogue"
+  },
+  {
+    "informationKey": "collect_usage_location_info",
+    "informationType": "Use process information",
+    "informationName": "Geographic Information",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "Map navigation, takeout, food, film tickets, weather service alerts, recommendations to you for appropriate information, applications or services according to your usage habits, individualized instructions, ensuring that every request for a live dialogue is from the real users of OPPO's mobile phone, confirmation of the exact location of the starting point and destination of a taxi",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution, Breeno recommendations, personalized recommendations, personalized tourism planning, scenery questions and answers, and one-clicking."
+  },
+  {
+    "informationKey": "collect_usage_train_voice_data",
+    "informationType": "Use process information",
+    "informationName": "Trained audio data in sound",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Personalized customization for broadcasting sound",
+    "informationCollectScene": "Customise Sound"
+  },
+  {
+    "informationKey": "collect_usage_voice_and_text_command",
+    "informationType": "Use process information",
+    "informationName": "Text Command",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Large language model application to generate responses based on a user voice or text command",
+    "informationCollectScene": "BreenoAI"
+  },
+  {
+    "informationKey": "collect_usage_call_record",
+    "informationType": "Use process information",
+    "informationName": "Sound recording.",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Respond to your claims, provide real-time voice-to-text, real-time text-to-speech and automatically generate responses based on the context of the call, resulting in text summaries based on the content of the call",
+    "informationCollectScene": "Customer service, Breno."
+  },
+  {
+    "informationKey": "collect_usage_auto_pick_customization_record",
+    "informationType": "Use process information",
+    "informationName": "Automatically listen to custom audio recordings",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "User-defined automatic voice greeting",
+    "informationCollectScene": "Breeno on the phone."
+  },
+  {
+    "informationKey": "collect_usage_auto_pick_customization_text",
+    "informationType": "Use process information",
+    "informationName": "Automatically listen to custom text",
+    "informationCollectType": "Passive Access",
+    "informationCollectPurpose": "User-defined automatic voice greeting",
+    "informationCollectScene": "Breeno on the phone."
+  },
+  {
+    "informationKey": "collect_usage_recognition_text_during_call",
+    "informationType": "Use process information",
+    "informationName": "Text after call voice recognition",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Check for Breeno phone records.",
+    "informationCollectScene": "Breeno on the phone."
+  },
+  {
+    "informationKey": "collect_usage_call_text_summary",
+    "informationType": "Use process information",
+    "informationName": "Summarizing the conversation text",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Check for Breeno phone records.",
+    "informationCollectScene": "Breeno on the phone."
+  },
+  {
+    "informationKey": "collect_usage_call_duration",
+    "informationType": "Use process information",
+    "informationName": "Length of call",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Check for Breeno phone records.",
+    "informationCollectScene": "Breeno on the phone."
+  },
+  {
+    "informationKey": "collect_usage_caller_number",
+    "informationType": "Use process information",
+    "informationName": "Call number.",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Check for Breeno phone records.",
+    "informationCollectScene": "Breeno on the phone."
+  },
+  {
+    "informationKey": "collect_device_note_message",
+    "informationType": "Device Information",
+    "informationName": "An AI Call Summary Information on Signing",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Breeno supports Query Summary",
+    "informationCollectScene": "Voice awakening, voice order recognition and execution"
+  },
+  {
+    "informationKey": "collect_usage_doc_information",
+    "informationType": "Use process information",
+    "informationName": "Document Information",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Optimizing the availability and effectiveness of document question and answer functions for use in AI writing",
+    "informationCollectScene": "Document questions and answers, AI writing"
+  },
+  {
+    "informationKey": "collect_usage_image_information",
+    "informationType": "Use process information",
+    "informationName": "Picture",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Enable interaction between voice assistants and you, create digital alternations for template photo integration, use for AI writing",
+    "informationCollectScene": "Reply to Custom Commands, Circle Selection, Photo Questions & Questions, Screen & Questions, Breeno Photo Library, AI Writing"
+  },
+  {
+    "informationKey": "collect_usage_screen_recognition",
+    "informationType": "Use process information",
+    "informationName": "Screen recognition",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Recognize screen information (including pictures, text) and recommend functionality services based on current screen information",
+    "informationCollectScene": "Circles, photo questions and answers, screen questions and answers, screen content recommendations, AI real-time screen dialogues"
+  },
+  {
+    "informationKey": "collect_usage_camera_info",
+    "informationType": "Use process information",
+    "informationName": "Camera live.",
+    "informationCollectType": "Active Access",
+    "informationCollectPurpose": "Generate responses based on real-time images",
+    "informationCollectScene": "Questions and answers on the scene"
+  }
+]

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="card_button_text">"Immediate application"</string>
+  <string name="card_content">"Public recruitment was opened on August 30th."</string>
+  <string name="card_subject">"It's a rare application."</string>
+  <string name="card_title">"Request for an upgrade internal check"</string>
+  <string name="instructions_for_use">"Description of use"</string>
+  <string name="name_card_item">"Upgrade Guide"</string>
+  <string name="upgrade_common_sense">"Upgrade common sense."</string>
+  <string name="view_now">"Check immediately"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

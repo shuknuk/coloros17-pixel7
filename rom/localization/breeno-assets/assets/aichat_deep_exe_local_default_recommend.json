@@ -1,0 +1,76 @@
+{
+  "headInfo": {
+    "welcomeText": "Plan, think and get things done 🤔\nTry a complex task 📄",
+    "guidText": "Try asking",
+    "img": null,
+    "subTitle": "Research mode plans and works through complex tasks. Give it a try.",
+    "title": "Hi, I'm Breeno"
+  },
+  "items": [
+    {
+      "multimodalInfo": null,
+      "imgUrl": "https://static2-bot.nearme.com.cn/assets/image/202506/1749088567690-Agent行业发展研究报告.jpg",
+      "actionInfos": [
+        {
+          "traceId": null,
+          "sourceMode": null,
+          "appName": null,
+          "autoDownload": null,
+          "versionCode": null,
+          "content": "breenovoice://speechassist.heytap.com/openpage?package_name=com.oppo.speechassist.virtual&type=webpage&url=https%3A%2F%2Fstatic-bot.nearme.com.cn%2Fdailyh5%2Fdeep-research%2Findex.html%23%2F%3FisReplay%3D1%26resourceId%3D1749116302000%26source%3D109",
+          "scene": null,
+          "actionType": "deepLink",
+          "instruction": null,
+          "pkgName": null,
+          "appId": null,
+          "exitDialog": null,
+          "order": 0
+        }
+      ],
+      "darkImgUrl": "https://static2-bot.nearme.com.cn/assets/image/202506/1749088570621-Agent行业发展研究报告.jpg",
+      "subTitle": "Science and Technology Front",
+      "labelText": "Example",
+      "source": "oprCfg",
+      "title": "Agent Industry Research PDF Report",
+      "businessType": "",
+      "showPlayButton": false,
+      "isAssertData": true
+    },
+    {
+      "multimodalInfo": null,
+      "imgUrl": "https://static2-bot.nearme.com.cn/assets/image/202506/1749088608766-深圳周边短途旅行规划.jpg",
+      "actionInfos": [
+        {
+          "traceId": null,
+          "sourceMode": null,
+          "appName": null,
+          "autoDownload": null,
+          "versionCode": null,
+          "content": "breenovoice://speechassist.heytap.com/openpage?package_name=com.oppo.speechassist.virtual&type=webpage&url=https%3A%2F%2Fstatic-bot.nearme.com.cn%2Fdailyh5%2Fdeep-research%2Findex.html%23%2F%3FisReplay%3D1%26resourceId%3D1749116303000%26source%3D109",
+          "scene": null,
+          "actionType": "deepLink",
+          "instruction": null,
+          "pkgName": null,
+          "appId": null,
+          "exitDialog": null,
+          "order": 0
+        }
+      ],
+      "darkImgUrl": "https://static2-bot.nearme.com.cn/assets/image/202506/1749088611317-深圳周边短途旅行规划.jpg",
+      "subTitle": "Holiday travel",
+      "labelText": "Example",
+      "source": "oprCfg",
+      "title": "Short trip planning around Shenzhen",
+      "businessType": "",
+      "showPlayButton": false,
+      "isAssertData": true
+    }
+  ],
+  "interveneList": [
+    {
+      "interveneSource": "fullScreen_DeepExeIntervene",
+      "needCallback": true,
+      "contentId": "1001136"
+    }
+  ]
+}

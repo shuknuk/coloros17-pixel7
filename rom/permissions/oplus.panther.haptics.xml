@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<oplus-config>
+    <!-- Implemented by the system PixelHaptics adapter; no Qualcomm/RichTap HAL. -->
+    <oplus-feature name="oplus.software.vibrator_lmvibrator" />
+    <oplus-feature name="oplus.hardware.vibrator_style_switch" />
+</oplus-config>

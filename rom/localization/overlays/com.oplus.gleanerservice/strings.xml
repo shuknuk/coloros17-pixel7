@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="auto_payment_notification_user_notice_content">"The bottom-up capability of the “Breeno Memory” automated account keeping function is provided by the “Intelligence Enhancement Service”.This service needs to network and access your location information, use blue teeth, read call status and mobile network information, identify fitness campaigns, read calendars, read call records, read text messages, send notifications, access nearby Wi-Fi devices, access application lists, read notifications, and use these permissions for functional optimization and upgrading.This service only obtains or applies for the above-mentioned privileges when you use the function, reads the notice to obtain the applicable billing notices for Alipay, Cloud Flash, etc., and identifies and extracts information about the amount of the bill, the business, the time of payment, etc.If you choose to \" agree to and use it \" , you will agree and start full functionality."</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

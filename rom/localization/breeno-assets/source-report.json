@@ -1,0 +1,118 @@
+{
+  "source_apk_sha256": "8ac5e4b5a00a43492fdf04a4620bd02e3efe0a19fdbb15dbe6960feb81e987d4",
+  "files": [
+    {
+      "path": "assets/aichat_deep_exe_local_default_recommend.json",
+      "source_sha256": "79e04a15941eb9cb81eee7dd8d84364666ef10e7e280df018e86a1da39b9cc01"
+    },
+    {
+      "path": "assets/aichat_local_default_recommend.json",
+      "source_sha256": "300667d411202c1b40f935d0055713dfbbbaef4649b5bf6eef6f3fd25154b764"
+    },
+    {
+      "path": "assets/aichat_seedling_card_default_config.json",
+      "source_sha256": "74caa50297b51be82b9d5ce888d782cb2bd00b682b1e30c446551b50626613ca"
+    },
+    {
+      "path": "assets/breen_childlike_agreement.html",
+      "source_sha256": "bac6ce1665d67b7d86ff46f4c39c55c2cb62de8eb6b878a84b044133471b729d"
+    },
+    {
+      "path": "assets/breeno_complaint.html",
+      "source_sha256": "b9e2e28e47ee66a4da371a010bf96e358296b0abe5f2fbe038aa4458e69f7321"
+    },
+    {
+      "path": "assets/breeno_privacy_statement.html",
+      "source_sha256": "3b72894b51e772909628ff5f2c9dca8b3452b7c0d1bf06a17ce4a989ce7c52b7"
+    },
+    {
+      "path": "assets/breeno_user_agreement.html",
+      "source_sha256": "83e6cbdc0968077dd0dc10103105e61927fc52a3a0653ce2f1f1588520c3330c"
+    },
+    {
+      "path": "assets/breeno_user_conduct.html",
+      "source_sha256": "f54c308a98f2d09916ee48581c6f66a5b289a53fdaa4ca73c9782fa6a184e01e"
+    },
+    {
+      "path": "assets/breeno_user_experience_improvement_plan.html",
+      "source_sha256": "7e4dbe10e37a854d914f2196aecc52ed9f022e8865a4dbcac35b579d3e8a1c29"
+    },
+    {
+      "path": "assets/breeno_user_tort.html",
+      "source_sha256": "ba88e035c2fdfed293c95fd5a7bf8a519d0f3673543ae1658fc1e671a73c8a67"
+    },
+    {
+      "path": "assets/breeno_user_violation.html",
+      "source_sha256": "66b5451668aef5738cc2f1b243882c656671795bea91ffcfb4547da55d39dc29"
+    },
+    {
+      "path": "assets/care_default_query.json",
+      "source_sha256": "36df0810d31a78dbe99bfeaaf2cfbe1245c66fda289d38a23345ed397ba83a31"
+    },
+    {
+      "path": "assets/common_default_query.json",
+      "source_sha256": "b841614dac78d2035ae4b625776f4134ad5543f9f1e41a1e7eb372186ba0b2cb"
+    },
+    {
+      "path": "assets/default_recommand_instructions.json",
+      "source_sha256": "3b4a03a810815464c05ae02d6f9492fbd604144981a54b9ddc94a8a3875313c3"
+    },
+    {
+      "path": "assets/feedback_html/err.html",
+      "source_sha256": "faba00000c593e1b7ff01adcc45eb4014a349f3f1d5d0d46a1e4abb0ab11db03"
+    },
+    {
+      "path": "assets/information_explicit.html",
+      "source_sha256": "2137d1ad98336038e04ef714ac801491753016e2a4b8f64b36db3f6970c2f313"
+    },
+    {
+      "path": "assets/information_share.html",
+      "source_sha256": "0df6afbc3ca8437430773194f3b243355d195cf41137bcb4ecaf6ceb89b15ec8"
+    },
+    {
+      "path": "assets/information_table.json",
+      "source_sha256": "2c70d56100b89ccef63f6c177e265e5ce9ef26b53a027c6904e52281a43fda23"
+    },
+    {
+      "path": "assets/large_server_suggest_greet_four2two_card.json",
+      "source_sha256": "517a082bcd28e37176dd0d9afb62a470165fa4ea91bf1c9b9163ef8f3c664c28"
+    },
+    {
+      "path": "assets/mini_server_suggest_greet_card.json",
+      "source_sha256": "90e58d889d6b800ea19751cbff7a686b4d7d6b4c7fbf61c110671411b0476c46"
+    },
+    {
+      "path": "assets/new_recommend_local_default_recommend.json",
+      "source_sha256": "14266bed2b31a93a6741822399879b2d0d4c2a9beccd3f844c4ea57f4cf048ce"
+    },
+    {
+      "path": "assets/policy/algorithm_and_model_filing_statement.html",
+      "source_sha256": "a3d5bf0c569a934aab8cbb0b5de50fd70b28cedecd3823db36f2f4e5b9dab153"
+    },
+    {
+      "path": "assets/policy/application_permission.html",
+      "source_sha256": "0b8316b42aaf3bb538e6c68e229578c2d7f2d014c3be4f2c4d939fe42a2d1c1f"
+    },
+    {
+      "path": "assets/policy/information_share.html",
+      "source_sha256": "441bc7d624f3fc989cd55ebf68a7e5880817992fb62d88d1dde47bbae750348a"
+    },
+    {
+      "path": "assets/policy/privacy/1.0.4.html",
+      "source_sha256": "66615454348e0cea00a82c5cd2ffab6ad4058ad96135da610faa05a278b11f6b"
+    },
+    {
+      "path": "assets/policy/user/1.0.0.html",
+      "source_sha256": "511ced68566595131582b85f2926ac1994c8080c064497ecc0acff0ef6bfdde5"
+    },
+    {
+      "path": "assets/user_agreement.html",
+      "source_sha256": "233c0f81da72e60054f3af167ca4bbd2e66e990813cac820233aaf783b83fe35"
+    }
+  ],
+  "visible_text_nodes": 1937,
+  "mode": "render",
+  "command_dictionaries_modified": false,
+  "user_data_read": false,
+  "scripts_and_styles_translated": false
+}

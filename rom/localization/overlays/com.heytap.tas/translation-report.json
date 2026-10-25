@@ -1,0 +1,16 @@
+{
+  "target_package": "com.heytap.tas",
+  "resource_bindings": 4014,
+  "local_model": "Argos zh-en 1.9",
+  "reused_or_translated_locally": true,
+  "format_tokens_preserved": true,
+  "residual_chinese": [],
+  "excluded_technical_resources": [
+    "bus",
+    "qcpn_unlock_type_text_period_verify_regex",
+    "subway",
+    "transport"
+  ],
+  "editorial_review_complete": false,
+  "runtime_verified": false
+}

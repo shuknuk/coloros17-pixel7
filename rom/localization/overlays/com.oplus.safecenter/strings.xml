@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="fraud_accessibility_dialog_btn_close">"Close Application"</string>
+  <string name="fraud_accessibility_dialog_btn_keep_open">"Continue"</string>
+  <string name="fraud_accessibility_dialog_btn_keep_open_countdown">"Continue with (()%d)"</string>
+  <string name="fraud_accessibility_dialog_message">"The use of a suspected barrier-free service for malicious acts may threaten your privacy and financial security.Your service authorization has been automatically disabled to secure your mobile phone and funds."</string>
+  <string name="fraud_accessibility_dialog_multi_app_title">"High-risk behaviour in multiple applications detected"</string>
+  <string name="fraud_accessibility_dialog_single_app_title">"detected %s High-risk behaviour"</string>
+  <string name="keyword_stealth_mode_second">"Super privacy mode, privacy moment, hidden mode, hidden key, vital mode, Incognito Mode, Private Mode, Super private Mode, Privacy Mode, Super private Mode, Confidentic Mode"</string>
+  <string name="privacy_space_access_control_hide_app">"Unextremely hidden."</string>
+  <string name="privacy_space_pms_hide_app">"Extremely hidden"</string>
+  <string name="privacy_space_set_call_number_dialog_summary">"Enter an access number on the dialer to access hidden applications"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

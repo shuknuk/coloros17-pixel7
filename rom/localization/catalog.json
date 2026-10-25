@@ -1,0 +1,1448 @@
+{
+  "language": "en",
+  "qualifiers": [
+    "values",
+    "values-en",
+    "values-zh-rCN"
+  ],
+  "model": {
+    "url": "https://argos-net.com/v1/translate-zh_en-1_9.argosmodel",
+    "sha256": "62e7af5a3a48b530e47b7b3e5c78c2de79073ecd815750d2bf3ab35b4a67da2d",
+    "bytes": 74481402
+  },
+  "editorial_review_complete": false,
+  "entries": [
+    {
+      "package": "com.heytap.tas",
+      "source": "overlays/com.heytap.tas",
+      "apk_name": "PixelEnglish_20da41615d.apk",
+      "target_path": "product/my_stock/app/TasWallet/TasWallet.apk",
+      "target_sha256": "9a0722f905940f99dac042e9f945f48ea33408d81b2090f1fb8947fbcc7fce17",
+      "xml_sha256": "9ef75fec4ab3de4c495bc76f31275f24af260e23c30d249322601b64d4a71252",
+      "bindings": 4014,
+      "excluded_technical_resources": [
+        "bus",
+        "qcpn_unlock_type_text_period_verify_regex",
+        "subway",
+        "transport"
+      ]
+    },
+    {
+      "package": "com.oplus.pantanal.ums",
+      "source": "overlays/com.oplus.pantanal.ums",
+      "apk_name": "PixelEnglish_c6833c91f4.apk",
+      "target_path": "product/my_stock/priv-app/UMS/UMS.apk",
+      "target_sha256": "511af17427dad4f204a7317511957027d4230ba86c178e0b5645cfb42e0e06ca",
+      "xml_sha256": "54589930b8ec9ae08251f843d6fb142c4f7d1ab43d3f511fb7cf9934678aad86",
+      "bindings": 1884,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.baidu.input_oppo",
+      "source": "overlays/com.baidu.input_oppo",
+      "apk_name": "PixelEnglish_9895dcaf71.apk",
+      "target_path": "product/my_product/app/BaiduInput_U_Product/BaiduInput_U_Product.apk",
+      "target_sha256": "835b0d198e4e4703907572b3b1d5d9a1edcc34c7926a16fbab4c698793eeea13",
+      "xml_sha256": "022b6db64ef67b75e7c1080407b6589d6996c23e587b696faba8c0388e7ffd58",
+      "bindings": 1772,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.nearme.instant.platform",
+      "source": "overlays/com.nearme.instant.platform",
+      "apk_name": "PixelEnglish_a3ab061311.apk",
+      "target_path": "product/my_stock/app/Instant/Instant.apk",
+      "target_sha256": "712d7a85c8b047aef1de4d8db6d227b4b5ebe7806973fd795b532de032ef77fa",
+      "xml_sha256": "42bff7494fd3baa26632df8b318a73f1da59f8caa38a2439ddb5a7c53a2ea346",
+      "bindings": 1247,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.sceneservice",
+      "source": "overlays/com.coloros.sceneservice",
+      "apk_name": "PixelEnglish_7680cee464.apk",
+      "target_path": "product/my_stock/priv-app/SceneService/SceneService.apk",
+      "target_sha256": "664807735c508fb8dd71b8d32880e39a9239cea566d6d8a69e40a208bb367223",
+      "xml_sha256": "be0ec6512d459f0f5aa58586728771e2f19a0b7609e468bba795b52a3ec1cfc9",
+      "bindings": 903,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.pay",
+      "source": "overlays/com.oplus.pay",
+      "apk_name": "PixelEnglish_ef494b595d.apk",
+      "target_path": "product/my_stock/app/KeKePay/KeKePay.apk",
+      "target_sha256": "0714f499d98becaad9b382fc28d1d7794a1029c5891892db7a46c941845ccc6b",
+      "xml_sha256": "a78edabe8a07cf25bd387d080ef6454bf1b29327dfeacc52802e0fe281a82238",
+      "bindings": 499,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.quicksearchbox",
+      "source": "overlays/com.heytap.quicksearchbox",
+      "apk_name": "PixelEnglish_5f4d549562.apk",
+      "target_path": "product/my_stock/priv-app/GlobalSearch/GlobalSearch.apk",
+      "target_sha256": "6df9544a2fd54921bd561ff3e6833d20b105ac2d06164ff9283212ce48c0aab4",
+      "xml_sha256": "660aeb112000da636a15df359d011d0a68f95445a4571abe39b35e12d09183e1",
+      "bindings": 466,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.pictorial",
+      "source": "overlays/com.heytap.pictorial",
+      "apk_name": "PixelEnglish_5e10e04244.apk",
+      "target_path": "product/my_stock/app/Pictorial/Pictorial.apk",
+      "target_sha256": "779531a6b3a5a2c08fcbdffdcdbd3ac53bc6a4f595089f1d30097dc7cf62631d",
+      "xml_sha256": "e2c055c783ae3a982aa80db059facced0dadbc71f690c6c1d85f7e0566860b4f",
+      "bindings": 456,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.dmp",
+      "source": "overlays/com.oplus.dmp",
+      "apk_name": "PixelEnglish_740fee1288.apk",
+      "target_path": "product/my_stock/priv-app/dmp/dmp.apk",
+      "target_sha256": "f77ac6daaaeec3c5237b2da34cf1b1fcece799f6f20c0c7d73e435361e079791",
+      "xml_sha256": "7afb5fef45d0048c985af711f99de52ff11e52628e9bb06b866449ab3df72ade",
+      "bindings": 410,
+      "excluded_technical_resources": [
+        "gallery_tag_certificates_hans",
+        "gallery_tag_certificates_hant"
+      ]
+    },
+    {
+      "package": "com.coloros.assistantscreen",
+      "source": "overlays/com.coloros.assistantscreen",
+      "apk_name": "PixelEnglish_6e794f7f6b.apk",
+      "target_path": "product/my_stock/app/AssistantScreen/AssistantScreen.apk",
+      "target_sha256": "051712ebacc676d770548cf148ceef3c61bab4f3f8887dd39352c299694f89c9",
+      "xml_sha256": "b484a68f5017fd334f6541e643cda464910f9b97dff8ff4b04d6e39e8a166796",
+      "bindings": 328,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.linker",
+      "source": "overlays/com.oplus.linker",
+      "apk_name": "PixelEnglish_5dc1a59f59.apk",
+      "target_path": "product/my_stock/priv-app/OPSynergy/OPSynergy.apk",
+      "target_sha256": "dfac6057390248180adf559b80cb9521c44c952a7c63a4069ba48fbcc902f20b",
+      "xml_sha256": "6556e6929215b24238a2635e7bc950e6076361c8d8120dad44700585dc9391fd",
+      "bindings": 323,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.matrix",
+      "source": "overlays/com.oplus.matrix",
+      "apk_name": "PixelEnglish_9f1bb5c47e.apk",
+      "target_path": "product/my_stock/app/Matrix/Matrix.apk",
+      "target_sha256": "4ae756a5954acfe909c322cf8b5cce845b343a34e1f94c8f8720f5d19aa29587",
+      "xml_sha256": "f68c3b0316496d35dcdb1add392fbe8b320fa25cc832a72f0c973542d3b4a35b",
+      "bindings": 319,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.aimemory",
+      "source": "overlays/com.oplus.aimemory",
+      "apk_name": "PixelEnglish_2eb89efff2.apk",
+      "target_path": "product/my_stock/app/AIMemory/AIMemory.apk",
+      "target_sha256": "bb8fc4d064f0a43c9278ea0159b9cf5710a48831e879fd6e1ec96bb774a7499d",
+      "xml_sha256": "597fec85762eaf01af5401888b97f7168299cb9f09f1780e7764bb0cc9e36d59",
+      "bindings": 285,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.opluscarlink",
+      "source": "overlays/com.heytap.opluscarlink",
+      "apk_name": "PixelEnglish_95e05673c3.apk",
+      "target_path": "product/my_stock/app/CarLink/CarLink.apk",
+      "target_sha256": "dc43558694cfc8cba61900c93cdbdc42e27b46c9d1919d29bcf4dc81c242e371",
+      "xml_sha256": "fba331b56aedc4393982431fd9a89f84d9e0deabbc8fabf22af19a2f368cf6ce",
+      "bindings": 245,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.contacts",
+      "source": "overlays/com.android.contacts",
+      "apk_name": "PixelEnglish_336bf27114.apk",
+      "target_path": "product/my_stock/priv-app/Contacts/Contacts.apk",
+      "target_sha256": "0d8e28632d13451b58aa273350d727ce19ae8aee9a9cd970685708edea1b4f89",
+      "xml_sha256": "3d6e4b74f1d648ab5c5318bc1cbf8b6ede85a5bb586bb1ba8c9eb38d3903a4a2",
+      "bindings": 225,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.codebook",
+      "source": "overlays/com.coloros.codebook",
+      "apk_name": "PixelEnglish_2cc76b0387.apk",
+      "target_path": "product/my_stock/priv-app/CodeBook/CodeBook.apk",
+      "target_sha256": "0dc11e3896b7c253a342b95a76552a605faee6d67bb8da0d13c72dad5d6601c1",
+      "xml_sha256": "729974ed4aadc1e9a8137050fbf2ce78a184aa10fc44b3a812eabf60f400d4f0",
+      "bindings": 213,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.accessory",
+      "source": "overlays/com.heytap.accessory",
+      "apk_name": "PixelEnglish_3ff91767ce.apk",
+      "target_path": "product/my_stock/priv-app/AccessoryFramework/AccessoryFramework.apk",
+      "target_sha256": "538e5665ea6c709827063cc8b2f2dc86c82d432252c41ca4606526be7497ec78",
+      "xml_sha256": "f04cc655a2f4e54ddaf13170320fb744b9a29f31878b074610bc76f5ce049a41",
+      "bindings": 172,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.themestore",
+      "source": "overlays/com.oplus.themestore",
+      "apk_name": "PixelEnglish_69cd2c8fe0.apk",
+      "target_path": "product/my_stock/priv-app/KeKeOplusThemeStore-CN/KeKeOplusThemeStore-CN.apk",
+      "target_sha256": "1cd7579061fb31d4fb087f22b50251892fc6093506ee418c08f62555c2c2425c",
+      "xml_sha256": "795a238cea13323627184f75761cb3e5310be3bda2df6a0e073d119c081cc174",
+      "bindings": 161,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.mms",
+      "source": "overlays/com.android.mms",
+      "apk_name": "PixelEnglish_63338d23f1.apk",
+      "target_path": "product/my_stock/priv-app/Mms/Mms.apk",
+      "target_sha256": "2876ef4cd5629b4ae63409fb63e01ecb1042145084fe4267130c58a14b5a5546",
+      "xml_sha256": "9d8cdef1a1566f40b92de9e9c2921e4bcb0d023495832446eb5dab50aed358d4",
+      "bindings": 160,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "oplus",
+      "source": "overlays/oplus",
+      "apk_name": "PixelEnglish_d5df3fb0cf.apk",
+      "target_path": "system_ext/framework/oplus-framework-res.apk",
+      "target_sha256": "ecdd083a48062fb8b9db8119428e3b37974e73af21ba5af927a2244de709439e",
+      "xml_sha256": "ebb99639bec63534ad97ded8d7b2ea7a590ab2f2a2444df2e7624ca7e6ff5529",
+      "bindings": 159,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.phonemanager",
+      "source": "overlays/com.coloros.phonemanager",
+      "apk_name": "PixelEnglish_0ca957f935.apk",
+      "target_path": "product/my_stock/priv-app/PhoneManager/PhoneManager.apk",
+      "target_sha256": "35ba028ca7843868d9e9c5a17ad99a8cb988525efafd6c4bb5024f374c21d530",
+      "xml_sha256": "af5affeaf08054dcd71e9bec500a68d2ba39bfc505e7d4b63040bd9a257d8734",
+      "bindings": 157,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.ocar",
+      "source": "overlays/com.oplus.ocar",
+      "apk_name": "PixelEnglish_a09eea4b81.apk",
+      "target_path": "product/my_stock/priv-app/OCar/OCar.apk",
+      "target_sha256": "4d9519be5d32c9a5b4efdf2d67b5af90e4bdf01c9475eb8bdce5a0e05441c07b",
+      "xml_sha256": "1e2e54f1fad99570bf3972be52af2b7061145d2d361fa3f63cd15b06cb506dde",
+      "bindings": 147,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.phone",
+      "source": "overlays/com.android.phone",
+      "apk_name": "PixelEnglish_bc0c3e5347.apk",
+      "target_path": "system_ext/priv-app/TeleService/TeleService.apk",
+      "target_sha256": "511f7bae6c6bb8f3d295f732b4c091f7aa96626e29d465888f88b30857227175",
+      "xml_sha256": "300447eed0057f9e4159bf59ca3e19bd8e6a1ac09c7d5821650fc34a5c9c171a",
+      "bindings": 146,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.battery",
+      "source": "overlays/com.oplus.battery",
+      "apk_name": "PixelEnglish_34215a3504.apk",
+      "target_path": "system_ext/app/Battery/Battery.apk",
+      "target_sha256": "b12a0d3466e20c0d3001f844c47a74a36c45422d413452e615f1678d1fe99030",
+      "xml_sha256": "7a5e686daec8375ec80efeebe75617ff8c0cbdf7eb4eb881b91999363654b348",
+      "bindings": 145,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.gallery3d",
+      "source": "overlays/com.coloros.gallery3d",
+      "apk_name": "PixelEnglish_71f264b436.apk",
+      "target_path": "product/my_stock/priv-app/OppoGallery2/OppoGallery2.apk",
+      "target_sha256": "c6e9cce9d256ba6a504baf67a4aef4e11e8663b986ad6d88a6292e55aaad53e6",
+      "xml_sha256": "9faf17ebd095a220a67aee28a0acda51ecef62a55fe89326753663355117f278",
+      "bindings": 142,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.ohome",
+      "source": "overlays/com.oplus.ohome",
+      "apk_name": "PixelEnglish_451b541f52.apk",
+      "target_path": "product/my_stock/app/OHome/OHome.apk",
+      "target_sha256": "d9b0e03efaff9cfd49e98617c35ea8502aaf7a381db986d330d7b532d059a0de",
+      "xml_sha256": "20a88cf87ed09a6775cb26390f122683f0208c76030313faeca94b186cdac4a3",
+      "bindings": 126,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.launcher",
+      "source": "overlays/com.android.launcher",
+      "apk_name": "PixelEnglish_d1581033d1.apk",
+      "target_path": "system_ext/priv-app/OplusLauncher/OplusLauncher.apk",
+      "target_sha256": "af89139f18857f5c9e130cd492f08dc1a3e26b131aec74490432b2c590ac972e",
+      "xml_sha256": "2a39adf2bae1ba2847698b5f4e525b64a589f972634a9207929325c6d1bfe239",
+      "bindings": 110,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.market",
+      "source": "overlays/com.heytap.market",
+      "apk_name": "PixelEnglish_c65510a5cb.apk",
+      "target_path": "product/my_stock/priv-app/KeKeMarket/KeKeMarket.apk",
+      "target_sha256": "75d5e8e0fa509a400ef48b9f8b9e3c5d48e24c4a53e5713012e3f66401fa8122",
+      "xml_sha256": "688bf095bf6f32a073530254652446925e27e1449969b37e99d00accd1b3c19f",
+      "bindings": 109,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.settings",
+      "source": "overlays/com.android.settings",
+      "apk_name": "PixelEnglish_48f96ab723.apk",
+      "target_path": "system_ext/priv-app/Settings/Settings.apk",
+      "target_sha256": "808818365d2beefdbf8bf2af7292b5b7b06ca97ed84ceb08e9d921a0a5dda1c8",
+      "xml_sha256": "84221994729dbe73c744d9b848b138e68eaecaa4d36e212e8af31316d3c2ce17",
+      "bindings": 99,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.operationManual",
+      "source": "overlays/com.coloros.operationManual",
+      "apk_name": "PixelEnglish_49e9263437.apk",
+      "target_path": "product/my_stock/app/OplusOperationManual/OplusOperationManual.apk",
+      "target_sha256": "a8b428281866d41b6da56ba3a75e27e5503c4b3e2c1fc6a614294510159519bd",
+      "xml_sha256": "b4814efaa6d918239dd0dc23b9187ffa8e501f7e7aa7ed5f3f8af81466b7458e",
+      "bindings": 95,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.securitypermission",
+      "source": "overlays/com.oplus.securitypermission",
+      "apk_name": "PixelEnglish_7b2ff89d94.apk",
+      "target_path": "system_ext/app/SecurityPermission/SecurityPermission.apk",
+      "target_sha256": "e685322b5be90fb04c311ef31e77c0ce650a37ee152caa95be0614b3b5589ad1",
+      "xml_sha256": "36873e1dc7df71b25f2d578177a9b3c4439130d7896d7aa3dc5ad0b158ab303a",
+      "bindings": 65,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.remotecontrol",
+      "source": "overlays/com.oplus.remotecontrol",
+      "apk_name": "PixelEnglish_d675b12746.apk",
+      "target_path": "product/my_product/priv-app/RemoteControl/RemoteControl.apk",
+      "target_sha256": "da2824cf6307f692b6f3842a1d8c1f323d0ba6b7794f5f0b28322193b51de479",
+      "xml_sha256": "f97551b9d6ddcb186f08f726c5d858600315810b3e5ade016dc43236ff4094ef",
+      "bindings": 63,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.beaconlink",
+      "source": "overlays/com.oplus.beaconlink",
+      "apk_name": "PixelEnglish_9675151882.apk",
+      "target_path": "product/my_stock/app/BeaconLink/BeaconLink.apk",
+      "target_sha256": "1f71c7fd0b7668d42d92f0e13fa050ca82e6af6066fd61489a749e2c71b0a18f",
+      "xml_sha256": "5139189da402378081284d3a1c7126b2a52c394502fe0f6f38555c09824699dc",
+      "bindings": 63,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.digitalwellbeing",
+      "source": "overlays/com.coloros.digitalwellbeing",
+      "apk_name": "PixelEnglish_fe4f586f04.apk",
+      "target_path": "product/my_stock/app/DigitalWellBeing/DigitalWellBeing.apk",
+      "target_sha256": "f4cca7316602ac01ddcdfeac0107fa72f64415c721c366da48f8d6b6e752efa0",
+      "xml_sha256": "ca4207bbf460d7e0c8dbe98e8e76d332c8042f609017b356abae4924211f143a",
+      "bindings": 62,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.colordirectservice",
+      "source": "overlays/com.coloros.colordirectservice",
+      "apk_name": "PixelEnglish_1ab239427d.apk",
+      "target_path": "product/my_stock/app/ColorDirectService/ColorDirectService.apk",
+      "target_sha256": "3175445234f819ae6407c24775da2d1851ac3355e95c01870dd4dfb7f518c1fc",
+      "xml_sha256": "83e048b09a31df6d2316faa8dccb00d22e3c0dd0bf33b2706b92c914c5a64c59",
+      "bindings": 62,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.logtrial",
+      "source": "overlays/com.oplus.logtrial",
+      "apk_name": "PixelEnglish_e1dea889c9.apk",
+      "target_path": "system_ext/app/LogTrialCommercial/LogTrialCommercial.apk",
+      "target_sha256": "ba66d1d2d6c0cbcfbb9505540fa4ea30c5fe146260518d7497e9ffb193bd6e2b",
+      "xml_sha256": "12cc929d6a34c82818854027dc379b15177167a82d7a51daa9371bb2308f9441",
+      "bindings": 61,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.wirelesssettings",
+      "source": "overlays/com.oplus.wirelesssettings",
+      "apk_name": "PixelEnglish_eb28a8f81a.apk",
+      "target_path": "system_ext/priv-app/WirelessSettings/WirelessSettings.apk",
+      "target_sha256": "fb412ef25c42058135119f6c0c7bcbc254c26d3334ab6065432b08c89f43072e",
+      "xml_sha256": "d3b4a2719009e6ecd4f3221c399967a06c596af485ad16174b4d53a273f47660",
+      "bindings": 59,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.cloud",
+      "source": "overlays/com.heytap.cloud",
+      "apk_name": "PixelEnglish_e9a7eb758e.apk",
+      "target_path": "product/my_stock/app/CloudService/CloudService.apk",
+      "target_sha256": "b7fad1b38db5151ca98afb9905295c32781010417d994b470d4659d6ab3c66d9",
+      "xml_sha256": "adfed9ad65153401082d53fe484c9577be324ce068008f74e3b25486acb1a308",
+      "bindings": 56,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.notificationmanager",
+      "source": "overlays/com.oplus.notificationmanager",
+      "apk_name": "PixelEnglish_5b8bdd218f.apk",
+      "target_path": "system_ext/app/NotificationCenter/NotificationCenter.apk",
+      "target_sha256": "77b8628696ca906be8f8dbb8359e43fb2ee245ac8e1bb60a1376fc371f6c067a",
+      "xml_sha256": "150f84f756510df80f327ba1f34b5e7fc25318a5a0627cf27a0dc87587c668d9",
+      "bindings": 56,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.aicall",
+      "source": "overlays/com.oplus.aicall",
+      "apk_name": "PixelEnglish_d5761b79e8.apk",
+      "target_path": "product/my_product/priv-app/AICallAssistant/AICallAssistant.apk",
+      "target_sha256": "25c4c5d7c64c9fe49935ab6fb0bf9a6a46cca35f53107de114971785f588ac4e",
+      "xml_sha256": "54f669dd60f414e176fd9a1e19ec10fc824603717f9de2cf256c36f917bf3632",
+      "bindings": 54,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.camera",
+      "source": "overlays/com.oplus.camera",
+      "apk_name": "PixelEnglish_cb55e43ca3.apk",
+      "target_path": "product/my_product/app/OplusCamera/OplusCamera.apk",
+      "target_sha256": "d048384ed3dbef0abdf6236be0fa4478640db33ede0e2fe83ad4504b1f9a7228",
+      "xml_sha256": "bddee756b9cd70b5def9cfde868285becc873d665b0a2c6e051d481eef60d640",
+      "bindings": 48,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.keyguard.personality.clocks",
+      "source": "overlays/com.oplus.keyguard.personality.clocks",
+      "apk_name": "PixelEnglish_51b2dbc638.apk",
+      "target_path": "system_ext/app/KeyguardPersonalityClocks/KeyguardPersonalityClocks.apk",
+      "target_sha256": "2c0fa8b0670e38c4b5ee06b14068f5823f9e451eacda84bbfbeffa0e1e86d064",
+      "xml_sha256": "3460387505ed4f409068cf4be6eacc20993253005eaa98518a4debcc6d4319e9",
+      "bindings": 48,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.sos",
+      "source": "overlays/com.oplus.sos",
+      "apk_name": "PixelEnglish_569c1aa389.apk",
+      "target_path": "product/my_stock/priv-app/SOSHelper/SOSHelper.apk",
+      "target_sha256": "8a0c8136a55c082e59de0b48fbfd445f59228c53f41ecd0468c78aaa929321c1",
+      "xml_sha256": "bea4469215d120f80f254d888d2c8c96edb5a0759965dd45a6cc8cfc97a7836c",
+      "bindings": 46,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.trafficmonitor",
+      "source": "overlays/com.oplus.trafficmonitor",
+      "apk_name": "PixelEnglish_0e0b9b5ddc.apk",
+      "target_path": "system_ext/priv-app/TrafficMonitor/TrafficMonitor.apk",
+      "target_sha256": "600fa5ea5f1882cb2d58e97b796cf05062c145aaa2f90cba2b4015f1ba1dc520",
+      "xml_sha256": "4a37b905fa7409e93f65d23431cc602c519e7642a66f6349c50662c0d8e50df4",
+      "bindings": 44,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.blacklistapp",
+      "source": "overlays/com.oplus.blacklistapp",
+      "apk_name": "PixelEnglish_0d9452c7da.apk",
+      "target_path": "product/my_stock/priv-app/BlackListApp/BlackListApp.apk",
+      "target_sha256": "301cc6f0d9302c8976c562b7d03f474366f6514c4b2580102c7c1044441783f0",
+      "xml_sha256": "46909c7349674953b3d33e3ee0383b623163fb3063548739e76394cd010cf83f",
+      "bindings": 43,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.olc",
+      "source": "overlays/com.oplus.olc",
+      "apk_name": "PixelEnglish_852c595792.apk",
+      "target_path": "system_ext/app/Olc/Olc.apk",
+      "target_sha256": "7052971bd6b715a7ba1945147699a77d20b4ece06faee6b42134349f7b1f9e1f",
+      "xml_sha256": "9f14f526f220577b913fa942a9ca162c3a8060f86564384028fd2b17d5a94641",
+      "bindings": 43,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.screenrecorder",
+      "source": "overlays/com.oplus.screenrecorder",
+      "apk_name": "PixelEnglish_a7b21a557c.apk",
+      "target_path": "product/my_stock/priv-app/OplusScreenRecorder/OplusScreenRecorder.apk",
+      "target_sha256": "0f385b1b454ee9a544671f819816d12312a11d2edcca793103e737fb035ff856",
+      "xml_sha256": "320f0a14ef1703fea8652344a55fb597a9b2ac3e0e841f29e11deb8b2a3c21c1",
+      "bindings": 42,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.mydevices",
+      "source": "overlays/com.heytap.mydevices",
+      "apk_name": "PixelEnglish_51f9fcee35.apk",
+      "target_path": "product/my_stock/priv-app/MyDevices/MyDevices.apk",
+      "target_sha256": "d9cb014fc6ee52f947fa35f327e807c89cac77e299e36205813e4f25b9d9c68a",
+      "xml_sha256": "a6864d060b39f1750d58ed804b849eab35bb5bae82c1ff4c7e4da80dee5e1a6f",
+      "bindings": 42,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.cardigitalkey",
+      "source": "overlays/com.oplus.cardigitalkey",
+      "apk_name": "PixelEnglish_9f451ec121.apk",
+      "target_path": "product/my_stock/app/DigitalKeyFramework/DigitalKeyFramework.apk",
+      "target_sha256": "9ecb009177843a70025948a28a15cb056cf083cf9099067812f9dce5cf58676a",
+      "xml_sha256": "6b785cfbfd61458f1276350549c88093da883045ddeaa13f4b74feaa0bbbc778",
+      "bindings": 40,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.baseocrscanner",
+      "source": "overlays/com.coloros.baseocrscanner",
+      "apk_name": "PixelEnglish_97cd1039b9.apk",
+      "target_path": "product/my_stock/app/BaseOcrScanner/BaseOcrScanner.apk",
+      "target_sha256": "b565e19fb5d7dd4fc45731c235c24ea90dd2dfcd595f3ed3e90c3deec221a6ec",
+      "xml_sha256": "2564743c2a6f87e19ca12d21975523cf7d2917ec2076d29e606ca80be21ade4d",
+      "bindings": 37,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.encryption",
+      "source": "overlays/com.oplus.encryption",
+      "apk_name": "PixelEnglish_21164ba176.apk",
+      "target_path": "product/my_stock/app/FileEncryption/FileEncryption.apk",
+      "target_sha256": "28f669553666accaf5b4f06c8a935bccc303684e8946f639d21f7f3f9b4a5103",
+      "xml_sha256": "0cf185aefcf4620831acbc238f728c71b5d48cdae2f5ad33946a05e5310caf81",
+      "bindings": 37,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.findmyphone",
+      "source": "overlays/com.coloros.findmyphone",
+      "apk_name": "PixelEnglish_ed0833e45a.apk",
+      "target_path": "product/my_stock/priv-app/FindMyPhone/FindMyPhone.apk",
+      "target_sha256": "6e24b00e3c8689783dcd9b61287cc99bb6ab2dd688af915a7ea794666963596d",
+      "xml_sha256": "d2ecc7434b0959cab6e7ae8577adb33a429131a2d67344c7b156df222f57bff8",
+      "bindings": 35,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.gesture",
+      "source": "overlays/com.oplus.gesture",
+      "apk_name": "PixelEnglish_d8418c0a4e.apk",
+      "target_path": "system_ext/app/OplusGestureUI/OplusGestureUI.apk",
+      "target_sha256": "95b5434da60582a3ae4a53103bc19c4ddf9810420335abdd0d5ce9efe780ade3",
+      "xml_sha256": "497ff1db97e224613161fadf02935870fd25b5ddec8470042ca1ba9bbd913ee8",
+      "bindings": 35,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.childrenspace",
+      "source": "overlays/com.coloros.childrenspace",
+      "apk_name": "PixelEnglish_e989f7ab9c.apk",
+      "target_path": "product/my_stock/app/ChildrenSpace/ChildrenSpace.apk",
+      "target_sha256": "6e57bb7d3c9df9cd7d19074d0323c631bb3bb7cd7674db3ee0133d9583644a56",
+      "xml_sha256": "bcb49c404b091296aeedffc80416078200b45fd706d92adb73565992e06e8102",
+      "bindings": 34,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.aiunit",
+      "source": "overlays/com.oplus.aiunit",
+      "apk_name": "PixelEnglish_5194b25f3a.apk",
+      "target_path": "product/my_stock/priv-app/AIUnit/AIUnit.apk",
+      "target_sha256": "3dfb8074c436837448d110ffe335b429851560b8f3576e158f2a3a6fa51043e4",
+      "xml_sha256": "3ab16516309bdfb7c3101486355ae0ea362b150a7c5cfea89c7589a8c9586c38",
+      "bindings": 34,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.metis",
+      "source": "overlays/com.oplus.metis",
+      "apk_name": "PixelEnglish_3451bb25e6.apk",
+      "target_path": "product/my_stock/priv-app/Metis/Metis.apk",
+      "target_sha256": "12ac1f0a1d16e52e553f6053a53fcef55d2670f88b0d30e6a7a06117ee948341",
+      "xml_sha256": "a1636840870ae17ed3bdb2db2f6a5e5af7cadc412e8f2cf64bebff6c0beb3ee9",
+      "bindings": 33,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.postmanservice",
+      "source": "overlays/com.oplus.postmanservice",
+      "apk_name": "PixelEnglish_a992a697e9.apk",
+      "target_path": "system_ext/app/PostmanService/PostmanService.apk",
+      "target_sha256": "2dbb2c6fd76eb96f7e6873574dbc7a98f028e8bd49cebf8f3f63b233c279d295",
+      "xml_sha256": "395c4f32a174b6ed03023d874f20e8551c055a0adae05c3de4b4bc3b890b0053",
+      "bindings": 32,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.smartengine",
+      "source": "overlays/com.oplus.smartengine",
+      "apk_name": "PixelEnglish_0b6bb742ee.apk",
+      "target_path": "product/my_stock/app/SmartEngine/SmartEngine.apk",
+      "target_sha256": "cae3396d4981aeb85f89494a64474e570177c6b5ad16b919484f57e417bc8ea8",
+      "xml_sha256": "a52f644a8f7043e790eff6f30c51fce5dc7e7b28597535fd913c36b1e8d0d384",
+      "bindings": 29,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.owork",
+      "source": "overlays/com.oplus.owork",
+      "apk_name": "PixelEnglish_5f0463cadc.apk",
+      "target_path": "product/my_stock/app/OWork/OWork.apk",
+      "target_sha256": "dd62586eb8a9b790698604bd23a73a2e15b6b04cd339591a569041d9fda20076",
+      "xml_sha256": "accbcf90c688012b1a70718c2f3594ac248fad94ca50598efa88872e2d6321ce",
+      "bindings": 27,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.screenshot",
+      "source": "overlays/com.oplus.screenshot",
+      "apk_name": "PixelEnglish_86811dbb16.apk",
+      "target_path": "product/my_stock/priv-app/Screenshot/Screenshot.apk",
+      "target_sha256": "483f8eab9325220007eb68d2af163f03a85d8a5978f3e46e34b0e5a35ecf178d",
+      "xml_sha256": "4d2f769db617823e8d4b2787880b5664affc94554fbe4ae78ebd53794f991e72",
+      "bindings": 27,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.uiengine",
+      "source": "overlays/com.oplus.uiengine",
+      "apk_name": "PixelEnglish_1e3df8631f.apk",
+      "target_path": "product/my_stock/app/VariUIEngine/VariUIEngine.apk",
+      "target_sha256": "c49cb89f9ffe25a7e03456898e4b0719d10d33e20b017ea531a5567d8294846b",
+      "xml_sha256": "89ecde6ba4dfad498ffbf17ba793e4dfb377540cf07ac9f18cdbae3a9edbb9e2",
+      "bindings": 25,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.uxdesign",
+      "source": "overlays/com.oplus.uxdesign",
+      "apk_name": "PixelEnglish_793ba9a7b1.apk",
+      "target_path": "system_ext/app/UXDesign/UXDesign.apk",
+      "target_sha256": "30f540a0facbec13fee28ad896e7516d58cb4be9149f63e14f4a8182224e9dc1",
+      "xml_sha256": "f430ee8908e7223777ab6b792eeeea9eea334cbcf910f8d128b5f948ac1d1b53",
+      "bindings": 23,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.engineernetwork",
+      "source": "overlays/com.oplus.engineernetwork",
+      "apk_name": "PixelEnglish_105c2eeb69.apk",
+      "target_path": "system_ext/app/OplusEngineerNetwork/OplusEngineerNetwork.apk",
+      "target_sha256": "9d746507ab2eaa1de99b5b2db60aeb5369bfae1e6eafc70da06df98c46f7c462",
+      "xml_sha256": "2aefa19ee0e895770a496b884aedc6f00292c715e57ca908c5da7c0474c58af4",
+      "bindings": 22,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.colorfulengine",
+      "source": "overlays/com.heytap.colorfulengine",
+      "apk_name": "PixelEnglish_155db56256.apk",
+      "target_path": "product/my_stock/priv-app/ColorfulEngine/ColorfulEngine.apk",
+      "target_sha256": "2f7f96a1619f663bb17913f812dec22cd50570a98059da16b6f9c5245fc6bb73",
+      "xml_sha256": "c8e4742242e5db54d6396b8ef18f4011e047946f28a79c7b1fd31637d42e175f",
+      "bindings": 21,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.account",
+      "source": "overlays/com.oplus.account",
+      "apk_name": "PixelEnglish_1d7ee89992.apk",
+      "target_path": "product/my_stock/priv-app/KeKeUserCenterAccount/KeKeUserCenterAccount.apk",
+      "target_sha256": "4c1d6e735eadb752efc9a1190d61808ff37b1d6b6a147551955fecacce0dc914",
+      "xml_sha256": "fc3298c15a67390252879d2874dd2da4c290c968da369988e272ddcba5cf3188",
+      "bindings": 21,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.systemui",
+      "source": "overlays/com.android.systemui",
+      "apk_name": "PixelEnglish_a6b9513b47.apk",
+      "target_path": "system_ext/priv-app/SystemUI/SystemUI.apk",
+      "target_sha256": "a06bf8e0046a5e6a19347e09064e6ce8f79e0e963c78c8ce65f0fbf56d770e62",
+      "xml_sha256": "767ed434fd6cb0ae4a8bc7327354536ea976aa9a18e95f29312122e92ac3e38c",
+      "bindings": 20,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.server.telecom",
+      "source": "overlays/com.android.server.telecom",
+      "apk_name": "PixelEnglish_27bc0ab724.apk",
+      "target_path": "system_ext/priv-app/Telecom/Telecom.apk",
+      "target_sha256": "c9e2465e8b4570dee16a9811dc2e98f2c0294e0a58a5ecdefcf1538beff59c5e",
+      "xml_sha256": "82da4a3294ab84dc287f61b1633823f8fc77d43c7d2e188cfb968ea48e3d6e23",
+      "bindings": 18,
+      "excluded_technical_resources": [],
+      "blocked_reason": "Target overlayable policy does not expose the requested private SDK strings."
+    },
+    {
+      "package": "com.android.wallpaper.livepicker",
+      "source": "overlays/com.android.wallpaper.livepicker",
+      "apk_name": "PixelEnglish_ff920e02bc.apk",
+      "target_path": "product/my_stock/app/WallpaperChooser/WallpaperChooser.apk",
+      "target_sha256": "327372f430f754d0740a8a8106b83ab6d2198811cbc54351cb3c733b39719483",
+      "xml_sha256": "a267056bdc64d8f0263922648dae10307024470c1879a7b78f9e3e6a4d9b0a8e",
+      "bindings": 17,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.bluetooth",
+      "source": "overlays/com.android.bluetooth",
+      "apk_name": "PixelEnglish_04baae34ef.apk",
+      "target_path": "system/system/app/Bluetooth/Bluetooth.apk",
+      "target_sha256": "3acb4598ecc933a2d890bcbd1ab92ca44b93d4466e12230c90580da7ce04babf",
+      "xml_sha256": "1ed7d9e6663a637ac9fc46866dc177efee0834ffd28e4fdd13fb4d87d12560bb",
+      "bindings": 16,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.cosa",
+      "source": "overlays/com.oplus.cosa",
+      "apk_name": "PixelEnglish_9ec4c7cb10.apk",
+      "target_path": "product/my_stock/app/COSA/COSA.apk",
+      "target_sha256": "d1b2f88bb7958c212513cfc3b738ee5aef166db8914ea16ba80bcec24201fc2f",
+      "xml_sha256": "6a41be89604ab1effd995a7b7f6afeccadbbd08ecfaf56153c841086c9cd8e4d",
+      "bindings": 14,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.sharescreen",
+      "source": "overlays/com.coloros.sharescreen",
+      "apk_name": "PixelEnglish_b68c1904dc.apk",
+      "target_path": "product/my_stock/app/ShareScreen/ShareScreen.apk",
+      "target_sha256": "7c0c2d2c932c06c2b3ac9622df1f7309696f9d3ed4a028a9930cafec79e1710b",
+      "xml_sha256": "1315bca379df13521a6e306766531e5fcf027a7a8d0962618b6623fa9bce7698",
+      "bindings": 14,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.video",
+      "source": "overlays/com.coloros.video",
+      "apk_name": "PixelEnglish_019662a119.apk",
+      "target_path": "product/my_stock/priv-app/VideoGallery/VideoGallery.apk",
+      "target_sha256": "0e14f854553fbdfdce0e0c84e251edb15b70e0658d5e64129076f8e215067200",
+      "xml_sha256": "3829f7810719f9fd5ffc86c26d3de09adefd474716cadcf2747769cc48586461",
+      "bindings": 14,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.safecenter",
+      "source": "overlays/com.oplus.safecenter",
+      "apk_name": "PixelEnglish_1485542537.apk",
+      "target_path": "system_ext/app/SafeCenter/SafeCenter.apk",
+      "target_sha256": "cede8174568a670c7cd01145e44b072ed5b954fc155268054ec3e5b308ed7e89",
+      "xml_sha256": "02c881f7eeaa29ee9425a14e7a874cc4aafe95da393b98e1117a942c3e4ef231",
+      "bindings": 14,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.nfcengineertest",
+      "source": "overlays/com.oplus.nfcengineertest",
+      "apk_name": "PixelEnglish_eb966ae968.apk",
+      "target_path": "system_ext/app/NfcEngineerTest/NfcEngineerTest/NfcEngineerTest.apk",
+      "target_sha256": "b64a04b6d44ec2ca8fd45120035d41e792b1ac8b86a97cb0c81f58f1daabf551",
+      "xml_sha256": "9ac9ee2af45692fb464ea954579ff9d41aef2d0dd442efffb4acc1ddd3864c6b",
+      "bindings": 13,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.floatassistant",
+      "source": "overlays/com.coloros.floatassistant",
+      "apk_name": "PixelEnglish_27dbe1c635.apk",
+      "target_path": "product/my_stock/app/FloatAssistant/FloatAssistant.apk",
+      "target_sha256": "a52c60dd0286c507a0d5a8716fe51395f2245180508ea0d1aee4358dea5b00e4",
+      "xml_sha256": "4f427c61875fb375137c99a77b526e79ca06f1e135e90618720f187ee417300a",
+      "bindings": 12,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.mcs",
+      "source": "overlays/com.heytap.mcs",
+      "apk_name": "PixelEnglish_991469ebf5.apk",
+      "target_path": "product/my_stock/app/MCS/MCS.apk",
+      "target_sha256": "a1ce12787c8ee64de86a336c6712c7e2ab68735e5b04a34d6e4fd46e9e8a6799",
+      "xml_sha256": "1f16553e9ea010e857c98602f0fb17d735c082bd64fd9165e04d3095902daed6",
+      "bindings": 12,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.upgradeguide",
+      "source": "overlays/com.oplus.upgradeguide",
+      "apk_name": "PixelEnglish_300e178475.apk",
+      "target_path": "system_ext/priv-app/UpgradeGuide/UpgradeGuide.apk",
+      "target_sha256": "18ced1163f2b96e51d04018668ab8d578ee81ae866f567379d032000389b58e7",
+      "xml_sha256": "c9e28eaa584c7eedb1da27914387b73181e5ffb341619835fc406d7cbac9eaf1",
+      "bindings": 12,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.appdetail",
+      "source": "overlays/com.oplus.appdetail",
+      "apk_name": "PixelEnglish_84a078d694.apk",
+      "target_path": "product/my_stock/priv-app/KeKeAppDetail/KeKeAppDetail.apk",
+      "target_sha256": "afeeedb225db57615dd428d22046a58baeb959e2348455ecc98195da6958996a",
+      "xml_sha256": "3da7f34f3ca78ad0075efa5326599d16b509e08e11e7f3466082a05bc58569d3",
+      "bindings": 11,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.exsystemservice",
+      "source": "overlays/com.oplus.exsystemservice",
+      "apk_name": "PixelEnglish_10ef4b2f71.apk",
+      "target_path": "system_ext/priv-app/OplusExSystemService/OplusExSystemService.apk",
+      "target_sha256": "5080d7177926fdc677916709d0eacfb6e394fbbdd44b7889b357ca6a400b39ae",
+      "xml_sha256": "dddb37dc0493ed259d683224c38da5e38b852aa0c489ec0512199be6a9ac11a7",
+      "bindings": 11,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.aiwriter",
+      "source": "overlays/com.oplus.aiwriter",
+      "apk_name": "PixelEnglish_a6c93dd861.apk",
+      "target_path": "product/my_stock/app/AIWriter/AIWriter.apk",
+      "target_sha256": "dfe8b2b947f8c06f289818093d51a4f191bfd8783d1c316eda4de35eaddfb902",
+      "xml_sha256": "fcda798c108d3126c7fa7c80f1fb197d6a99fafa16681d1bd494fe10f278c251",
+      "bindings": 9,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.stdsp",
+      "source": "overlays/com.oplus.stdsp",
+      "apk_name": "PixelEnglish_25629f8865.apk",
+      "target_path": "product/my_stock/app/StdSP/StdSP.apk",
+      "target_sha256": "9400e1e29c391c0a9637fcd8b52fd3bb7069cba6ae8d62ecf81b1a7b31f19e8c",
+      "xml_sha256": "894b25349990f71c9de91c11f0da46890c966658aaa636674b9cbe1db37aa7a7",
+      "bindings": 9,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.devicehub",
+      "source": "overlays/com.oplus.devicehub",
+      "apk_name": "PixelEnglish_5cda6d1da2.apk",
+      "target_path": "product/my_stock/priv-app/DeviceHub/DeviceHub.apk",
+      "target_sha256": "ac7d6cb0914eec967bb035aeed1fb872ed5f5919665943b14ffad82eeb50e81b",
+      "xml_sha256": "09e5a5ae2f736dc620b7d758b75e94898fb6ad54dc27912f6c1584be8a10808a",
+      "bindings": 9,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.contentportal",
+      "source": "overlays/com.oplus.contentportal",
+      "apk_name": "PixelEnglish_21dd6a0f7f.apk",
+      "target_path": "product/my_stock/priv-app/ContentPortal/ContentPortal.apk",
+      "target_sha256": "2bdd22825f3c4a2c95fd8b36d539b520df9d8b08c3ae28e80ac509dbe2fb08e3",
+      "xml_sha256": "e3b0a87e90575725c8861576e9122d393155a01b7def16b1f9d40fe35aa240dc",
+      "bindings": 9,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.ota",
+      "source": "overlays/com.oplus.ota",
+      "apk_name": "PixelEnglish_d8762045e5.apk",
+      "target_path": "system_ext/app/OTA/OTA.apk",
+      "target_sha256": "39043ca61411986661ddd372ab9ea174d46cb0977fc7b8dd3d667fbba8405895",
+      "xml_sha256": "8c38ebd6905f20ffb3303ad317d8e39dfbf18de1412a8db58e3e4c78a21942ea",
+      "bindings": 9,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.systemclone",
+      "source": "overlays/com.coloros.systemclone",
+      "apk_name": "PixelEnglish_aec75384ea.apk",
+      "target_path": "product/my_product/priv-app/SystemClone/SystemClone.apk",
+      "target_sha256": "6be251de9feca464fc346da811267c13001d84b9171a13cf6891090fd41f4f29",
+      "xml_sha256": "6f14bbd4117088ce43ac4c3a28e135fdade2fd66b615176e0fad89faa1179fe2",
+      "bindings": 8,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.mediaturbo",
+      "source": "overlays/com.oplus.mediaturbo",
+      "apk_name": "PixelEnglish_f007a3c46d.apk",
+      "target_path": "product/my_stock/priv-app/MediaTurbo/MediaTurbo.apk",
+      "target_sha256": "dd305c83555c7ce280d045621b265831ec5b3ae5b974f33214643024152c625f",
+      "xml_sha256": "6330a29de268514a5d4706fe9e23198547c407e9f82a2bf021704a6b7f98bc1b",
+      "bindings": 8,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.smartsidebar",
+      "source": "overlays/com.coloros.smartsidebar",
+      "apk_name": "PixelEnglish_05dff90322.apk",
+      "target_path": "product/my_stock/app/SmartSideBar/SmartSideBar.apk",
+      "target_sha256": "8a60988dfa330053ceef6a386ec0ce2a71ba8c37d0578e4a2308b2ab5b97d94a",
+      "xml_sha256": "d7cb8ad051f9ca99242426fd315eb0bf201a2525eca4bbb86769cf313da33929",
+      "bindings": 7,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.securepay",
+      "source": "overlays/com.coloros.securepay",
+      "apk_name": "PixelEnglish_88ec5bf81e.apk",
+      "target_path": "product/my_stock/app/SecurePay/SecurePay.apk",
+      "target_sha256": "500a6541fa217b1ac4cf6b121000d43b2723ac0f0fa3f036124a5e0cde30a326",
+      "xml_sha256": "cf8584b33260d08b305c3c0cbe23a908ed5433d8cde4fb47f2d6cc630e3db70f",
+      "bindings": 7,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.gamesettings",
+      "source": "overlays/com.coloros.gamesettings",
+      "apk_name": "PixelEnglish_20a299cc85.apk",
+      "target_path": "product/my_stock/priv-app/game_settings/game_settings.apk",
+      "target_sha256": "112a4d744213aa5c5ddfddc803a673481f1ef7e2bc9f1c09b25fb9c16728b8b6",
+      "xml_sha256": "39da864d823c778787c86b80e49898f60fa86dd279791c64cfbc0d9fa0b1e7f6",
+      "bindings": 7,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.deepthinker",
+      "source": "overlays/com.oplus.deepthinker",
+      "apk_name": "PixelEnglish_ddf6181fa1.apk",
+      "target_path": "system_ext/priv-app/DeepThinker/DeepThinker.apk",
+      "target_sha256": "ce4e5767f42dbdfd24faaa06f3205984437add1a2e04fbe8d459182453cabbea",
+      "xml_sha256": "ed748eea75578455a1d2b733dca948222c5f460dbe1e61f4289765adccc19f7c",
+      "bindings": 7,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.nearme.instant.card",
+      "source": "overlays/com.nearme.instant.card",
+      "apk_name": "PixelEnglish_50d8ea59da.apk",
+      "target_path": "product/my_stock/app/CardService/CardService.apk",
+      "target_sha256": "c69ebfe382ccb10a23b45e6e34c25238495a5b97e9768ad3e1d3b89c87c04e84",
+      "xml_sha256": "cca6306ab1d2ba5973c3e97a53d9c29e5b52515cb19ad207696116e740aa3764",
+      "bindings": 6,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.smartlock",
+      "source": "overlays/com.coloros.smartlock",
+      "apk_name": "PixelEnglish_1703634b7a.apk",
+      "target_path": "product/my_stock/app/SmartLock/SmartLock.apk",
+      "target_sha256": "d201c8801af62b49d0aaaa6c173686f238370ebd7383ac1c3ff8ae9781f1bc37",
+      "xml_sha256": "73b65f244a2d8eb767889edfad36adb3f4483d4b4501088cdb2b9d2dcabe6284",
+      "bindings": 6,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.nas.voice",
+      "source": "overlays/com.oplus.nas.voice",
+      "apk_name": "PixelEnglish_ad49fd9d58.apk",
+      "target_path": "system_ext/app/NetworkAssistSys_plugin_CellularCall/NetworkAssistSys_plugin_CellularCall.apk",
+      "target_sha256": "810712e8d6aad65ad60f53e1b6543db1a4959920c9365a55d9f45e3593fe1c89",
+      "xml_sha256": "dc7f5e8bf75915f31bb73fb889cdcaed946965ad18404f588ce4d0c34748d933",
+      "bindings": 6,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.gleanerservice",
+      "source": "overlays/com.oplus.gleanerservice",
+      "apk_name": "PixelEnglish_3b7600e132.apk",
+      "target_path": "product/my_stock/app/Gleaner/Gleaner.apk",
+      "target_sha256": "b80a1a8b6686b69c4d830b45be10f4a6b20398a7ba1299ded4f5131d14c08e24",
+      "xml_sha256": "44d14d8b5877402891186434be01028a37b24f40bf26a8b5a8b8b20d54f6741f",
+      "bindings": 5,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.accessibilityassistant",
+      "source": "overlays/com.coloros.accessibilityassistant",
+      "apk_name": "PixelEnglish_0e3e75273e.apk",
+      "target_path": "product/my_stock/app/ColorAccessibilityAssistant/ColorAccessibilityAssistant.apk",
+      "target_sha256": "06012e7b41af79a45f76f9f5700bc67d19d3ddd54ebaab581be7d3e273f89404",
+      "xml_sha256": "dd627ca111a30bfa89572d865c8c0ce3194d1e18702a3fd1667dbb69672063bb",
+      "bindings": 5,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.locationproxy",
+      "source": "overlays/com.oplus.locationproxy",
+      "apk_name": "PixelEnglish_0d1fbc8ec4.apk",
+      "target_path": "product/my_stock/app/LocationProxy/LocationProxy.apk",
+      "target_sha256": "01f08b6c1d7c98900cdf8570ad011fea153ec85905f31d895d0615af73e3eaa0",
+      "xml_sha256": "f0e66adb199a86eeecfc47384ab10a179e2fc575cdeceb95e2773d80ff327b4b",
+      "bindings": 5,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.thirdkit",
+      "source": "overlays/com.oplus.thirdkit",
+      "apk_name": "PixelEnglish_5bc625db59.apk",
+      "target_path": "product/my_stock/priv-app/OplusThirdKit/OplusThirdKit.apk",
+      "target_sha256": "efbce518cac622849815d1776ce44b5a7aa5d962fd92d47f22bfaa56dc80476f",
+      "xml_sha256": "c90b175a2241e2686baed7245c67f91f4c26a072c18b9f56a5466bc9081f50d5",
+      "bindings": 5,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.cast",
+      "source": "overlays/com.oplus.cast",
+      "apk_name": "PixelEnglish_50781dfaa4.apk",
+      "target_path": "product/my_stock/priv-app/HeyCast/HeyCast.apk",
+      "target_sha256": "2249716ffc2df561e8dec287d4e59bf02da4dafb19b18fb76c6981ff625cc3a0",
+      "xml_sha256": "2bd7a4a4b95f7277de924eb9ea931644545a23cab7bd79d1245cde4240458bc8",
+      "bindings": 5,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.acc.gac",
+      "source": "overlays/com.oplus.acc.gac",
+      "apk_name": "PixelEnglish_a5c8997457.apk",
+      "target_path": "system_ext/app/CloudAccService/CloudAccService.apk",
+      "target_sha256": "069b1cb8e04980fe7d1ebd1cc18c64714214d30469a5a5a122e7d9640a643ae7",
+      "xml_sha256": "a458be7084dc3d6aaa6ebc39d7f748d43d253e3bdeb4328bc793063c47dde741",
+      "bindings": 5,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.aiunit.aon",
+      "source": "overlays/com.aiunit.aon",
+      "apk_name": "PixelEnglish_285656d64b.apk",
+      "target_path": "product/my_product/app/AONService/AONService.apk",
+      "target_sha256": "af059e8cc35feb038379de42c4b091a803aafc7b6307696fa6897295f533305b",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.wifibackuprestore",
+      "source": "overlays/com.oplus.wifibackuprestore",
+      "apk_name": "PixelEnglish_2300359f54.apk",
+      "target_path": "product/my_stock/app/WifiBackupRestore/WifiBackupRestore.apk",
+      "target_sha256": "eccd48ffa81ed3de545b6efcaf7b44c33a021986ad82fdf0bdf70f5e4faccbed",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.karaoke",
+      "source": "overlays/com.coloros.karaoke",
+      "apk_name": "PixelEnglish_e2dc793f1e.apk",
+      "target_path": "product/my_stock/app/Karaoke/Karaoke.apk",
+      "target_sha256": "aaad6670f3028ce0df2cd1c6d91b03df4d1f1419b59edd8ba527231dfc4cac17",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.activation",
+      "source": "overlays/com.coloros.activation",
+      "apk_name": "PixelEnglish_c03df617ca.apk",
+      "target_path": "product/my_stock/app/OplusPhoneActivation/OplusPhoneActivation.apk",
+      "target_sha256": "a5facb2cd870176db040ac94e8ae9c7cb377f894a3e625c17afc13f7caf0eda3",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.viewtalk",
+      "source": "overlays/com.oplus.viewtalk",
+      "apk_name": "PixelEnglish_454be52645.apk",
+      "target_path": "product/my_stock/app/ViewTalk/ViewTalk.apk",
+      "target_sha256": "97ca09bd89eadde23dea50dc94d51c8226ea8779c66d056f0cc192e3d943568f",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.apprecover",
+      "source": "overlays/com.oplus.apprecover",
+      "apk_name": "PixelEnglish_a8cb0163ef.apk",
+      "target_path": "product/my_stock/priv-app/MDSService/MDSService.apk",
+      "target_sha256": "cbcaf9628cc2cf3defd112c407d5ad8df41ed0b66a85826c4652e9d9272882f7",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.openid",
+      "source": "overlays/com.heytap.openid",
+      "apk_name": "PixelEnglish_9e7f44de57.apk",
+      "target_path": "product/my_stock/priv-app/OpenID/OpenID.apk",
+      "target_sha256": "c9fa3f8b3471b92992e55116a5bcdb6812d1f526545242ea111b9bb8c3c97db9",
+      "xml_sha256": "fb8ef95d31b135c697a686a4c5cc2b526e67d69248b337e65dc3552bdc2ef6bd",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.lockassistant",
+      "source": "overlays/com.coloros.lockassistant",
+      "apk_name": "PixelEnglish_49383f381d.apk",
+      "target_path": "product/my_stock/priv-app/LockAssistant/LockAssistant.apk",
+      "target_sha256": "76ab56b7430acb145bd795221bacbbf93a0e0fa9ffe624a76fe47b416a8c41fe",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.travelengine",
+      "source": "overlays/com.oplus.travelengine",
+      "apk_name": "PixelEnglish_c34c062c35.apk",
+      "target_path": "product/my_stock/priv-app/TravelEngine/TravelEngine.apk",
+      "target_sha256": "fcdbdfc4f568e4b033892a9992a9a2f04892712d8db94714501d6eecb251f876",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.athena",
+      "source": "overlays/com.oplus.athena",
+      "apk_name": "PixelEnglish_22d25882ec.apk",
+      "target_path": "system_ext/app/Athena/Athena.apk",
+      "target_sha256": "cabbb905d1911ab6e718a0d3a1f830890f2359ad422ab0ed25788adfe794864e",
+      "xml_sha256": "684d8b27ef9f2339b48a3393975ac7ee3b721c4feb5cd866548a8f0391a3e7f1",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.atlas",
+      "source": "overlays/com.oplus.atlas",
+      "apk_name": "PixelEnglish_4eba6a3721.apk",
+      "target_path": "system_ext/app/OplusAtlasService/OplusAtlasService.apk",
+      "target_sha256": "e3cfed66aba3d3759969625fdd4b3e8b8781779dec42f3f0f589cd5c88edca24",
+      "xml_sha256": "c28d54d60ad5414cccf65a9cd2289ebb18c9fb1663ecd1880f5c86db1f7bfed6",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.multiapp",
+      "source": "overlays/com.oplus.multiapp",
+      "apk_name": "PixelEnglish_a656a6614b.apk",
+      "target_path": "system_ext/app/OplusMultiApp/OplusMultiApp.apk",
+      "target_sha256": "b5fc6ba40e1958a486ba17fbaf3d2cf611be89c0bed77fc6abd6b165ed2afd6c",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.pscanvas",
+      "source": "overlays/com.oplus.pscanvas",
+      "apk_name": "PixelEnglish_af740d05b5.apk",
+      "target_path": "system_ext/app/OplusFlexibleWindowUI/OplusFlexibleWindowUI.apk",
+      "target_sha256": "7d182e88b918aa14191899f3330a7aaf977e9049bd6a641239f31fc442a7a369",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.cellbroadcastreceiver.module",
+      "source": "overlays/com.android.cellbroadcastreceiver.module",
+      "apk_name": "PixelEnglish_22f0422021.apk",
+      "target_path": "system_ext/priv-app/CellBroadcastReceiver/CellBroadcastReceiver.apk",
+      "target_sha256": "e57ed508605794386949f90c0c288fbaacea327ba618d7bae91d4d03ac421d10",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": [],
+      "blocked_reason": "Target overlayable policy does not expose the requested private SDK strings."
+    },
+    {
+      "package": "com.android.nfc",
+      "source": "overlays/com.android.nfc",
+      "apk_name": "PixelEnglish_9399444a6a.apk",
+      "target_path": "system/system/priv-app/NfcNci/NfcNci.apk",
+      "target_sha256": "049604e4b5b2b88535d7e6c9941b823d1843f69a8466c7df3deba7879c2802b0",
+      "xml_sha256": "4401b57bcfd1d4c3fcb6b0dbeda531a0dbb9e7a6afd5162118e1311340fd4628",
+      "bindings": 4,
+      "excluded_technical_resources": [],
+      "blocked_reason": "Target overlayable policy does not expose the requested private SDK strings."
+    },
+    {
+      "package": "com.oplus.ovoicemanager.wakeup",
+      "source": "overlays/com.oplus.ovoicemanager.wakeup",
+      "apk_name": "PixelEnglish_3ed5ba6d0d.apk",
+      "target_path": "product/my_product/priv-app/OVoiceManagerService/OVoiceManagerService.apk",
+      "target_sha256": "c617d552c5f9f8243f73606ba57e1407e7d97b7fa1a6825e3b34ff0d6030cff9",
+      "xml_sha256": "45ee5a7c1f0fb49829a2b7e40ecfc2a08a09cdb5061608451422f623b6e00489",
+      "bindings": 3,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.incallui",
+      "source": "overlays/com.android.incallui",
+      "apk_name": "PixelEnglish_dff9ddff00.apk",
+      "target_path": "product/my_stock/priv-app/InCallUI/InCallUI.apk",
+      "target_sha256": "b40daef659688035862b90b0d804fb6666d533af4e355ceee7993ccc91e72297",
+      "xml_sha256": "e8aceb383d92b990d451dfc4c374e50fc7296ea1f3c6e931ae03312c145f878e",
+      "bindings": 3,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.htmlviewer",
+      "source": "overlays/com.android.htmlviewer",
+      "apk_name": "PixelEnglish_22a826ae2f.apk",
+      "target_path": "system_ext/app/HTMLViewer/HTMLViewer.apk",
+      "target_sha256": "eba73904a3ee954c33b442be8cd8560dd51b89668922a3ff62c65c5d738d5549",
+      "xml_sha256": "a426a84e8d01e8d4f5ca01db71ca8eff12b70c42e02ae119121194f060a6eff3",
+      "bindings": 3,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.location",
+      "source": "overlays/com.oplus.location",
+      "apk_name": "PixelEnglish_83a2a0aebc.apk",
+      "target_path": "system_ext/app/OplusLocationService/OplusLocationService.apk",
+      "target_sha256": "14eefbbed5d4598de65f94c14d64a6b35ad4915d63f221764ae8a27610875f34",
+      "xml_sha256": "5ab1b1f0c955864f8f9d4e2371ed3050bb4ceaeb643c295307d85152aa16561d",
+      "bindings": 3,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.eyeprotect",
+      "source": "overlays/com.oplus.eyeprotect",
+      "apk_name": "PixelEnglish_3f3ead4589.apk",
+      "target_path": "system_ext/app/OplusEyeProtect/OplusEyeProtect.apk",
+      "target_sha256": "28574614ba00e534ed77e99c1ba9a72b88c36a08406c55b4a89918a9e1df8145",
+      "xml_sha256": "b0fe45eeb37e85cd6426d580ed4fd86649e124ff53170e4670a2eec836c615bd",
+      "bindings": 3,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.dfs",
+      "source": "overlays/com.oplus.dfs",
+      "apk_name": "PixelEnglish_04680ceeb4.apk",
+      "target_path": "system_ext/priv-app/DFS/DFS.apk",
+      "target_sha256": "726253dd68244efa5a5d12a8f7a6bfcc9f14e104a63e2ba5b3ec3a73861f3814",
+      "xml_sha256": "a426a84e8d01e8d4f5ca01db71ca8eff12b70c42e02ae119121194f060a6eff3",
+      "bindings": 3,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.credentialmanager",
+      "source": "overlays/com.android.credentialmanager",
+      "apk_name": "PixelEnglish_c53d16b124.apk",
+      "target_path": "system/system/priv-app/CredentialManager/CredentialManager.apk",
+      "target_sha256": "19b707bc22aecd5a34e4509880dfff8bf5e2401b0ae52391352074f701ddcd53",
+      "xml_sha256": "a426a84e8d01e8d4f5ca01db71ca8eff12b70c42e02ae119121194f060a6eff3",
+      "bindings": 3,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.statistics.rom",
+      "source": "overlays/com.oplus.statistics.rom",
+      "apk_name": "PixelEnglish_abb75741e0.apk",
+      "target_path": "product/my_stock/priv-app/DCS/DCS.apk",
+      "target_sha256": "23928e9dafa7e60597336a368d6649d5652eb415a8f3bf4c37a7a8b6d36bad6c",
+      "xml_sha256": "5997eae6c61517c589ab5cc18bf3c94b52f13c37af87722504010ca8ce1c78d2",
+      "bindings": 2,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.printspooler",
+      "source": "overlays/com.android.printspooler",
+      "apk_name": "PixelEnglish_cea6821190.apk",
+      "target_path": "system_ext/app/PrintSpooler/PrintSpooler.apk",
+      "target_sha256": "0227554a11bbc23095bad8018744c70b1b39506b4eb000ab8945f93d6a6c09d2",
+      "xml_sha256": "682e9ff545d452657a40b8901fb38389386164f13c06664659a5de3b5d509d11",
+      "bindings": 2,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.settings.intelligence",
+      "source": "overlays/com.android.settings.intelligence",
+      "apk_name": "PixelEnglish_d5e9f9ad7e.apk",
+      "target_path": "system_ext/priv-app/SettingsIntelligence/SettingsIntelligence.apk",
+      "target_sha256": "f618d45c65eae5f7ae79232b10c28940a3f91a0aeac1c82e475c01d0665e8a50",
+      "xml_sha256": "19e5218e4f062ef85a75cdd7bcbdb230991d7c8bc0f74c77b96c7848de4a1258",
+      "bindings": 2,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.providers.telephony",
+      "source": "overlays/com.android.providers.telephony",
+      "apk_name": "PixelEnglish_88925a52bc.apk",
+      "target_path": "system_ext/priv-app/TelephonyProvider/TelephonyProvider.apk",
+      "target_sha256": "98098983a91b99b3e640b0a0684c3d70a158ad4013d84bc6a8c7b2f7cc7f4a30",
+      "xml_sha256": "0f26a31302ccc3b3af8d82c56586afc16ee6a1499b53cc5f07676f26581e99b4",
+      "bindings": 2,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.ocs.opencapabilityservice",
+      "source": "overlays/com.coloros.ocs.opencapabilityservice",
+      "apk_name": "PixelEnglish_f161687b22.apk",
+      "target_path": "product/my_stock/app/OpenCapabilityService/OpenCapabilityService.apk",
+      "target_sha256": "612dcbba62ce812fff5a3d91590eb95c64e81ae831481631d938f3621fc1edd8",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.weather.service",
+      "source": "overlays/com.coloros.weather.service",
+      "apk_name": "PixelEnglish_dcd0dae44a.apk",
+      "target_path": "product/my_stock/app/OppoWeatherService/OppoWeatherService.apk",
+      "target_sha256": "5c9ecd41b39f85f8c7f8096a93ec18c2705ad822c611e724ced38e0ddfe32e92",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oppo.ctautoregist",
+      "source": "overlays/com.oppo.ctautoregist",
+      "apk_name": "PixelEnglish_8e3e517229.apk",
+      "target_path": "product/my_stock/priv-app/CTAutoRegist/CTAutoRegist.apk",
+      "target_sha256": "a5e2e332d51c7fb822a5119f4cf8eb8f311452da2f9d5f3b77233a8c710f108a",
+      "xml_sha256": "47a4bfefc66ce5480abfc916501bb668661e3e0f814285a1ce67765947ad0a3c",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.wallpapers",
+      "source": "overlays/com.oplus.wallpapers",
+      "apk_name": "PixelEnglish_5b82958358.apk",
+      "target_path": "product/my_stock/priv-app/Wallpapers/Wallpapers.apk",
+      "target_sha256": "467013c9e9d08aa5dd8e91205c73d5a6492884f987c9195717b7ab11463d1f67",
+      "xml_sha256": "192307b15ebb06958999385a4f0a7c8540147e31c8aa13e71d7c18d85ad54fda",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.oshare",
+      "source": "overlays/com.coloros.oshare",
+      "apk_name": "PixelEnglish_dcd20a3055.apk",
+      "target_path": "product/my_stock/priv-app/OShare/OShare.apk",
+      "target_sha256": "edd0363df03bac4dfef4bfb87ea20c61bd9e360f6ca39892cabe4614e3adc76a",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.cota",
+      "source": "overlays/com.oplus.cota",
+      "apk_name": "PixelEnglish_0f1b5df60f.apk",
+      "target_path": "product/my_stock/priv-app/Cota/Cota.apk",
+      "target_sha256": "a7994a148a3641b2f93eeacc3493e54eb61b76ced658f3eda7483b3be9ba6334",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.coloros.bootreg",
+      "source": "overlays/com.coloros.bootreg",
+      "apk_name": "PixelEnglish_acd8b09e8c.apk",
+      "target_path": "product/my_stock/priv-app/OplusBootReg/OplusBootReg.apk",
+      "target_sha256": "bff2c684a8776016d2fc6c7d668b0e78aa9230fc9b419ba37ea3ad391b741a9a",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.ted.number",
+      "source": "overlays/com.ted.number",
+      "apk_name": "PixelEnglish_75f2ace4ac.apk",
+      "target_path": "product/my_stock/priv-app/NumberRecognition/NumberRecognition.apk",
+      "target_sha256": "198ae2309f3e6a96879dd9529faf7699ba9775941ae585da1618c16747f37616",
+      "xml_sha256": "f185dac685f197a5c1fd64df5512bd3c47506c95a4d1ec6eed2a2f5b0e9884af",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.microsoft.appmanager",
+      "source": "overlays/com.microsoft.appmanager",
+      "apk_name": "PixelEnglish_a7c94cdfc1.apk",
+      "target_path": "product/my_stock/priv-app/LinktoWindows/LinktoWindows.apk",
+      "target_sha256": "adc1db44f7764650bfd9522efaeb8bb0f36779e7dd0b42345b41ca65404b26de",
+      "xml_sha256": "14133a80d6cd3a18475c8227efdf7f276e85ab790bc77ea43a09c872835ba8d9",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.stk",
+      "source": "overlays/com.android.stk",
+      "apk_name": "PixelEnglish_5450a64e75.apk",
+      "target_path": "system_ext/app/Stk/Stk.apk",
+      "target_sha256": "4079a636dc70e671a98be71ab5b6451c997bd4f2a361253dbd8c4e4b43cdaea1",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.credential",
+      "source": "overlays/com.oplus.credential",
+      "apk_name": "PixelEnglish_673fe36811.apk",
+      "target_path": "system_ext/app/OplusCredentialCN/OplusCredentialCN/OplusCredentialCN.apk",
+      "target_sha256": "8571e54967efebf5439b6fc02fdddae8489fba9cd3ab6fb747b3e0d917ef6d88",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.bips",
+      "source": "overlays/com.android.bips",
+      "apk_name": "PixelEnglish_d85b99111b.apk",
+      "target_path": "system_ext/priv-app/BuiltInPrintService/BuiltInPrintService.apk",
+      "target_sha256": "0571c35c39dd1a3ec822a01aad283e31b6f9e28e748f46911adce39453125204",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.vdc",
+      "source": "overlays/com.oplus.vdc",
+      "apk_name": "PixelEnglish_704d68606e.apk",
+      "target_path": "system_ext/priv-app/VDCService/VDCService.apk",
+      "target_sha256": "c5faa71e3724846b98ecae9da8b6828059df51e41a231d0141082c1f626b682d",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.android.intentresolver",
+      "source": "overlays/com.android.intentresolver",
+      "apk_name": "PixelEnglish_df5c1281fe.apk",
+      "target_path": "system/system/priv-app/IntentResolver/IntentResolver.apk",
+      "target_sha256": "4a7f2bcc0bc5d88c1c37d9689eec4fae37febb5f4166d65562e1c769754cb26b",
+      "xml_sha256": "876067cbe9f16f5455d00734aeb0f91d56bfe6b08ed59ac658e6440e2bd21f09",
+      "bindings": 1,
+      "excluded_technical_resources": [],
+      "blocked_reason": "Target overlayable policy does not expose the requested private SDK strings."
+    },
+    {
+      "package": "com.heytap.speechassist",
+      "source": "overlays/com.heytap.speechassist",
+      "apk_name": "PixelEnglish_69078935fd.apk",
+      "target_path": "product/my_stock/priv-app/HeyTapSpeechAssist/HeyTapSpeechAssist.apk",
+      "target_sha256": "8ac5e4b5a00a43492fdf04a4620bd02e3efe0a19fdbb15dbe6960feb81e987d4",
+      "xml_sha256": "8e75045618b01262bec329a559174a1d9627a683586449a95cac7c3298b92ef4",
+      "bindings": 7224,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.heytap.browser",
+      "source": "overlays/com.heytap.browser",
+      "apk_name": "PixelEnglish_c317aa9bae.apk",
+      "target_path": "product/my_stock/app/Browser/Browser.apk",
+      "target_sha256": "caeda453881561b60e2342004688b86c830468dcb8e42a06231286581d88b6e1",
+      "xml_sha256": "c604852f8bfebb07c470e9ce92299d06e498ec442115ce67f44891d51347f790",
+      "bindings": 8356,
+      "excluded_technical_resources": []
+    },
+    {
+      "package": "com.oplus.aod",
+      "source": "overlays/com.oplus.aod",
+      "apk_name": "PixelEnglish_5bec524819.apk",
+      "target_path": "product/my_stock/app/Aod/Aod.apk",
+      "target_sha256": "716837770ef17fe68150a722d1efda0b705b62fb098cfe872c734ae5e35f65b0",
+      "xml_sha256": "50fe641f79446306494d8421155fb2ec7af6ca208e2a9992eac66a3a2e27157e",
+      "bindings": 604,
+      "excluded_technical_resources": []
+    }
+  ]
+}

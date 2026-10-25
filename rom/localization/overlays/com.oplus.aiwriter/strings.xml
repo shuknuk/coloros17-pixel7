@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_chip_tab_position_in_group">"I don't think so. %1$d All right, all right. %2$d One."</string>
+  <string name="kit_jump_to_app_settings">"Click to find out more details or to stop application."</string>
+  <string name="kit_ppt_sell_mode_query">"Generate a simple business plan based on client demand"</string>
+  <string name="kit_service_notification_id">"\"AI writing\" service run status"</string>
+  <string name="kit_service_notification_name">"\"AI writing\" service run status"</string>
+  <string name="kit_service_notification_title">"\"AI writing\" running"</string>
+  <string name="privacy_user_agreement_with_quotation_mark">"\"AI Writing\" user protocol"</string>
+  <string name="tab_recommended_category">"Recommended"</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="add_button">"%s Add"</string>
+  <string name="card_button_text">"Immediate application"</string>
+  <string name="card_content">"Public recruitment was opened on August 30th."</string>
+  <string name="card_subject">"It's a rare application."</string>
+  <string name="card_title">"Request for an upgrade internal check"</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="input_invalid">"Your input is not valid"</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="name_card_item">"Upgrade Guide"</string>
+  <string name="picker_talkback_tip">", Time Selector, adjust by moving up or down"</string>
+  <string name="price_per_people_with_rmb_sign">"￥%.0f/ People"</string>
+  <string name="sub_button">"%s Less"</string>
+  <string name="time_picker">"Time Selector"</string>
+  <string name="update_id_invalid">"An update requires the same capsule."</string>
+  <string name="update_invalid">"Update operation requires the popup of an old capsule"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

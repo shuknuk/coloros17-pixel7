@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bank_pkg_bankofbeijing">"Bank of Beijing"</string>
+  <string name="bank_pkg_gansu">"Gansu Bank"</string>
+  <string name="bank_pkg_lzb">"Bank of Lanzhou"</string>
+  <string name="bank_pkg_qdccb">"Aoshima Bank"</string>
+  <string name="bank_pkg_qhdbank">"Qin Imperial Island Bank"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="security_fixing_done_message_common">"Risks repaired"</string>
+</resources>

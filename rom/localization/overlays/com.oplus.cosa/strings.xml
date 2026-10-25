@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="coui_number_keyboard_delete">"Delete"</string>
+  <string name="coui_numeric_keyboard_sure">"Done"</string>
+  <string name="coui_simple_lock_access_description">"Password bar, x-values for y-values entered"</string>
+  <string name="coui_tool_tips_delete_icon_description">"Close Hint"</string>
+  <string name="lockscreen_access_pattern_area">"Pattern area."</string>
+  <string name="lockscreen_access_pattern_cell_added_verbose">"_Other Organiser %1$s"</string>
+  <string name="lockscreen_access_pattern_cleared">"Pattern cleared"</string>
+  <string name="lockscreen_access_pattern_detected">"The drawing of the scheme is complete"</string>
+  <string name="lockscreen_access_pattern_start">"Start drawing patterns"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

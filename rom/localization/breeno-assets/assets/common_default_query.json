@@ -1,0 +1,49 @@
+{
+  "defaultCollect": [
+    {
+      "bgPic": "",
+      "bgColor": "#39BF56",
+      "query": "Clean up the storage space.",
+      "icon": "https://static2-bot.nearme.com.cn/assets/image/202109/1632466257569-设置.png",
+      "defaultIconType": "ICON_SETTING",
+      "sort": 1,
+      "id": 3
+    },
+    {
+      "bgPic": "",
+      "bgColor": "#39BF56",
+      "query": "Clean up the backstage.",
+      "icon": "https://static2-bot.nearme.com.cn/assets/image/202109/1632466257569-设置.png",
+      "defaultIconType": "ICON_SETTING",
+      "sort": 2,
+      "id": 9
+    },
+    {
+      "bgPic": "",
+      "bgColor": "#39BF56",
+      "query": "Clean up WeChat.",
+      "icon": "https://static2-bot.nearme.com.cn/assets/image/202109/1632466249556-微信.png",
+      "defaultIconType": "ICON_WECHAT",
+      "sort": 3,
+      "id": 7
+    },
+    {
+      "bgPic": "",
+      "bgColor": "#2660F5",
+      "query": "Set an alarm clock.",
+      "icon": "https://static2-bot.nearme.com.cn/assets/image/202109/1632466249559-闹钟.png",
+      "defaultIconType": "ICON_CLOCK",
+      "sort": 4,
+      "id": 2
+    },
+    {
+      "bgPic": "",
+      "bgColor": "#702FF3",
+      "query": "\"Play music.\"",
+      "icon": "https://static2-bot.nearme.com.cn/assets/image/202109/1632466257685-音乐.png",
+      "defaultIconType": "ICON_MUSIC",
+      "sort": 5,
+      "id": 5
+    }
+  ]
+}

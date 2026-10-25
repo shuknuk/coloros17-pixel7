@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="all_files_permission_tips_webconnect">"Used to access files on the webend to manage the current device"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="change_env">"Switch Environment"</string>
+  <string name="current_env">"Current environment"</string>
+  <string name="docs_continuation_msg">"Roger that. %1$s #Absolutely %2$s\"Just open it?"</string>
+  <string name="docs_continuation_msg_action_btn">"Open"</string>
+  <string name="env_dev">"Development environment"</string>
+  <string name="env_pre_release">"Pre-publication Environment"</string>
+  <string name="env_release">"Formal environment"</string>
+  <string name="env_test">"Test Environment"</string>
+  <string name="file_service_state">"Service Governance Framework - Documentation Services (Whether or not the DMSP is properly installed)"</string>
+  <string name="installed">"Installed"</string>
+  <string name="logged_to_connect_webconnect">"Web-end access login, do you have a connection?"</string>
+  <string name="owork_about_case_number_content">"ICP for 08130115-46A"</string>
+  <string name="privacy_3rd_sdk_collected_info_nothing">"&lt;b&gt;Personal information we obtain from third parties:&lt;/b&gt;None"</string>
+  <string name="privacy_3rd_sdk_kingsoft_collect_info">"&lt;b&gt;Personal information collected by third parties:&lt;/b&gt;Document data stored by device, document data stored by cloud disk"</string>
+  <string name="privacy_3rd_sdk_kingsoft_company">"&lt;b&gt;Third-party subject:&lt;/b&gt;Joo Hae Jinshan Office Software Ltd."</string>
+  <string name="privacy_3rd_sdk_kingsoft_company_link">"&lt;b&gt;Third-party official network link:&lt;/b&gt;&lt;a href=https://www.kdocs.cn&gt; https://www.kdocs.cn&lt;/a&gt;"</string>
+  <string name="privacy_3rd_sdk_kingsoft_function">"&lt;b&gt;Type of service:&lt;/b&gt;Documentation-processing services"</string>
+  <string name="privacy_3rd_sdk_kingsoft_privacy_link">"&lt;b&gt;Third-party privacy policy link:&lt;/b&gt;&lt;a href=https://privacy.wps.cn/policies/privacy/kdocs&gt; https://privacy.wps.cn/policies/privacy/kdocs&lt;/a&gt;、&lt;a href=https://www.kdocs.cn/privacy/privacyprotect&gt; https://www.kdocs.cn/privacy/privacyprotect&lt;/a&gt;"</string>
+  <string name="privacy_3rd_sdk_kingsoft_purpose">"&lt;b&gt;Purpose of use:&lt;/b&gt;Helps users to view and edit document-type files"</string>
+  <string name="privacy_3rd_sdk_kingsoft_scene">"&lt;b&gt;Use scene:&lt;/b&gt;Document type file processing"</string>
+  <string name="privacy_3rd_sdk_process_method_interface_transport">"&lt;b&gt;Treatment:&lt;/b&gt;Interface Transfer"</string>
+  <string name="send_to_owork_window_desc_webconnect">"Login page end access (cloud.oppo.com) and connect to the device"</string>
+  <string name="send_to_owork_window_title_webconnect">"Get on the webend and check it out?"</string>
+  <string name="service_disconnect_debug_title">"20-minute service governance break-up (retrofitted)"</string>
+  <string name="uninstalled">"Not installed"</string>
+</resources>

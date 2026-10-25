@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_case_number">"⁇ ICP for 08130115-54A"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="fullscreen">"Full Screen"</string>
+  <string name="speech_share_screen_hide_notice_close">"Okay, the hidden notice for you to close the screen."</string>
+  <string name="speech_share_screen_hide_notice_open">"Okay, you have a hidden notice to share the screen."</string>
+  <string name="speech_share_screen_hide_notice_setting_page">"Open screen share settings page for you"</string>
+  <string name="speech_share_screen_hide_notice_settings">"Find hidden notification settings for you"</string>
+  <string name="speech_share_screen_invitation_range">"Let's adjust it manually."</string>
+  <string name="speech_share_screen_invitation_range_set">"Well, it's set for you."</string>
+  <string name="speech_share_screen_permit_set">"Please open the suspension window access."</string>
+  <string name="speech_share_screen_setting_page">"Opens the screen share settings page for you."</string>
+  <string name="tx_manual_cancel">"Manual Cancel"</string>
+  <string name="tx_mobile_out_memory">"Cell phone memory is inadequate"</string>
+  <string name="url_invite_panel_summary">"I invite you to share the screen, click in:"</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="add_card_subtitle">"View and control individual devices"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="camera_function_intro_10_pad">"When the tablet is broadcast, you can choose to call the camera for the camera.Current support in %s Used during live broadcasts."</string>
+  <string name="camera_function_intro_11_phone">"When the cell phone is live, you can choose to use the camera for filming.Current support in %s Used during live broadcasts."</string>
+  <string name="coui_chip_tab_position_in_group">"I don't think so. %1$d All right, all right. %2$d One."</string>
+  <string name="device_center_support_car_changan_oushang">"Chang An Oshan."</string>
+  <string name="device_center_support_car_smart_one_idea">"Ideal, ONE."</string>
+  <string name="device_center_support_car_xiaopeng">"Peng Car."</string>
+  <string name="device_no_bt_help">"Adding new devices requires opening bluetooth"</string>
+  <string name="device_no_wifi_bt_help_2">"Adding new devices requires opening Bluetooth and WLAN"</string>
+  <string name="device_no_wifi_help_2">"Adding a new device needs to start WLAN"</string>
+  <string name="fn_device_busy">"Heavy equipment"</string>
+  <string name="iot_device_sdk_error_success">"Success"</string>
+  <string name="iot_device_sdk_iot_device_sdk_mode">"Mode"</string>
+  <string name="iot_device_sdk_iot_device_sdk_str_brightness">"Brightness"</string>
+  <string name="iot_device_sdk_iot_device_sdk_str_btn_turnon">"Switches"</string>
+  <string name="iot_device_sdk_iot_device_sdk_str_targetTemperature">"Temperature"</string>
+  <string name="keyword_computer">"Computer"</string>
+  <string name="keyword_device">"Equipment"</string>
+  <string name="keyword_device_center">"Equipment Centre"</string>
+  <string name="keyword_device_manager">"Equipment management"</string>
+  <string name="keyword_device_space">"Equipment space"</string>
+  <string name="keyword_link_device">"Interconnection equipment"</string>
+  <string name="keyword_link_device_manager">"Interconnected equipment management"</string>
+  <string name="keyword_link_manager">"Interconnection management"</string>
+  <string name="keyword_manager_device">"Management equipment"</string>
+  <string name="keyword_my_device">"My devices"</string>
+  <string name="keyword_o_interconnected">"O+ connectivity"</string>
+  <string name="keyword_terminal_device">"Device Terminal"</string>
+  <string name="ohome_status_off">"Off"</string>
+  <string name="ohome_status_pending_verify">"To be validated"</string>
+  <string name="refresh">"Refresh"</string>
+  <string name="status_car_battery_mileage">"Pure electricity. %1$d km"</string>
+  <string name="status_car_oil_mileage">"Fuel %1$d km"</string>
+  <string name="status_car_total_endurance_mileage">"Continue the flyer."</string>
+  <string name="status_charging">"Charging"</string>
+  <string name="status_update_time">"_Other Organiser %1$s"</string>
+  <string name="status_updating">"Refreshing data..."</string>
+  <string name="today">"Today"</string>
+  <string name="tx_manual_cancel">"Manual Cancel"</string>
+  <string name="tx_mobile_out_memory">"Cell phone memory is inadequate"</string>
+  <string name="yesterday">"Yesterday."</string>
+</resources>

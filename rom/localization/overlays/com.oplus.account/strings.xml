@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ac_string_register_default_failed">"Registration failed. Try registering again."</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coui_large_window_name">"Largescreen"</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="coui_middle_window_name">"Middlescreen"</string>
+  <string name="coui_normal_window_name">"Small Screen"</string>
+  <string name="coui_small_window_name">"Miniscreen"</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="wbcf_light_get_pic_failed">"No clear face detected; please keep face clear and do not shake"</string>
+  <string name="wbcf_request_fail">"Network anomaly, please check."</string>
+</resources>

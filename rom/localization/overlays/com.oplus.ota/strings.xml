@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="agreement_return_confirm_dialog">"The current information will not be saved after exit and re-entry is required for signature again"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="dialog_quit_button">"Exit"</string>
+  <string name="dialog_select_night_reboot_idle_msg">"When you choose to restart at night, the system will be automatically restarted at 2:00 - 5 am when the device is free"</string>
+  <string name="system_will_reboot_at_night_idle_msg">"The system will be automatically restarted at 2:00 - 17:00 at night when the device is free"</string>
+  <string name="unable_to_get_update_info_retry">"Could not get an update at this time, please try again later"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

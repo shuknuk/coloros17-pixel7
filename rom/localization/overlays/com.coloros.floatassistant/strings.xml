@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="airview_cod_cn_name">"Mission Caller Swim."</string>
+  <string name="airview_kihan_cn_name">"Shinoshi."</string>
+  <string name="airview_qq_speed_cn_name">"QQ-Q-Ray"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="coloros_air_view_amap_name">"Amap"</string>
+  <string name="coloros_air_view_baiduMap_name">"Map of Baidu"</string>
+  <string name="coloros_air_view_didi_name">"A trip with a drop."</string>
+  <string name="coloros_air_view_ele_me_name">"Hungry?"</string>
+  <string name="coloros_air_view_honor_cn_name">"Glory to the king."</string>
+  <string name="coloros_air_view_pdd_name">"A lot."</string>
+  <string name="coloros_air_view_pubg_cn_name">"Peace elite"</string>
+  <string name="oplus_air_view_lol_name">"Heroes' Union Swim."</string>
+</resources>

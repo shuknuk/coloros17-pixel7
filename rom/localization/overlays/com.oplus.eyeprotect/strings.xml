@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="open_temperature_switch_toast">"Closed sleeping and eye-protective mode"</string>
+  <string name="preference_eye_protect_single_pulse_summry_v2">"Lighten the screen and lighten the visual fatigue."</string>
+</resources>

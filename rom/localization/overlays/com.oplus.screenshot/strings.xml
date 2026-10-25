@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="breeno_dedlete_after_edit_close">"All right, you can edit and delete the original."</string>
+  <string name="breeno_dedlete_after_edit_open">"Okay, you can have the edit and delete the original."</string>
+  <string name="breeno_gesture_close">"The screenshot switch is off."</string>
+  <string name="breeno_gesture_open">"Screenshot switch turned on."</string>
+  <string name="breeno_gesture_title">"Three fingers down."</string>
+  <string name="breeno_sound_close">"The screenshot is off."</string>
+  <string name="breeno_sound_open">"Counterscreen alert is open"</string>
+  <string name="breeno_sound_title">"Inter-screen tone"</string>
+  <string name="breeno_tts_close_notify_app">"All right, get screenshot alarms for you to close."</string>
+  <string name="breeno_tts_close_screenshot_float_view">"All right, let's turn off the screenshot window for you."</string>
+  <string name="breeno_tts_open_notify_app">"All right, get screenshot alarms for your application."</string>
+  <string name="breeno_tts_open_screenshot_float_view">"All right, let's open a screenshot of the float window."</string>
+  <string name="breeno_tts_open_screenshot_settting">"Open screenset page for you"</string>
+  <string name="breeno_tts_query_notify_app">"Okay, you can find an application to get a screenshot alarm entry."</string>
+  <string name="breeno_tts_query_screenshot_float_view">"Okay, so you can find the screenshot preview float item."</string>
+  <string name="breeno_tts_query_screenshot_float_view_position">"All right, you can find the position settings for the preview window."</string>
+  <string name="breeno_tts_set_screenshot_float_view_position">"All right, let's switch the position for the preview window."</string>
+  <string name="breeno_tts_set_screenshot_float_view_position_left">"Left"</string>
+  <string name="breeno_tts_set_screenshot_float_view_position_right">"Right"</string>
+  <string name="breeno_tts_set_screenshot_float_view_position_title">"Screen Preview Floating Window"</string>
+  <string name="breeno_tts_set_screenshot_float_view_position_v2">"All right, let's open the screen view of the float window for you and show the position of the preview window for you."</string>
+  <string name="coui_chip_tab_position_in_group">"I don't think so. %1$d All right, all right. %2$d One."</string>
+  <string name="de_toolkit_put_at_the_bottom">"Default Bottom"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

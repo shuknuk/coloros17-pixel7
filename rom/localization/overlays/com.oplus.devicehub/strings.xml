@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="camera_connect_success">"Connection succeeded"</string>
+  <string name="camera_got_it_secondary">"Got it"</string>
+  <string name="dji_module_title">"Okaji Camera Interconnection"</string>
+  <string name="hasselblad_module_title">"Hasso's camera is connected."</string>
+  <string name="insta360_module_title">"The Stone Camera is interconnected."</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

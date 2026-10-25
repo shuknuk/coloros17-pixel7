@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.coloros.panther.english.bulk.p54">
+    <uses-sdk android:minSdkVersion="37" android:targetSdkVersion="37" />
+    <application android:hasCode="false" android:label="English app resources" />
+    <overlay android:targetPackage="com.oplus.aiunit" android:isStatic="true" android:priority="998" />
+</manifest>

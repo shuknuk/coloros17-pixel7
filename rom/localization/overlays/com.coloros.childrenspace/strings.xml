@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="abbrev_chinese_date">"MMMd Day"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="child_auto_exit_tip_os14">"The time frame for the use of the children ' s model is now in place and is about to be completed. %s After seconds, exit automatically."</string>
+  <string name="child_auto_exit_title_os14">"The time limit for the use of the child model is up. Please check out."</string>
+  <string name="child_create_passwd_os14">"Set a child mode password"</string>
+  <string name="child_des_tip_os14">"You can add \" Children ' s Mode \" to the \" Notification Center - Shortcut Sorting \" ."</string>
+  <string name="child_des_using_time_table">"2. Limiting the time of use of tablets"</string>
+  <string name="child_guide_create_psw_os14">"Please set the lock password before entering the child mode."</string>
+  <string name="child_guide_exit_multiwindow_os14">"The children ' s mode does not support the partition screen, so please leave the partition screen before continuing."</string>
+  <string name="child_guide_finish_title_os14">"Quick Start Children ' s Model"</string>
+  <string name="child_guide_finish_title_tip_os14">"You can add a child mode quick start switch to Control Centre - More"</string>
+  <string name="child_input_children_new_passwd_os14">"Please enter a new password for the child mode."</string>
+  <string name="child_input_children_passwd_os14">"Enter the password for the child mode."</string>
+  <string name="child_page_statement_statement_os14">"The Children's Model needs to read mobile phone call status and mobile network information when providing services."</string>
+  <string name="children_des_addicted_table">"Parents can use tablets for children for long periods of time to prevent addiction."</string>
+  <string name="children_des_addictedv2">"Parents can set the duration of each cell phone and avoid excessive use of electronic devices by children"</string>
+  <string name="children_des_addictedv2_table">"Parents can set the time frame for each use of tablet to avoid overuse of electronic equipment by children"</string>
+  <string name="children_des_launcher_v2_table">"Parents can set a time frame for each use of tablet for children to avoid overuse of electronic equipment by children"</string>
+  <string name="children_sum_sitting_table">"The child is reminded of his or her sitting position when he or she bows, turns his or her head or lies on a tablet."</string>
+  <string name="children_sum_sitting_v2_table">"When the child is down, crooked or lying on a tablet, reminds the child to sit on the right side."</string>
+  <string name="children_title_time_up_table">"Kids, it's time for tablets."</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="cloudkit_loading">"Loading..."</string>
+  <string name="cloudkit_upgrade_buy_statement_highlight">"It can be canceled at any time."</string>
+  <string name="cloudkit_upgrade_cancel_order">"Cancel the order."</string>
+  <string name="cloudkit_upgrade_cancel_pay_way">"Cancel automatic renewal mode"</string>
+  <string name="cloudkit_upgrade_cloud_space_pay_rule">"Cloud space conversion programme"</string>
+  <string name="cloudkit_upgrade_has_discount" formatted="false">"Granted %s%.2f"</string>
+  <string name="cloudkit_upgrade_has_unpaid_order_dialog_title">"You still have unpaid orders. You need to pay first to reorder."</string>
+  <string name="cloudkit_upgrade_pay">"Immediate payment"</string>
+  <string name="cloudkit_upgrade_rule">"The upgrade of the cloud space set will be compensated for the remaining period of validity by a valid time to see the rules for conversion."</string>
+  <string name="cloudkit_upgrade_rule_highlight">"View Decomposition Rules"</string>
+  <string name="coui_chip_tab_position_in_group">"I don't think so. %1$d All right, all right. %2$d One."</string>
+  <string name="introduce_summary_license">"⁇ ICP ready 14012291 No. 143A"</string>
+  <string name="move_all_to_recycle_tip_with_cloud">"All files will be deleted from this device and will be retained for 30 days after deletion in the Recent Delete"</string>
+  <string name="move_to_here">"Decrypt to this position"</string>
+  <string name="settings_info_show_account_token">"Account number token"</string>
+  <string name="settings_info_show_attribute_information">"Device Properties Information"</string>
+  <string name="settings_info_show_cloud_sync">"Private safe cloud synchronisation to support synchronisation of data to clouds"</string>
+  <string name="settings_info_show_collection">"Collection"</string>
+  <string name="settings_info_show_collection_count">"%1$d Times"</string>
+  <string name="settings_info_show_collection_instructions">"Information-gathering instructions"</string>
+  <string name="settings_info_show_credentials">"Type of certificate"</string>
+  <string name="settings_info_show_document">"Documentation"</string>
+  <string name="settings_info_show_information_content">"Information Contents"</string>
+  <string name="settings_info_show_media_files">"Media documents"</string>
+  <string name="settings_info_show_no_include">"None of the above collections or the content of the information include today's data"</string>
+  <string name="settings_info_show_picture">"Picture"</string>
+  <string name="settings_info_show_purpose_use">"Purpose of use"</string>
+  <string name="settings_info_show_recent_day">"Last 7 days"</string>
+  <string name="settings_info_show_recent_month">"Most recent month"</string>
+  <string name="settings_info_show_recent_months">"Most recent 3 months"</string>
+  <string name="settings_info_show_recent_year">"Most recent year"</string>
+  <string name="settings_info_show_synchronize">"Synchronize to cloud storage, multi-end device sync"</string>
+  <string name="settings_info_show_usage_scenarios">"Use scene"</string>
+  <string name="settings_info_show_video">"Video"</string>
+  <string name="tx_manual_cancel">"Manual Cancel"</string>
+  <string name="tx_mobile_out_memory">"Cell phone memory is inadequate"</string>
+</resources>

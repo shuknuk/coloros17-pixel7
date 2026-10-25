@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="importance_notiification_channel_name">"Important Notification Channels"</string>
+  <string name="none_important_nortification_channel_name">"Unimportant notification channel"</string>
+  <string name="normal_notification_channel_name">"General notification channel"</string>
+  <string name="notification_permission_forbid">"Ban"</string>
+  <string name="notification_permission_refuse">"Deny"</string>
+  <string name="notification_permission_text_desc">"Important announcement 1 minute ago"</string>
+  <string name="notification_permission_think">"Think again."</string>
+  <string name="notification_ranking_fold_title">"List"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

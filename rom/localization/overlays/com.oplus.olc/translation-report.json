@@ -1,0 +1,11 @@
+{
+  "target_package": "com.oplus.olc",
+  "resource_bindings": 43,
+  "local_model": "Argos zh-en 1.9",
+  "reused_or_translated_locally": true,
+  "format_tokens_preserved": true,
+  "residual_chinese": [],
+  "excluded_technical_resources": [],
+  "editorial_review_complete": false,
+  "runtime_verified": false
+}

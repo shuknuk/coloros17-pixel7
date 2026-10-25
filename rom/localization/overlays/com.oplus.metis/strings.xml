@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_baidu_map">"Map of Baidu"</string>
+  <string name="app_gaode_map">"Amap"</string>
+  <string name="app_qq_map">"Message Map"</string>
+  <string name="baidu_map">"Map of Baidu"</string>
+  <string name="baiduwanpan">"Baidu Web"</string>
+  <string name="book_app">"The City of the Book."</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="breeno_scene_business_district_services">"Breeno recommends that the business community service"</string>
+  <string name="breeno_scene_collection_recommend">"Breeno's proposal. Joint recommendations."</string>
+  <string name="breeno_scene_medical_services">"Breeno Recommendation · Medical Services"</string>
+  <string name="calculator_app">"Calculator"</string>
+  <string name="calendar_app">"Calendar"</string>
+  <string name="copy_command_desc">"Provision of viewing of commodity details, live broadcasts, short videos, access to Baidu webpas, teleconferences, etc."</string>
+  <string name="douyin">"Douyn."</string>
+  <string name="gaode_map">"Amap"</string>
+  <string name="home_and_company_holiday_sign">"Hugh."</string>
+  <string name="home_and_company_work_sign">"Ben."</string>
+  <string name="kuaishou">"Quickie!"</string>
+  <string name="message_app">"SMS"</string>
+  <string name="music_app">"Music"</string>
+  <string name="open_app_card_subtitle">"Click to open %1$s APP"</string>
+  <string name="pinduoduo">"A lot."</string>
+  <string name="reader_app">"Reading"</string>
+  <string name="sys_app_calculate">"Calculator"</string>
+  <string name="sys_app_calendar">"Calendar"</string>
+  <string name="sys_app_email">"Mail"</string>
+  <string name="taobao">"Taobao."</string>
+  <string name="tengxun_map">"Message Map"</string>
+  <string name="tengxunhuiyi">"Information session"</string>
+  <string name="video_app">"Video"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+</resources>

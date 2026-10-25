@@ -1,0 +1,80 @@
+{
+  "type": "constraint",
+  "layout_width": "match_parent",
+  "layout_height": "match_parent",
+  "id": "app_suggest_layout",
+  "background": "@drawable/common_card_bg",
+  "forceDarkAllowed": false,
+  "package": "com.heytap.speechassist",
+  "onClick": [
+    {
+      "type": "cp",
+      "uri": "content://com.heytap.speechassist.cardwidgetdataprovider",
+      "method": "method_open_large_server",
+      "params": {
+        "start_type": 102,
+        "card_type": -1,
+        "card_id": -1,
+        "host_id": 0
+      }
+    }
+  ],
+  "child": [
+    {
+      "type": "image",
+      "id": "@+id/iv",
+      "layout_width": "18dp",
+      "layout_height": "18dp",
+      "layout_marginStart": "16dp",
+      "layout_marginTop": "16dp",
+      "forceDarkAllowed": false,
+      "src": "@drawable/shape_app_holder_icon",
+      "layout_constraintStart_toStartOf": "parent",
+      "layout_constraintTop_toTopOf": "parent"
+    },
+    {
+      "type": "text",
+      "id": "@+id/title",
+      "layout_width": "match_parent",
+      "layout_height": "wrap_content",
+      "layout_marginStart": "16dp",
+      "layout_marginEnd": "16dp",
+      "layout_marginBottom": "5dp",
+      "textSize": "16dp",
+      "textColor": "#FFFFFF",
+      "maxLines": "2",
+      "textStyle": "bold",
+      "ellipsize": "end",
+      "lineSpacingExtra": "-2",
+      "text": "Remember to set an alarm",
+      "forceDarkAllowed": false,
+      "layout_constraintBottom_toTopOf": "content"
+    },
+    {
+      "type": "text",
+      "id": "content",
+      "layout_width": "wrap_content",
+      "layout_height": "wrap_content",
+      "layout_marginStart": "16dp",
+      "layout_marginBottom": "16dp",
+      "textSize": "12dp",
+      "textColor": "#8CFFFFFF",
+      "maxLines": "2",
+      "ellipsize": "end",
+      "text": "Good evening. Tomorrow is a make-up workday.",
+      "forceDarkAllowed": false,
+      "layout_constraintStart_toStartOf": "parent",
+      "layout_constraintBottom_toBottomOf": "parent"
+    },
+    {
+      "type": "image",
+      "layout_width": "16dp",
+      "layout_height": "16dp",
+      "forceDarkAllowed": false,
+      "src": "@drawable/suggest_greed_card_back_icon",
+      "layout_constraintBottom_toBottomOf": "content",
+      "layout_constraintStart_toEndOf": "content",
+      "layout_constraintTop_toTopOf": "content"
+    }
+  ]
+}

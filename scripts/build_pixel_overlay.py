@@ -4,13 +4,18 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import subprocess
 import xml.etree.ElementTree as ET
 import zipfile
 
 
 def run(*args):
-    return subprocess.check_output([str(a) for a in args], stderr=subprocess.STDOUT, text=True)
+    result = subprocess.run([str(a) for a in args], stdout=subprocess.PIPE,
+                            stderr=subprocess.STDOUT, text=True)
+    if result.returncode:
+        raise RuntimeError(result.stdout[-12000:])
+    return result.stdout
 
 
 def build(args):
@@ -18,19 +23,22 @@ def build(args):
     target = args.target or args.framework
     if args.output.exists():
         raise FileExistsError(args.output)
-    if run(args.tools / 'aapt2', 'dump', 'overlayable', target).strip():
+    overlayable = run(args.tools / 'aapt2', 'dump', 'overlayable', target)
+    if re.search(r'(?m)^name="[^"]+"', overlayable):
         raise ValueError('Target overlayable policy requires review')
     resources = run(args.tools / 'aapt2', 'dump', 'resources', target)
+    target_bindings = set(re.findall(r'(?m)^\s+resource 0x[0-9a-fA-F]+ (\w+)/([^\s]+)', resources))
     bindings = []
     for values in (source / 'res/values').glob('*.xml'):
-        bindings.extend((item.tag, item.attrib['name']) for item in ET.parse(values).getroot())
+        bindings.extend(('array' if item.tag in ('string-array', 'integer-array') else item.tag,
+                         item.attrib['name']) for item in ET.parse(values).getroot())
     bindings.extend(('drawable', drawable.stem)
                     for drawable in (source / 'res').glob('drawable*/*.xml'))
     bindings = sorted(set(bindings))
     if not bindings:
         raise ValueError('Empty resource overlay')
     for kind, name in bindings:
-        if ' ' + kind + '/' + name + '\n' not in resources:
+        if (kind, name) not in target_bindings:
             raise ValueError('Missing target resource: ' + name)
     args.output.mkdir(parents=True)
     args.keystore.parent.mkdir(parents=True, exist_ok=True)

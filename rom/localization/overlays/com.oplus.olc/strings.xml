@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="log_max_size_limit">"Capture Log size above upper limit"</string>
+  <string name="type_bluetooth_err">"Bluetooth"</string>
+  <string name="type_brightness_err">"Screen Brightness"</string>
+  <string name="type_call_err">"Calls"</string>
+  <string name="type_camera_record_err">"Camera"</string>
+  <string name="type_camera_take_photo_err">"Take a picture."</string>
+  <string name="type_charge_err">"Charge"</string>
+  <string name="type_clock_err">"Clock"</string>
+  <string name="type_control_center_err">"Control."</string>
+  <string name="type_display_err">"Screen Display"</string>
+  <string name="type_face_recognition_err">"Faces."</string>
+  <string name="type_fingerprint_err">"Fingerprint"</string>
+  <string name="type_gps_err">"GPS Positioning"</string>
+  <string name="type_guide_gesture_err">"System navigation gestures"</string>
+  <string name="type_heat_err">"The phone's hot."</string>
+  <string name="type_inputmethod_err">"Input Method/Keyboard"</string>
+  <string name="type_junk_err">"Carton."</string>
+  <string name="type_launcher_err">"Desktop"</string>
+  <string name="type_lockscreen_err">"Lock Screen"</string>
+  <string name="type_media_err">"Audio Play"</string>
+  <string name="type_negative_screen_err">"Negative First Screen"</string>
+  <string name="type_network_err">"Data Network"</string>
+  <string name="type_note_err">"Sign"</string>
+  <string name="type_notification_err">"Notification and Status Bar"</string>
+  <string name="type_other">"Other use anomalies"</string>
+  <string name="type_pad_interconnection_err">"Pad Interconnection"</string>
+  <string name="type_pc_interconnection_err">"PC Connection"</string>
+  <string name="type_personal_hotspot_err">"Personal Hotspots"</string>
+  <string name="type_power_err">"Power consumption"</string>
+  <string name="type_restart_err">"Restart"</string>
+  <string name="type_screen_capture_err">"Screens/Long Screens"</string>
+  <string name="type_screen_off_err">"Always-on display"</string>
+  <string name="type_sensor_err">"Compass"</string>
+  <string name="type_signal_err">"Signal"</string>
+  <string name="type_smart_wear_interconnection_err">"Equipment for wear"</string>
+  <string name="type_stability_err">"Dead machine/calcination"</string>
+  <string name="type_storage_err">"Storage"</string>
+  <string name="type_suggestion">"Functional experience advice"</string>
+  <string name="type_thirdpart_err">"Triangular software"</string>
+  <string name="type_touch_err">"Screen Touch"</string>
+  <string name="type_tv_interconnection_err">"TV Interconnection"</string>
+  <string name="type_video_play_err">"Video/Photo View"</string>
+  <string name="type_volume_setting_err">"Volume Adjustment"</string>
+</resources>

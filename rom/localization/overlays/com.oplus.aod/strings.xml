@@ -1,0 +1,777 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <plurals name="aod_personal_delete">
+    <item quantity="one">"%1$s item deleted"</item>
+    <item quantity="other">"%1$s items deleted"</item>
+  </plurals>
+  <plurals name="coui_page_indicator_description">
+    <item quantity="one">"Page %1$d of %2$d"</item>
+    <item quantity="other">"Page %1$d of %2$d"</item>
+  </plurals>
+  <plurals name="mtrl_badge_content_description">
+    <item quantity="one">"%d new notification"</item>
+    <item quantity="other">"%d new notifications"</item>
+  </plurals>
+  <plurals name="red_dot_with_number_description">
+    <item quantity="one">"%d new notification"</item>
+    <item quantity="other">"%d new notifications"</item>
+  </plurals>
+  <plurals name="smart_aod_calendar_remain_time">
+    <item quantity="one">"in %d min"</item>
+    <item quantity="other">"in %d mins"</item>
+  </plurals>
+  <string name="abbrev_day_month_day_no_year_alarm">"MMMd Day EEE"</string>
+  <string name="abc_action_bar_home_description">"Navigate home"</string>
+  <string name="abc_action_bar_up_description">"Navigate up"</string>
+  <string name="abc_action_menu_overflow_description">"More options"</string>
+  <string name="abc_action_mode_done">"Done"</string>
+  <string name="abc_activity_chooser_view_see_all">"See all"</string>
+  <string name="abc_activitychooserview_choose_application">"Choose an app"</string>
+  <string name="abc_capital_off">"OFF"</string>
+  <string name="abc_capital_on">"ON"</string>
+  <string name="abc_menu_delete_shortcut_label">"delete"</string>
+  <string name="abc_menu_enter_shortcut_label">"enter"</string>
+  <string name="abc_menu_space_shortcut_label">"space"</string>
+  <string name="abc_search_hint">"Search…"</string>
+  <string name="abc_searchview_description_clear">"Clear query"</string>
+  <string name="abc_searchview_description_query">"Search query"</string>
+  <string name="abc_searchview_description_search">"Search"</string>
+  <string name="abc_searchview_description_submit">"Submit query"</string>
+  <string name="abc_searchview_description_voice">"Voice search"</string>
+  <string name="abc_shareactionprovider_share_with">"Share with"</string>
+  <string name="abc_shareactionprovider_share_with_application">"Share with %s"</string>
+  <string name="abc_toolbar_collapse_description">"Collapse"</string>
+  <string name="afternoon">"PM"</string>
+  <string name="always_mode">"Show all day"</string>
+  <string name="aod_abbrev_day_month_day">"MMMd Day"</string>
+  <string name="aod_additional_info_UV">"If an online Always-On Display style is used, UV information will not be shown."</string>
+  <string name="aod_additional_info_UV_for_portrait">"If Canvas AOD is selected, UV information will not be shown."</string>
+  <string name="aod_additional_info_tips">"These settings will be applied to all Always-On Display styles."</string>
+  <string name="aod_additonal_info">"If the Always-On Display already contains a clock, time information will not be shown."</string>
+  <string name="aod_album">"Photos"</string>
+  <string name="aod_already_delete">"Deleted"</string>
+  <string name="aod_already_revoke">"Undo"</string>
+  <string name="aod_always_display_assign">"All day"</string>
+  <string name="aod_app_appplatform">"App Services"</string>
+  <string name="aod_app_gallery">"Photos"</string>
+  <string name="aod_app_theme_store">"Theme Store"</string>
+  <string name="aod_apply_success">"Cover screen style set"</string>
+  <string name="aod_ask_deep_thinker_dialog_content">"\"Homeland\" needs to use Intelligent Services to get weather information and dynamically update the content of the Always-On Display."</string>
+  <string name="aod_ask_deep_thinker_dialog_content_for_UV">"Turn on \"Intelligent Services\" to obtain the current UV information for your location and show it on the Always-On Display."</string>
+  <string name="aod_ask_deep_thinker_dialog_title">"Turn on Intelligent Services"</string>
+  <string name="aod_ask_deep_thinker_location_dialog_content">"To use Intelligent Services, set the Location permission to \"Allow all the time\". Your location information will not be used by other features if you haven't turned on the Location permission for them."</string>
+  <string name="aod_ask_deep_thinker_location_dialog_title">"Change the Location permission"</string>
+  <string name="aod_auto">"Random"</string>
+  <string name="aod_battery_hint_tips" formatted="false">"Always-On Display will be turned off when the battery is lower than 10% and is not being charged."</string>
+  <string name="aod_bitmoji_aod_download">"Update now"</string>
+  <string name="aod_bitmoji_domestic_introduce_content">"Liven up your Always-On Display with your personal Bitmoji avatar! Your Bitmoji will automatically change in response to the weather, time of day, and activity on your device."</string>
+  <string name="aod_bitmoji_download_soon">"Downloading Bitmoji sticker pack..."</string>
+  <string name="aod_bitmoji_download_sticker_update">"Updating sticker pack..."</string>
+  <string name="aod_bitmoji_download_wait_wifi">"Sticker pack will update when Wi-Fi is connected."</string>
+  <string name="aod_bitmoji_downloading">"Downloading..."</string>
+  <string name="aod_bitmoji_privacy_tips">"Data tracking is performed on your device. Your data will not be uploaded."</string>
+  <string name="aod_bitmoji_privacy_tips_new">"When you use this feature, we will not collect your personal data. Your data will be processed on your device."</string>
+  <string name="aod_bitmoji_turn_on_always_on_determine">"OK"</string>
+  <string name="aod_bitmoji_turn_on_always_on_msg">"Bitmoji offers the best experience when the AOD is set to \"All day\". Set now?"</string>
+  <string name="aod_bitmoji_turn_on_always_on_title">"Update AOD setting"</string>
+  <string name="aod_breeno_aod_fail_device">"Sorry, the current type does not support the switch screen style"</string>
+  <string name="aod_breeno_curved_fail_device">"I'm sorry, but this type doesn't support curvature."</string>
+  <string name="aod_camera">"Camera"</string>
+  <string name="aod_cancel">"Cancel"</string>
+  <string name="aod_cancel_os8">"Cancel"</string>
+  <string name="aod_clear">"Clear"</string>
+  <string name="aod_click_again">"Tap the icon again to clear the canvas and generate a new pattern"</string>
+  <string name="aod_clock_0090011">"Insight"</string>
+  <string name="aod_clock_apply">"Apply"</string>
+  <string name="aod_clock_only">"Display clock only"</string>
+  <string name="aod_clock_only_summary">"Only the time is displayed when the screen is off."</string>
+  <string name="aod_color_pick_panel_confirm">"OK"</string>
+  <string name="aod_color_select">"Select color"</string>
+  <string name="aod_confidential_tips_home">"Your personalized AOD will be displayed after you exit VIP mode."</string>
+  <string name="aod_confidential_tips_setting">"Your AOD will be displayed after you exit VIP mode"</string>
+  <string name="aod_curved_for_breeno">"Opens the entire curvature."</string>
+  <string name="aod_custom_spark">"Exploration of Mars"</string>
+  <string name="aod_data_upgrading">"Updating..."</string>
+  <string name="aod_date">"Date"</string>
+  <string name="aod_deep_thinker_not_location_toast">"Unable to dynamically update the content of the Always-On Display"</string>
+  <string name="aod_deleted_os8">"Deleted"</string>
+  <string name="aod_detail_download_info">"Download over mobile data"</string>
+  <string name="aod_dial_time">"Analog"</string>
+  <string name="aod_dialog_app_forbidden_detail">"\"%1$s\" has been disabled. Enable it to use \"%2$s\"."</string>
+  <string name="aod_dialog_app_forbidden_enable">"Enable"</string>
+  <string name="aod_dialog_app_forbidden_title">"Enable \"%s\"?"</string>
+  <string name="aod_dialog_cancel">"Cancel"</string>
+  <string name="aod_dialog_known">"Got it"</string>
+  <string name="aod_dialog_no_more_show">"Don't remind me again"</string>
+  <string name="aod_dialog_rechoose">"Select"</string>
+  <string name="aod_dialog_save">"Save"</string>
+  <string name="aod_digit_time">"Digital"</string>
+  <string name="aod_disappear_after_still">"The Always-On Display will not be shown if the phone has been stationary for a while."</string>
+  <string name="aod_disappear_after_still_for_lcd">"Always-On Display will disappear after a period of inactivity. To show it again, tap the screen."</string>
+  <string name="aod_display_close">"All right, it's closed for you."</string>
+  <string name="aod_display_energy_saving_assign">"Power saving"</string>
+  <string name="aod_display_mode">"Display mode"</string>
+  <string name="aod_display_mode_query">"Opens the tab settings page for you"</string>
+  <string name="aod_display_mode_query_new">"Show Mode Settings Found for You"</string>
+  <string name="aod_display_open">"All right, open the stench for you."</string>
+  <string name="aod_display_query">"Finds settings for you to display a syllable"</string>
+  <string name="aod_display_style_horizontal">"Digital clock (horizontal)"</string>
+  <string name="aod_display_style_vertical">"Digital clock (vertical)"</string>
+  <string name="aod_display_time_all_day">"All day"</string>
+  <string name="aod_display_time_energy_saving">"Power saving"</string>
+  <string name="aod_display_time_timing">"Scheduled"</string>
+  <string name="aod_done">"Done"</string>
+  <string name="aod_download_operation_mobile">"Mobile data"</string>
+  <string name="aod_edit_apply_to_external_screen">"Apply to cover screen"</string>
+  <string name="aod_edit_apply_to_lock_and_launcher">"Apply original image to Home and Lock screens"</string>
+  <string name="aod_edit_continue">"Keep editing"</string>
+  <string name="aod_edit_giveup">"Discard edits"</string>
+  <string name="aod_edit_os8">"Edit"</string>
+  <string name="aod_edit_other">"Other"</string>
+  <string name="aod_enable_switch_scene_info_more_settings_for_export">"More settings"</string>
+  <string name="aod_enable_switch_scene_info_title_for_domestic">"Show Breeno Suggestions on Always-On Display"</string>
+  <string name="aod_enable_switch_scene_info_title_for_export">"Show Smart suggestions on the Always-On Display"</string>
+  <string name="aod_end_hint">"Off at %1$s  "</string>
+  <string name="aod_end_tomorrow_hint">"Off at %1$s tomorrow"</string>
+  <string name="aod_environmental_button">"Get started"</string>
+  <string name="aod_environmental_describe">"Walking 10,000 steps instead of using other modes of transport can reduce up to 1.74 kg of carbon emissions. Set a daily step goal and follow your progress on the Always-On Display.\n\nThe default goal is 8,000 steps per day. You can change your goal in the Health app."</string>
+  <string name="aod_environmental_describe_exp">"Walking 10,000 steps instead of using other modes of transport can reduce up to 1.74 kg of carbon emissions. Walk more and see the positive impact you are making right on the Always-On Display."</string>
+  <string name="aod_environmental_describe_flavor_one">"Walking 10,000 steps instead of using other modes of transport can reduce your carbon emissions by up to 1.74 kg . Set a daily step goal and follow your progress on the Always-On Display.\n\nThe default goal is 8,000 steps per day. You can change your goal in the realme Link app."</string>
+  <string name="aod_environmental_title">"Carbon footprint"</string>
+  <string name="aod_external_display_explain_for_exp">"The full-screen AOD will stay on for a while before turning off."</string>
+  <string name="aod_external_interaction_tips">"Interactive game themes don't support Full-screen AOD"</string>
+  <string name="aod_external_screen_aod_open_toast">"Always-On Display has been turned on for your main screen"</string>
+  <string name="aod_external_screen_home">"Always-On Display"</string>
+  <string name="aod_external_screen_style_title">"Cover screen style"</string>
+  <string name="aod_external_screen_text_style_alignment_style_warining">"Text on Always-On Display on the cover screen must be horizontally centered"</string>
+  <string name="aod_external_style_display">"Cover screen AOD"</string>
+  <string name="aod_extra_hint">"Info"</string>
+  <string name="aod_extra_hint_battery">"Battery"</string>
+  <string name="aod_extra_hint_date">"Date"</string>
+  <string name="aod_extra_hint_lunar">"Lunar calendar"</string>
+  <string name="aod_extra_hint_notification">"Notifications"</string>
+  <string name="aod_extra_hint_time">"Time"</string>
+  <string name="aod_extra_hint_uv">"UV"</string>
+  <string name="aod_foldable_phone_area_title">"Foldable features"</string>
+  <string name="aod_for_breeno">"Choose a stench style you like."</string>
+  <string name="aod_full_display_settings_power_consumption_tips">"This may increase power usage."</string>
+  <string name="aod_full_hint_message">"To extend battery life, the full-screen Always-On Display will stay on for a short time before turning off."</string>
+  <string name="aod_full_power_consumption_tips" formatted="false">"To extend battery life, the full-screen Always-On Display will turn off after being shown for some time. If the battery level is below 10% and the device is not connected to a power source, Always-On Display content will not be shown."</string>
+  <string name="aod_full_screen">"Full-screen AOD"</string>
+  <string name="aod_full_screen_describe">"Full-screen AOD shows your wallpaper on a dimmed screen, with notifications, music, and time."</string>
+  <string name="aod_full_screen_dialog_describe">"To extend battery life, the Always-On Display will turn off automatically if your phone has been stationary for a while."</string>
+  <string name="aod_full_screen_dialog_ok">"Apply"</string>
+  <string name="aod_full_screen_dialog_title">"Switching AOD to Power saving mode"</string>
+  <string name="aod_full_screen_introduce">"Full-screen AOD shows your wallpaper on a dimmed screen, with notifications, music, and time.\nTo extend battery life, the full-screen AOD will turn off automatically if the phone has been stationary for a while."</string>
+  <string name="aod_full_settings_hint_msg" formatted="false">"If you choose \"Scheduled\" or \"All day\", \"Power saving\" still applies on the main screen. AOD will not be shown if the battery level drops below 10% and the device isn't charging."</string>
+  <string name="aod_full_settings_search_word">"full-screen Always-On Display,full-screen AOD,all-day Always-On Display,all-day AOD"</string>
+  <string name="aod_full_tips">"Apply Lock screen style to Always-On Display for a unified visual experience."</string>
+  <string name="aod_function_not_enable_tip">"Content of the Always-On Display will not be dynamically updated"</string>
+  <string name="aod_gif_too_large">"Image size too large. Unable to add."</string>
+  <string name="aod_gif_warn_tip">"GIFs cannot be moved or zoomed"</string>
+  <string name="aod_global_theme">"Global theme"</string>
+  <string name="aod_global_theme_style_not_edit_tips">"This AOD style is a part of the global theme and cannot be edited"</string>
+  <string name="aod_go_setting">"Settings"</string>
+  <string name="aod_guide_dialog_bottom_button_text">"Turn on"</string>
+  <string name="aod_guide_dialog_summary">"Get status updates on rideshares and food delivery, and control music playback right from the Always-On Display."</string>
+  <string name="aod_guide_dialog_title">"Contextual info"</string>
+  <string name="aod_guide_title">"Contextual info"</string>
+  <string name="aod_hand_painted_creation">"Custom patterns"</string>
+  <string name="aod_handpaint_brush">"Paintbrush"</string>
+  <string name="aod_handpaint_color">"Color"</string>
+  <string name="aod_handpaint_edit_continue">"Cancel"</string>
+  <string name="aod_handpaint_edit_giveup">"Discard edits"</string>
+  <string name="aod_handpaint_shape">"Shape"</string>
+  <string name="aod_handpaint_title">"Draw pattern"</string>
+  <string name="aod_home_album_pic">"Image"</string>
+  <string name="aod_home_album_text">"Text"</string>
+  <string name="aod_home_album_yingshi">"Exclusive"</string>
+  <string name="aod_home_display_events">"Show real-time activity on the Always-On Display."</string>
+  <string name="aod_home_display_external_no_open">"Turn on Always-On Display for the cover screen?"</string>
+  <string name="aod_home_display_no_open">"Turn on Always-On Display?"</string>
+  <string name="aod_home_display_setting">"Display settings"</string>
+  <string name="aod_home_display_setting_content">"Display items"</string>
+  <string name="aod_home_list_animal">"Endangered species"</string>
+  <string name="aod_home_list_art_album">"Artist series"</string>
+  <string name="aod_home_list_creation">"Personalized"</string>
+  <string name="aod_home_list_creation_keyWord">"Personalized"</string>
+  <string name="aod_home_list_inspiration_title">"Seamless"</string>
+  <string name="aod_home_list_internal">"System"</string>
+  <string name="aod_home_list_internal_keyWord">"System"</string>
+  <string name="aod_home_list_model_theme">"Mode"</string>
+  <string name="aod_home_list_panoramic_title">"Full-screen"</string>
+  <string name="aod_home_list_recent_used">"Recent"</string>
+  <string name="aod_home_list_recent_used_keyWord">"Recently used"</string>
+  <string name="aod_home_list_sutra_home_title">"Classic"</string>
+  <string name="aod_home_list_sutra_title">"Classic"</string>
+  <string name="aod_homeland_detail">"What would 1°C warming do to our planet?\n\nHomeland, a new Always-On Display series, shows how our planet is affected by global warming, one of the greatest challenges we face. It illustrates to us how a mere 1°C increase might change the lives of various species and highlights the urgent need for action to protect our fragile home."</string>
+  <string name="aod_homeland_search">"Homeland/Community AOD/Environmental protection AOD"</string>
+  <string name="aod_homeland_search_0">"Community AOD"</string>
+  <string name="aod_homeland_search_1">"Environmental protection AOD"</string>
+  <string name="aod_homeland_title">"Homeland"</string>
+  <string name="aod_infinite_screen">"Always-On Display"</string>
+  <string name="aod_info_collocation">"Add-ons"</string>
+  <string name="aod_insight_search_0">"Insight bar"</string>
+  <string name="aod_insight_search_1">"Insight AOD"</string>
+  <string name="aod_inspiration_tips">"Seamless transitions between Always-On Display and Lock screen."</string>
+  <string name="aod_launcher_paper">"Home screen"</string>
+  <string name="aod_line_letter_space">"Character spacing"</string>
+  <string name="aod_line_space">"Line spacing"</string>
+  <string name="aod_local_title">"Partial screen"</string>
+  <string name="aod_lock_launcher_paper">"Home screen &amp; Lock screen"</string>
+  <string name="aod_lock_paper">"Lock screen"</string>
+  <string name="aod_more_settings">"More display settings"</string>
+  <string name="aod_more_settings_keyWord">"More display settings"</string>
+  <string name="aod_new_notification">"New notifications"</string>
+  <string name="aod_new_notification_close">"All right. Remind the switch for you to turn off the new notice."</string>
+  <string name="aod_new_notification_desc">"Show new notifications on the Always-On Display."</string>
+  <string name="aod_new_notification_open">"All right, open the alarm switch for your new notice."</string>
+  <string name="aod_new_notification_query">"Finds a new message alarm settings for you."</string>
+  <string name="aod_next_step">"Next"</string>
+  <string name="aod_not_support">"This function is not supported"</string>
+  <string name="aod_not_use">"Always off"</string>
+  <string name="aod_personal_empty">"No content"</string>
+  <string name="aod_personal_in_use">"In use"</string>
+  <string name="aod_personal_menu_delete">"Delete"</string>
+  <string name="aod_personal_menu_edit">"Edit"</string>
+  <string name="aod_personal_multi_items_selected">"%d selected"</string>
+  <string name="aod_personal_select_all">"Select all"</string>
+  <string name="aod_personal_select_mode">"Select items"</string>
+  <string name="aod_personalized_settings_title">"Home screen, Lock screen &amp; style"</string>
+  <string name="aod_pic_load_fail_message">"The image is corrupted or the file format is not supported."</string>
+  <string name="aod_pic_no_portrait_message">"For best results, use a portrait image."</string>
+  <string name="aod_picture_blur">"Image blur"</string>
+  <string name="aod_picture_corner">"Rounded corners"</string>
+  <string name="aod_portrait">"Canvas"</string>
+  <string name="aod_portrait_apply_range_change">"If you deselect \"Lock screen\" or \"Home screen\", the transition effect from the AOD to the Lock screen and the Home screen will be incomplete."</string>
+  <string name="aod_portrait_apply_to">"Set original image as wallpaper for"</string>
+  <string name="aod_portrait_create_btn">"Generate"</string>
+  <string name="aod_portrait_edit_tip">"Pinch or drag to adjust the image."</string>
+  <string name="aod_portrait_to_line_error_message">"Select a portrait image that has clear outlines and try again."</string>
+  <string name="aod_portrait_to_line_error_title">"Unable to generate Canvas AOD"</string>
+  <string name="aod_prevent_burn_display_assign">"The Always-On Display will not be shown if the phone has been stationary for a while"</string>
+  <string name="aod_request_storage_permission_discard">"Exit"</string>
+  <string name="aod_request_storage_permission_settings">"Settings"</string>
+  <string name="aod_scene_close">"Off"</string>
+  <string name="aod_scene_hint">"Contextual info"</string>
+  <string name="aod_scene_hint_keyWord">"Contextual info"</string>
+  <string name="aod_scene_info_capsules_cloud_description">"Show Mini Capsule on Always-On Display"</string>
+  <string name="aod_scene_info_dialog_message_for_domestic">"Turn on Breeno Suggestions to use it on the Always-On Display."</string>
+  <string name="aod_scene_info_dialog_message_for_export">"Turn on Smart suggestions to use this feature."</string>
+  <string name="aod_scene_info_dialog_ok_for_export">"Turn on"</string>
+  <string name="aod_scene_info_dialog_title_for_domestic">"Turn on Breeno Suggestions"</string>
+  <string name="aod_scene_info_dialog_title_for_export">"Turn on Smart suggestions"</string>
+  <string name="aod_scene_info_fluid_cloud_description">"Show Live Alerts on Always-On Display"</string>
+  <string name="aod_scene_info_message">"Show ride-sharing and food delivery progress on the Always-On Display."</string>
+  <string name="aod_scene_info_new_describe_for_domestic">"Show updates on ride-hailing and food delivery status on the Always-On Display."</string>
+  <string name="aod_scene_info_new_describe_for_export">"Show updates on ride-hailing and food delivery status on the Always-On Display."</string>
+  <string name="aod_scene_info_new_title_for_export">"Smart suggestions"</string>
+  <string name="aod_scene_info_template_taxi_message">"Arriving in 12 min"</string>
+  <string name="aod_scene_info_template_taxi_title">"Driver on the way"</string>
+  <string name="aod_scene_info_title">"Taxi and takeaway information"</string>
+  <string name="aod_scene_info_travel_takeout_message">"Show navigation, bus schedules, ride-hailing, and food delivery info on the Always-On Display."</string>
+  <string name="aod_scene_info_travel_takeout_message_for_domestic">"Show service info on the Always-On Display."</string>
+  <string name="aod_scene_info_travel_takeout_title">"Trips and food deliveries"</string>
+  <string name="aod_scene_info_travel_takeout_title_for_domestic">"Breeno Suggestions"</string>
+  <string name="aod_scene_music_dialog_prompt_basic_cancel">"Exit"</string>
+  <string name="aod_scene_music_dialog_prompt_basic_message">"By tapping \"Get started\", you will only be able to bring up music controls by double-tapping, and you will be unable to do so by looking directly at the Always-On Display."</string>
+  <string name="aod_scene_music_dialog_prompt_basic_ok">"Get started"</string>
+  <string name="aod_scene_music_dialog_prompt_basic_title">"Use basic functions"</string>
+  <string name="aod_scene_music_dialog_prompt_cancel">"Disagree"</string>
+  <string name="aod_scene_music_dialog_prompt_message">"To let you bring up music controls by looking directly at the Always-On Display, this app needs to use the camera. The Camera permission will not be used to collect your personal information. The photos taken for this function will only be processed on your device."</string>
+  <string name="aod_scene_music_dialog_prompt_ok">"Agree and continue"</string>
+  <string name="aod_scene_music_dialog_prompt_title">"Statement of Use"</string>
+  <string name="aod_scene_music_dialog_select_aon_message">"Look at music info on the Always-On Display to bring up music controls."</string>
+  <string name="aod_scene_music_dialog_select_aon_title">"Gaze control"</string>
+  <string name="aod_scene_music_dialog_select_music_message">"Show music info on the Always-On Display, and bring up music controls when you double-tap the screen."</string>
+  <string name="aod_scene_music_message_aon">"Show music info on the Always-On Display, and bring up music controls when you look at or double-tap the screen."</string>
+  <string name="aod_scene_music_message_no_aon">"Show music info on the Always-On Display, and bring up music controls when you double-tap the screen."</string>
+  <string name="aod_scene_music_title">"Music playback"</string>
+  <string name="aod_scene_music_title_keyWord">"Music playback"</string>
+  <string name="aod_scene_open">"On"</string>
+  <string name="aod_scene_panel_music_title">"Music info"</string>
+  <string name="aod_scene_snack_bar_button">"View"</string>
+  <string name="aod_scene_snack_bar_message">"Install supported apps to use this function."</string>
+  <string name="aod_scene_support_app_list">"Supported apps"</string>
+  <string name="aod_screen_off_style">"Always-On Display"</string>
+  <string name="aod_search_for_external_screen">"Cover screen"</string>
+  <string name="aod_search_new_requirement_4">"Food delivery"</string>
+  <string name="aod_search_new_requirement_5">"Food delivery"</string>
+  <string name="aod_search_new_requirement_for_navigation_0">"Navigation"</string>
+  <string name="aod_search_new_requirement_for_navigation_1">"GPS navigation"</string>
+  <string name="aod_search_new_requirement_for_navigation_2">"Cycling navigation"</string>
+  <string name="aod_search_new_requirement_for_navigation_3">"Walking navigation"</string>
+  <string name="aod_search_new_requirement_for_navigation_4">"Bus"</string>
+  <string name="aod_search_taxi_and_takeout0">"Trips and food deliveries"</string>
+  <string name="aod_search_taxi_and_takeout1">"Ride-hailing and food delivery"</string>
+  <string name="aod_set_always_display_mode">"All right, you've been set up to display the stench all day."</string>
+  <string name="aod_set_energy_saving_mode">"Okay, you've been shown as energy-efficient on the stench screen."</string>
+  <string name="aod_set_time_end">"To"</string>
+  <string name="aod_set_time_start">"From"</string>
+  <string name="aod_set_timing_display_mode">"Okay, you've been set up to show the tab screen on time."</string>
+  <string name="aod_settings_capsules_cloud_title">"Show Mini Capsule reminders on Always-On Display"</string>
+  <string name="aod_settings_fluid_cloud_title">"Show Live Alerts on Always-On Display."</string>
+  <string name="aod_signature_personal">"Text only"</string>
+  <string name="aod_silk">"Silk"</string>
+  <string name="aod_spotify_button_text_already_downloaded">"Open Spotify"</string>
+  <string name="aod_spotify_button_text_not_downloaded">"Install Spotify"</string>
+  <string name="aod_spotify_domestic_button_jump_to_list">"View supported apps"</string>
+  <string name="aod_spotify_domestic_button_text">"Got it"</string>
+  <string name="aod_spotify_domestic_introduce_content_not_support_aon">"Double-tap the music info on the Always-On Display to bring up controls without having to unlock your device."</string>
+  <string name="aod_spotify_domestic_introduce_title">"Music on AOD"</string>
+  <string name="aod_spotify_introduce_content_already_downloaded">"Look directly at the Always-On Display to bring up music controls without having to unlock your device."</string>
+  <string name="aod_spotify_introduce_content_not_downloaded_first_paragraph">"Look directly at the Always-On Display to bring up music controls without having to unlock your device. \n\nDownload Spotify to play millions of songs for free and get recommendations tailored to your taste."</string>
+  <string name="aod_spotify_introduce_content_not_support_aon">"Double-tap music info on the Always-On Display to bring up controls without having to unlock your device. \n\nDownload Spotify to play millions of songs for free and get recommendations tailored to your taste."</string>
+  <string name="aod_spotify_introduce_title">"Spotify on AOD"</string>
+  <string name="aod_spotify_privacy_instructions">"Privacy &amp; security notice"</string>
+  <string name="aod_spotify_privacy_tips">"Your device uses the front camera to check if you are looking at the screen. Data collected for this purpose will only be processed on your device and kept confidential."</string>
+  <string name="aod_sreen">"Always-On Display"</string>
+  <string name="aod_start_drawing">"Try creating your own pattern"</string>
+  <string name="aod_start_hint">"On at %1$s"</string>
+  <string name="aod_start_tomorrow_hint">"On at %1$s tomorrow"</string>
+  <string name="aod_statement_dialog_message">"Always-On Display is an app that lets you personalize what your screen displays while your device is asleep. It needs to connect to the internet for resource updates. The aforementioned permission will only be accessed or requested when you use the corresponding functions."</string>
+  <string name="aod_style_alignment">"Alignment"</string>
+  <string name="aod_style_dial">"Analog clock"</string>
+  <string name="aod_style_digital">"Digital clock"</string>
+  <string name="aod_style_display">"Always-On Display"</string>
+  <string name="aod_style_flavorone_clock">"Edge clock"</string>
+  <string name="aod_style_flavoroneow">"realmeow"</string>
+  <string name="aod_style_now_display">"Current"</string>
+  <string name="aod_style_personal">"My AOD styles"</string>
+  <string name="aod_style_store_free">"Free"</string>
+  <string name="aod_style_store_online">"Online"</string>
+  <string name="aod_style_store_online_keyWord">"Online"</string>
+  <string name="aod_style_store_vip">"Featured AOD styles"</string>
+  <string name="aod_style_text_color">"Text color"</string>
+  <string name="aod_style_text_download">"Download settings"</string>
+  <string name="aod_style_text_font">"Text weight"</string>
+  <string name="aod_style_text_image">"Text and image"</string>
+  <string name="aod_style_text_location">"Text location"</string>
+  <string name="aod_style_text_size">"Text size"</string>
+  <string name="aod_styles">"Always-On Display"</string>
+  <string name="aod_support_app">"Supported apps"</string>
+  <string name="aod_support_app_loading_text">"Loading..."</string>
+  <string name="aod_support_app_music">"Music"</string>
+  <string name="aod_support_app_no_connect_text">"No network connection"</string>
+  <string name="aod_support_app_status_install">"Install"</string>
+  <string name="aod_support_app_status_open">"Open"</string>
+  <string name="aod_support_app_status_update">"Update"</string>
+  <string name="aod_support_app_takeout_and_taxi">"Ride-hailing and food delivery"</string>
+  <string name="aod_support_app_to_setting_text">"Settings"</string>
+  <string name="aod_support_no_data_return_text">"No apps"</string>
+  <string name="aod_surface_call_title">"Incoming calls"</string>
+  <string name="aod_surface_holdscreen_title">"Notifications (when screen is off)"</string>
+  <string name="aod_surface_home_title">"Notification lighting"</string>
+  <string name="aod_surface_light">"Edge lighting"</string>
+  <string name="aod_surface_panoramic_light_effect">"Edge lighting"</string>
+  <string name="aod_surface_set_color_blue">"Ocean blue"</string>
+  <string name="aod_surface_set_color_null">"None"</string>
+  <string name="aod_surface_set_color_orange">"Amber orange"</string>
+  <string name="aod_surface_set_color_purple">"Neon purple"</string>
+  <string name="aod_surface_support_call_holdscreen">"Can be used for incoming calls and notifications received when the screen is off"</string>
+  <string name="aod_surface_support_holdscreen">"Can be used for notifications received when the screen is off"</string>
+  <string name="aod_sync_on_external_aod_switch">"Also turn on Always-On Display for the cover screen?"</string>
+  <string name="aod_sync_on_external_aod_switch_confirm">"Turn on"</string>
+  <string name="aod_talkback_back_arror">"Go back"</string>
+  <string name="aod_talkback_new_style">"Create Always-On Display style"</string>
+  <string name="aod_text_color">"Text color"</string>
+  <string name="aod_text_editor">"Edit"</string>
+  <string name="aod_text_input">"Enter text"</string>
+  <string name="aod_texture">"Texture"</string>
+  <string name="aod_time_hint_minute">"Auto turn off after %d minutes"</string>
+  <string name="aod_time_hint_second">"Auto turn off after %d seconds"</string>
+  <string name="aod_time_info">"Time"</string>
+  <string name="aod_tomorrow">"Tomorrow"</string>
+  <string name="aod_tomorrow_tips">"%1$s tomorrow"</string>
+  <string name="aod_tripartite_full_theme_tips">"\"Full-screen\" is not supported in a third-party theme"</string>
+  <string name="aod_tripartite_inspiration_theme_tips">"\"Seamless\" is not supported in a third-party theme"</string>
+  <string name="aod_turn_on">"Settings"</string>
+  <string name="aod_undo_os8">"Undo"</string>
+  <string name="aod_weather_dialog_content">"\"Homeland\" needs to use Weather Services to obtain your local weather information and update the content on the Always-On Display."</string>
+  <string name="aod_weather_dialog_content_for_UV">"To display UV information on the Always-On Display, you need to turn on Weather Services to obtain your local weather information."</string>
+  <string name="aod_weather_dialog_title">"Turn on Weather Services"</string>
+  <string name="aod_weather_function_not_enable_tip">"Weather Services is turned off. Unable to update Always-On Display content."</string>
+  <string name="aod_weather_location_dialog_content">"To use Weather Services, you need to set the \"Location\" permission to \"Allow all the time\". Your location information will only be used for features that have this permission turned on."</string>
+  <string name="app_name">"Always-On Display"</string>
+  <string name="april">"April"</string>
+  <string name="associate_startup_recommend_close_summary_prefix_device">"Turning this on will consume more power"</string>
+  <string name="august">"August"</string>
+  <string name="bottom_recommended_header_title">"Looking for other settings?"</string>
+  <string name="bottomsheet_action_expand_halfway">"Expand halfway"</string>
+  <string name="character_counter_content_description">"Characters entered %1$d of %2$d"</string>
+  <string name="character_counter_overflowed_content_description">"Character limit exceeded %1$d of %2$d"</string>
+  <string name="clear_text_end_icon_content_description">"Clear text"</string>
+  <string name="copy">"Copy"</string>
+  <string name="coui_accessibility_checked">"Selected"</string>
+  <string name="coui_accessibility_chosen">"Selected"</string>
+  <string name="coui_accessibility_partchecked">"Partially selected"</string>
+  <string name="coui_accessibility_select">"Select"</string>
+  <string name="coui_accessibility_select_all">"Select all"</string>
+  <string name="coui_accessibility_selected">"Selected"</string>
+  <string name="coui_accessibility_switch">"Switch"</string>
+  <string name="coui_accessibility_unchecked">"Not selected"</string>
+  <string name="coui_accessibility_unchosen">"Not selected"</string>
+  <string name="coui_accessibility_unselected">"Not selected"</string>
+  <string name="coui_allow_text">"Agree and continue"</string>
+  <string name="coui_chip_count_format">"total %s"</string>
+  <string name="coui_chip_tab_position_in_group">"I don't think so. %1$d All right, all right. %2$d One."</string>
+  <string name="coui_chip_tab_unit">"page"</string>
+  <string name="coui_day" />
+  <string name="coui_guide_dialog_known_text">"Got it"</string>
+  <string name="coui_guide_dialog_next_text">"Next"</string>
+  <string name="coui_guide_dialog_skip_text">"Skip"</string>
+  <string name="coui_hour">"hour"</string>
+  <string name="coui_hour_abbreviation">"h"</string>
+  <string name="coui_inputview_hide_password_description">"Hide password"</string>
+  <string name="coui_inputview_show_password_description">"Show password"</string>
+  <string name="coui_install_download_progress_textview">"Download"</string>
+  <string name="coui_large_window_name">"Largescreen"</string>
+  <string name="coui_loading_view_access_string">"Loading"</string>
+  <string name="coui_lock_screen_next_button_description">"Next"</string>
+  <string name="coui_lunar_leap_string">"Zoo."</string>
+  <string name="coui_middle_window_name">"Middlescreen"</string>
+  <string name="coui_minute">"minute"</string>
+  <string name="coui_minute_abbreviation">"min"</string>
+  <string name="coui_month" />
+  <string name="coui_normal_window_name">"Small Screen"</string>
+  <string name="coui_notification_close_button_description">"Dismiss notification"</string>
+  <string name="coui_panel_please_input_text">"Enter"</string>
+  <string name="coui_preference_catagory_delete_button_description">"Delete"</string>
+  <string name="coui_reject_text">"Exit"</string>
+  <string name="coui_search_clear_button_description">"Clear text"</string>
+  <string name="coui_search_edit_box_description">"Search box"</string>
+  <string name="coui_search_share_button_description">"Share"</string>
+  <string name="coui_search_view_cancel">"Cancel"</string>
+  <string name="coui_search_view_text">"Cancel"</string>
+  <string name="coui_security_alertdailog_privacy">"Privacy Policy"</string>
+  <string name="coui_security_alertdailog_statement">"Tap and view %1$s for more information."</string>
+  <string name="coui_security_alertdialog_checkbox_msg">"Don't ask me again"</string>
+  <string name="coui_seek_bar_role_description">"Slider"</string>
+  <string name="coui_slide_delete">"Delete"</string>
+  <string name="coui_small_window_name">"Miniscreen"</string>
+  <string name="coui_time_picker_day" />
+  <string name="coui_time_picker_today">"Today"</string>
+  <string name="coui_tool_tips_delete_icon_description">"Close this tip"</string>
+  <string name="coui_toolbar_navigation_back">"Back"</string>
+  <string name="coui_voice_input_description">"Voice typing"</string>
+  <string name="coui_year" />
+  <string name="december">"December"</string>
+  <string name="dialog_cancel">"Cancel"</string>
+  <string name="dialog_ok">"OK"</string>
+  <string name="display_setting_end_time">"Select end time"</string>
+  <string name="display_setting_start_time">"Select start time"</string>
+  <string name="energy_saving_mode">"Energy-efficient display"</string>
+  <string name="error_icon_content_description">"Error"</string>
+  <string name="expand_button_title">"Advanced"</string>
+  <string name="exposed_dropdown_menu_content_description">"Show dropdown menu"</string>
+  <string name="februry">"February"</string>
+  <string name="floating_toolbar_item_more">"More options"</string>
+  <string name="fluid_cloud">"Live Alerts"</string>
+  <string name="icon_content_description">"Dialog Icon"</string>
+  <string name="indicator_content_description">"Image carousel indicator"</string>
+  <string name="indicator_content_end">"Page indicator. Swipe left or right with 2 fingers to switch between pages."</string>
+  <string name="inspiration_theme_applying">"Applying…"</string>
+  <string name="item_view_role_description">"Tab"</string>
+  <string name="january">"January"</string>
+  <string name="july">"July"</string>
+  <string name="june">"June"</string>
+  <string name="launcher_settings_title">"Home screen, Lock screen &amp; Always-On Display"</string>
+  <string name="lunar_april">"April"</string>
+  <string name="lunar_august">"August"</string>
+  <string name="lunar_december">"Twelfth lunar month"</string>
+  <string name="lunar_februry">"February"</string>
+  <string name="lunar_january">"First lunar month"</string>
+  <string name="lunar_july">"July"</string>
+  <string name="lunar_june">"June"</string>
+  <string name="lunar_march">"March"</string>
+  <string name="lunar_may">"May"</string>
+  <string name="lunar_november">"Winter"</string>
+  <string name="lunar_october">"October"</string>
+  <string name="lunar_september">"September"</string>
+  <string name="march">"March"</string>
+  <string name="material_clock_toggle_content_description">"Select AM or PM"</string>
+  <string name="material_hour_selection">"Select hour"</string>
+  <string name="material_hour_suffix">"%1$s o'clock"</string>
+  <string name="material_minute_selection">"Select minutes"</string>
+  <string name="material_minute_suffix">"%1$s minutes"</string>
+  <string name="material_timepicker_am">"AM"</string>
+  <string name="material_timepicker_clock_mode_description">"Switch to clock mode for the time input."</string>
+  <string name="material_timepicker_hour">"Hour"</string>
+  <string name="material_timepicker_minute">"Minute"</string>
+  <string name="material_timepicker_pm">"PM"</string>
+  <string name="material_timepicker_select_time">"Select time"</string>
+  <string name="material_timepicker_text_input_mode_description">"Switch to text input mode for the time input."</string>
+  <string name="may">"May"</string>
+  <string name="minus_content">"minus"</string>
+  <string name="morning">"AM"</string>
+  <string name="mtrl_badge_numberless_content_description">"New notification"</string>
+  <string name="mtrl_chip_close_icon_content_description">"Remove %1$s"</string>
+  <string name="mtrl_exceed_max_badge_number_content_description">"More than %1$d new notifications"</string>
+  <string name="mtrl_picker_a11y_next_month">"Change to next month"</string>
+  <string name="mtrl_picker_a11y_prev_month">"Change to previous month"</string>
+  <string name="mtrl_picker_announce_current_selection">"Current selection: %1$s"</string>
+  <string name="mtrl_picker_date_header_title">"Select Date"</string>
+  <string name="mtrl_picker_date_header_unselected">"Selected date"</string>
+  <string name="mtrl_picker_day_of_week_column_header">"Column of days: %1$s"</string>
+  <string name="mtrl_picker_invalid_format">"Invalid format."</string>
+  <string name="mtrl_picker_invalid_format_example">"Example: %1$s"</string>
+  <string name="mtrl_picker_invalid_format_use">"Use: %1$s"</string>
+  <string name="mtrl_picker_invalid_range">"Invalid range."</string>
+  <string name="mtrl_picker_navigate_to_year_description">"Navigate to year %1$s"</string>
+  <string name="mtrl_picker_out_of_range">"Out of range: %1$s"</string>
+  <string name="mtrl_picker_range_header_only_end_selected">"Start date – %1$s"</string>
+  <string name="mtrl_picker_range_header_only_start_selected">"%1$s – End date"</string>
+  <string name="mtrl_picker_range_header_title">"Select Range"</string>
+  <string name="mtrl_picker_range_header_unselected">"Start date – End date"</string>
+  <string name="mtrl_picker_save">"Save"</string>
+  <string name="mtrl_picker_text_input_date_hint">"Date"</string>
+  <string name="mtrl_picker_text_input_date_range_end_hint">"End date"</string>
+  <string name="mtrl_picker_text_input_date_range_start_hint">"Start date"</string>
+  <string name="mtrl_picker_text_input_day_abbr">"d"</string>
+  <string name="mtrl_picker_text_input_month_abbr">"m"</string>
+  <string name="mtrl_picker_text_input_year_abbr">"y"</string>
+  <string name="mtrl_picker_toggle_to_calendar_input_mode">"Switch to calendar input mode"</string>
+  <string name="mtrl_picker_toggle_to_day_selection">"Tap to switch to selecting a day"</string>
+  <string name="mtrl_picker_toggle_to_text_input_mode">"Switch to text input mode"</string>
+  <string name="mtrl_picker_toggle_to_year_selection">"Tap to switch to selecting a year"</string>
+  <string name="not_set">"Not set"</string>
+  <string name="november">"November"</string>
+  <string name="october">"October"</string>
+  <string name="online_wallpaper_download_with_mobile_network_continue">"Continue"</string>
+  <string name="online_wallpaper_download_with_mobile_network_file_size">"The file size is %s. Continue downloading with mobile data?"</string>
+  <string name="online_wallpaper_download_with_mobile_network_statement">"Mobile data usage alert"</string>
+  <string name="op_aod_parsons_info_button">"OK"</string>
+  <string name="op_aod_parsons_info_message">"See your digital life from a new perspective.\n\nInsight, designed in collaboration with students at Parsons School of Design, records your phone usage on a colored vertical bar starting at sunrise. Every time you unlock your phone, you leave a groove on the bar. The longer you use your phone, the wider the groove."</string>
+  <string name="op_aod_parsons_unlock_one">
+    <annotation id="unlockNum">^1</annotation>unlock</string>
+  <string name="op_aod_parsons_unlock_other">
+    <annotation id="unlockNum">^1</annotation>unlocks</string>
+  <string name="op_aod_surface_set_color_blue">"Blue"</string>
+  <string name="op_aod_surface_set_color_gold">"Gold"</string>
+  <string name="op_aod_surface_set_color_red">"Red"</string>
+  <string name="op_aod_weather_no_signal">"No weather data available"</string>
+  <string name="op_bitmoji_aod_guide_button">"Install Bitmoji"</string>
+  <string name="op_bitmoji_aod_guide_connect">"Connect Bitmoji"</string>
+  <string name="op_bitmoji_aod_guide_create_avatar">"Create avatar"</string>
+  <string name="op_bitmoji_aod_guide_get_bitmoji">"Create your avatar in the Bitmoji app to use the Bitmoji clock."</string>
+  <string name="op_bitmoji_settings_info">"Bitmoji will automatically change based on activities on your device. Downloading this sticker pack will use %1$s of mobile data and storage."</string>
+  <string name="password_toggle_content_description">"Show password"</string>
+  <string name="permission_video_and_image_name">"Photos and videos"</string>
+  <string name="picker_talkback_tip">"Time picker. Scroll up or down to select the time."</string>
+  <string name="plus_content">"plus"</string>
+  <string name="preference_copied">"\"%1$s\" copied to clipboard."</string>
+  <string name="red_dot_description">"New notifications"</string>
+  <string name="sau_dialog_description_head">"About this update: "</string>
+  <string name="sau_dialog_download_install">"Download and install"</string>
+  <string name="sau_dialog_downloaded_prompt">"The upgrade package has been downloaded without consuming mobile data and can now be installed."</string>
+  <string name="sau_dialog_install_later">"Later"</string>
+  <string name="sau_dialog_install_now">"Install"</string>
+  <string name="sau_dialog_mobile_propmt">"You're using the mobile network. App updates will consume mobile data."</string>
+  <string name="sau_dialog_new_version">"New version available"</string>
+  <string name="sau_dialog_size">"Size: "</string>
+  <string name="sau_dialog_upgrade_exit">"Exit"</string>
+  <string name="sau_dialog_upgrade_installing">"Installing..."</string>
+  <string name="sau_dialog_upgrade_later">"Cancel"</string>
+  <string name="sau_dialog_upgrade_now">"Update"</string>
+  <string name="sau_dialog_upgrade_running">"Updating..."</string>
+  <string name="sau_dialog_vername">"Version: "</string>
+  <string name="search_menu_title">"Search"</string>
+  <string name="september">"September"</string>
+  <string name="setting_open_permission_title">"Turn on the \"%s\" permission"</string>
+  <string name="setting_search_AOD_keyWord">"Always-On Display, AOD"</string>
+  <string name="setting_search_AOD_screen_keyWord">"Always-On Display, AOD"</string>
+  <string name="small_capsules_cloud">"Mini Capsule"</string>
+  <string name="smart_aod_settings_recommand_module">"Contextual info"</string>
+  <string name="smart_aod_settings_recommand_title">"Show music, transport, and food delivery info on the Always-On Display."</string>
+  <string name="smart_aod_settings_recommand_title_for_domestic">"Show music info and Breeno Suggestions on the Always-On Display."</string>
+  <string name="smart_aod_settings_recommand_title_for_domestic_only">"Show Breeno Suggestions on the Always-On Display."</string>
+  <string name="smart_aod_settings_recommand_title_music_only">"Show music info on the Always-On Display."</string>
+  <string name="smart_aod_settings_recommand_title_music_only_new">"Show music info on the AOD."</string>
+  <string name="smart_aod_settings_recommand_title_new">"Show music info and Smart suggestions on the AOD."</string>
+  <string name="smart_aod_settings_recommand_title_new_only">"Show music info and Smart suggestions on the AOD."</string>
+  <string name="statement_dialog_message_OS14">"\"%1$s\" requires the \"%2$s\" permission to edit and manage your media content."</string>
+  <string name="support_abc_searchview_description_clear">"Clear query"</string>
+  <string name="support_abc_searchview_description_search">"Search"</string>
+  <string name="support_abc_searchview_description_submit">"Submit query"</string>
+  <string name="support_abc_searchview_description_voice">"Voice search"</string>
+  <string name="switch_loading">"Loading"</string>
+  <string name="switch_off">"Off"</string>
+  <string name="switch_on">"On"</string>
+  <string name="time_picker">"Time Pickers"</string>
+  <string name="timing_mode">"Scheduled display"</string>
+  <string name="toolbar_cancel">"Cancel"</string>
+  <string name="toolbar_close">"Close"</string>
+  <string name="toolbar_deselect_all">"Deselect all"</string>
+  <string name="toolbar_done">"Done"</string>
+  <string name="toolbar_select_all">"Select all"</string>
+  <string name="untick_all">"Deselect all"</string>
+  <string name="v7_preference_off">"OFF"</string>
+  <string name="v7_preference_on">"ON"</string>
+  <string name="ymdw">"yyyy-MM-dd EEEE"</string>
+  <string name="ymdwhm">"yyyy-MM-dd EEEE HH:mm"</string>
+  <string name="ymdwshm">"yyyy-MM-dd EEE HH:mm"</string>
+  <string-array name="aod_date_entries">
+    <item>"Show Gregorian date"</item>
+    <item>"Show Gregorian and lunar dates"</item>
+    <item>"Hide date"</item>
+  </string-array>
+  <string-array name="chinese_animal_year">
+    <item>"Year of the Rat"</item>
+    <item>"Year of the Ox"</item>
+    <item>"Year of the Tiger"</item>
+    <item>"Year of the Rabbit"</item>
+    <item>"Year of the Dragon"</item>
+    <item>"Year of the Snake"</item>
+    <item>"Year of the Horse"</item>
+    <item>"Year of the Goat"</item>
+    <item>"Year of the Monkey"</item>
+    <item>"Year of the Rooster"</item>
+    <item>"Year of the Dog"</item>
+    <item>"Year of the Pig"</item>
+  </string-array>
+  <string-array name="chinese_day_number">
+    <item>"1"</item>
+    <item>"2"</item>
+    <item>"3"</item>
+    <item>"4"</item>
+    <item>"5"</item>
+    <item>"6"</item>
+    <item>"7"</item>
+    <item>"8"</item>
+    <item>"9"</item>
+    <item>"10"</item>
+    <item>"11"</item>
+    <item>"12"</item>
+    <item>"13"</item>
+    <item>"14"</item>
+    <item>"15"</item>
+    <item>"16"</item>
+    <item>"17"</item>
+    <item>"18"</item>
+    <item>"19"</item>
+    <item>"20"</item>
+    <item>"21"</item>
+    <item>"22"</item>
+    <item>"23"</item>
+    <item>"24"</item>
+    <item>"25"</item>
+    <item>"26"</item>
+    <item>"27"</item>
+    <item>"28"</item>
+    <item>"29"</item>
+    <item>"30"</item>
+  </string-array>
+  <string-array name="chinese_dizhi">
+    <item>"Zi"</item>
+    <item>"Chou"</item>
+    <item>"Yin"</item>
+    <item>"Mao"</item>
+    <item>"Chen"</item>
+    <item>"Si"</item>
+    <item>"Wu"</item>
+    <item>"Wei"</item>
+    <item>"Shen"</item>
+    <item>"You"</item>
+    <item>"Xu"</item>
+    <item>"Hai"</item>
+  </string-array>
+  <string-array name="chinese_leap_month">
+    <item>"Leap "</item>
+    <item>" month"</item>
+  </string-array>
+  <string-array name="chinese_month_number">
+    <item>" lunar month"</item>
+    <item>"1st"</item>
+    <item>"2nd"</item>
+    <item>"3rd"</item>
+    <item>"4th"</item>
+    <item>"5th"</item>
+    <item>"6th"</item>
+    <item>"7th"</item>
+    <item>"8th"</item>
+    <item>"9th"</item>
+    <item>"10th"</item>
+    <item>"11th"</item>
+    <item>"12th"</item>
+  </string-array>
+  <string-array name="chinese_tiangan">
+    <item>"Jia"</item>
+    <item>"Yi"</item>
+    <item>"Bing"</item>
+    <item>"Ding"</item>
+    <item>"Wu"</item>
+    <item>"Ji"</item>
+    <item>"Geng"</item>
+    <item>"Xin"</item>
+    <item>"Ren"</item>
+    <item>"Gui"</item>
+  </string-array>
+  <string-array name="lunar_holiday">
+    <item>"Spring Festival"</item>
+    <item>"Lantern Festival"</item>
+    <item>"Dragon Head-Raising Day"</item>
+    <item>"Dragon Boat Festival"</item>
+    <item>"Qixi Festival"</item>
+    <item>"Mid-Autumn Festival"</item>
+    <item>"Double Ninth Festival"</item>
+    <item>"Laba Festival"</item>
+    <item>"Little New Year"</item>
+    <item>"Lunar New Year’s Eve"</item>
+  </string-array>
+  <string-array name="solar_holiday">
+    <item>"New Year’s Day"</item>
+    <item>"Valentine’s Day"</item>
+    <item>"Women’s Day"</item>
+    <item>"Arbor Day"</item>
+    <item>"April Fools’ Day"</item>
+    <item>"Labour Day"</item>
+    <item>"Youth Day"</item>
+    <item>"Nurses’ Day"</item>
+    <item>"Children’s Day"</item>
+    <item>"CPC Founding Day"</item>
+    <item>"Army Day"</item>
+    <item>"Teachers’ Day"</item>
+    <item>"National Day"</item>
+    <item>"Singles’ Day"</item>
+    <item>"Christmas Eve"</item>
+    <item>"Christmas"</item>
+    <item>"Mother’s Day"</item>
+    <item>"Father’s Day"</item>
+    <item>"Qingming Festival"</item>
+  </string-array>
+  <string-array name="term24_holiday">
+    <item>"Minor Cold"</item>
+    <item>"Major Cold"</item>
+    <item>"Start of Spring"</item>
+    <item>"Rain Water"</item>
+    <item>"Awakening of Insects"</item>
+    <item>"Spring Equinox"</item>
+    <item>"Clear and Bright"</item>
+    <item>"Grain Rain"</item>
+    <item>"Start of Summer"</item>
+    <item>"Grain Buds"</item>
+    <item>"Grain in Ear"</item>
+    <item>"Summer Solstice"</item>
+    <item>"Minor Heat"</item>
+    <item>"Major Heat"</item>
+    <item>"Start of Autumn"</item>
+    <item>"End of Heat"</item>
+    <item>"White Dew"</item>
+    <item>"Autumn Equinox"</item>
+    <item>"Cold Dew"</item>
+    <item>"Frost’s Descent"</item>
+    <item>"Start of Winter"</item>
+    <item>"Minor Snow"</item>
+    <item>"Major Snow"</item>
+    <item>"Winter Solstice"</item>
+  </string-array>
+  <string-array name="week_array">
+    <item>"Sun"</item>
+    <item>"Mon"</item>
+    <item>"Tue"</item>
+    <item>"Wed"</item>
+    <item>"Thu"</item>
+    <item>"Fri"</item>
+    <item>"Sat"</item>
+  </string-array>
+</resources>
