@@ -113,6 +113,8 @@ def assemble(args):
                     updated = identity[match[1]]
                 elif name == 'ro.build.product':
                     updated = 'panther'
+                elif name == 'ro.product.locale':
+                    updated = 'en-US'
             if drop or updated != value:
                 report['property_changes'].append({'file': str(path.relative_to(args.tree)),
                                                    'name': name, 'old': value,

@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="capsule_height">32.0dip</dimen>
+    <dimen name="capsule_layout_max_height">32.0dip</dimen>
+    <dimen name="capsule_max_height_size">32.0dip</dimen>
+</resources>

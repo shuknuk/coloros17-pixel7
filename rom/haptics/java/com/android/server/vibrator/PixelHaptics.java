@@ -68,8 +68,8 @@ public final class PixelHaptics {
         settingsLoaded = true;
     }
 
-    // Keep the lower half unchanged; the upper half reaches native actuator strength.
-    private static float touchGain(float value) { return value + 1.4f * Math.max(0f, value - 0.5f); }
+    // Keep the lower half unchanged; the upper half reaches full 1.0 native actuator strength.
+    private static float touchGain(float value) { return value + 2.2f * Math.max(0f, value - 0.5f); }
     private static float amplitude(float value) { return Math.max(0.01f, Math.min(1f, value)); }
     private static int clamp(int value) { return Math.max(0, Math.min(2400, value)); }
     private static int bucket(int value) { return value == 0 ? 0 : Math.max(1, Math.min(3, (value + 400) / 800)); }

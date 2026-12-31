@@ -12,4 +12,9 @@
     <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">M 480,0 h 145 v 136 h -145 Z @left</string>
     <bool name="config_maskMainBuiltInDisplayCutout">false</bool>
     <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+    <bool name="config_dozePickupGestureEnabled">true</bool>
+    <bool name="config_dozePulsePickup">true</bool>
+    <bool name="config_dozeWakeLockScreenSensorAvailable">true</bool>
+    <string name="config_dozeTapSensorType" translatable="false">com.google.sensor.single_touch</string>
+    <string name="config_quickPickupSensorType" translatable="false">com.google.sensor.quick_pickup</string>
 </resources>

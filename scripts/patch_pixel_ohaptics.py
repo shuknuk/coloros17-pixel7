@@ -90,7 +90,7 @@ def main():
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v0
     if-eqz v0, :pixel_intensity_original
-    const/4 v0, 0x0
+    const/4 v0, 0x1
     iput-boolean v0, p0, Lcom/android/server/vibrator/VibrationSettingsExtImpl;->mIsLinearMotorVibratorSupported:Z
     :pixel_intensity_original
 ''', 1)

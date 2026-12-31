@@ -58,7 +58,28 @@ public final class PixelUdfps {
     }
 
     public static void onUiEvent(int event) {
-        if (event != 1 || active.get() == null) return;
+        if (active.get() == null) return;
+        if (event == 2) {
+            new Handler(Looper.getMainLooper()).post(new Runnable() {
+                public void run() {
+                    try {
+                        Object controller = active.get();
+                        if (controller == null) return;
+                        Object overlay = field(controller.getClass(), "mOverlay").get(controller);
+                        if (overlay == null) return;
+                        Object touch = overlay.getClass().getMethod("getTouchOverlay").invoke(overlay);
+                        if (touch instanceof FrameLayout) {
+                            View existing = ((FrameLayout) touch).findViewWithTag(TARGET);
+                            if (existing != null) ((FrameLayout) touch).removeView(existing);
+                        }
+                    } catch (ReflectiveOperationException | RuntimeException error) {
+                        Log.w(TAG, "Cannot remove fingerprint target", error);
+                    }
+                }
+            });
+            return;
+        }
+        if (event != 1) return;
         new Handler(Looper.getMainLooper()).post(new Runnable() {
             public void run() {
                 try {
@@ -66,6 +87,14 @@ public final class PixelUdfps {
                     if (controller == null) return;
                     Object overlay = field(controller.getClass(), "mOverlay").get(controller);
                     if (overlay == null) return;
+                    try {
+                        android.view.WindowManager.LayoutParams lp = (android.view.WindowManager.LayoutParams)
+                                field(overlay.getClass(), "coreLayoutParams").get(overlay);
+                        if (lp != null && lp.type == 2024) {
+                            // Keep the optical overlay below notification shade and system dialogs.
+                            lp.type = 2009;
+                        }
+                    } catch (ReflectiveOperationException | RuntimeException ignored) {}
                     Object touch = overlay.getClass().getMethod("getTouchOverlay").invoke(overlay);
                     if (!(touch instanceof FrameLayout)) return;
                     FrameLayout view = (FrameLayout) touch;
